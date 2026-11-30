@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>你要的動機信提示詞｜留德青山</title>
+<meta property="og:title" content="讓 AI 當招生委員，幫你抓動機信的問題">
+<meta property="og:description" content="免費提示詞，複製貼上就能用。留德青山 Der Shine">
+<meta property="og:image" content="https://onlinecourse.dershine.com/8steps/assets/og.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@600;700;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8F4EA}
+a{color:#2F4A34}a:hover{color:#1d3022}
+mark{background:#F1E2B8;color:inherit;padding:0 2px;border-radius:3px}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+html{scroll-behavior:smooth}
+.sr-copy{position:fixed;left:-9999px;top:0;opacity:0}
+</style>
+</head>
+<body>
+<div style="font-family: 'Noto Sans TC', system-ui, sans-serif; color: #24392A; background: #F8F4EA; line-height: 1.75">
+
+<header style="background: #2F4A34; color: #F8F4EA; padding: 40px 20px 48px">
+<div style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.14em; color: #E3C77A; font-weight: 700">留德青山 DER SHINE｜Reels 提示詞</p>
+<h1 style="margin: 0; font-family: 'Noto Serif TC', serif; font-weight: 900; font-size: clamp(30px, 6vw, 46px); line-height: 1.3">你要的動機信提示詞，<br>在這裡。</h1>
+<p style="margin: 0; font-size: 17px; color: #E6EBDF">讓 AI 扮演歐洲招生委員，先診斷，不代寫。複製後貼到 Claude 或 ChatGPT，把〔 〕換成你的內容。</p>
+<div style="background: #FFFDF7; color: #24392A; border-radius: 16px; overflow: hidden; margin-top: 4px">
+<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; padding: 10px 12px 10px 18px; border-bottom: 1px solid #E2D9C3">
+<span style="font-size: 14px; font-weight: 700; color: #2F4A34">動機信健檢提示詞</span>
+<button id="copyBtn" type="button" style="background: #E3C77A; color: #24392A; border: none; border-radius: 999px; padding: 10px 24px; min-height: 44px; font-weight: 700; font-size: 15px; font-family: inherit; cursor: pointer">一鍵複製</button>
+</div>
+<pre id="promptBox" style="margin: 0; padding: 18px; white-space: pre-wrap; font-family: 'Noto Sans TC', sans-serif; font-size: 15px; line-height: 1.8; color: #24392A; max-height: 240px; overflow-y: auto"></pre>
+</div>
+<p id="copiedMsg" role="status" hidden style="margin: 0; font-size: 15px; color: #E3C77A; font-weight: 700">已複製。下一步：貼到 AI，填上學程名稱和你的初稿。</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; font-size: 14px; color: #C9D3C2">
+<div style="border-top: 2px solid #E3C77A; padding-top: 8px"><span style="color: #E3C77A; font-weight: 700">1</span>　複製提示詞</div>
+<div style="border-top: 2px solid #4d6b52; padding-top: 8px"><span style="color: #E3C77A; font-weight: 700">2</span>　貼上學程＋初稿</div>
+<div style="border-top: 2px solid #4d6b52; padding-top: 8px"><span style="color: #E3C77A; font-weight: 700">3</span>　看委員怎麼評</div>
+</div>
+</div>
+</header>
+
+<section style="padding: 56px 20px">
+<div style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #7A5E1E; letter-spacing: 0.12em">AI 會回你什麼</p>
+<h2 style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: clamp(24px, 4.4vw, 32px); line-height: 1.4">一份分數，加上到 9 分還差的 3 件事。</h2>
+<p style="margin: 0; color: #55665a; font-size: 15px">示意：把下方馬同學的初稿段落丟進去，AI 大致會這樣回。</p>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="align-self: flex-end; max-width: 82%; background: #2F4A34; color: #F8F4EA; border-radius: 16px 16px 4px 16px; padding: 12px 16px; font-size: 14px">【我要申請的學校與學程】FH Münster, M.A. Digital Business…<br>【我的動機信】I was tasked with leading a major digital transformation…</div>
+<div style="align-self: flex-start; max-width: 92%; background: #FFFDF7; border: 1px solid #E2D9C3; border-radius: 16px 16px 16px 4px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 22px; font-weight: 900; color: #2F4A34">總分 6 / 10</p>
+<p style="margin: 0"><strong>1. Hook＋職涯目標：</strong>CEO 試算表的場景很具體，但讀完第一段，還看不出你要申請什麼、畢業後想做什麼。</p>
+<p style="margin: 0"><strong>2. 背景與可轉移能力：</strong>經歷有了，但沒寫出這段經驗證明你具備什麼能力。</p>
+<p style="margin: 0"><strong>3. Knowledge Gap：</strong>缺少「我已經做到什麼、還缺什麼」。</p>
+<div style="background: #F6EDD3; border-radius: 12px; padding: 12px 14px">
+<p style="margin: 0; font-weight: 700">到 9 分還差：</p>
+<p style="margin: 0">① 第一段就交代職涯目標<br>② 用一個有數字的成果證明能力<br>③ 指名 2–3 門課，對應你的缺口</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="check" style="padding: 56px 20px; background: #E9EDE1">
+<div style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #7A5E1E; letter-spacing: 0.12em">還沒有初稿？先做 30 秒檢查</p>
+<h2 style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: clamp(24px, 4.4vw, 32px); line-height: 1.4">歐洲招生委員最常刷掉的 5 種寫法</h2>
+<p style="margin: 0; color: #55665a">已經寫好的，勾出你中的；還沒寫的，動筆前先記住要避開哪些。</p>
+<div id="checklist" style="display: flex; flex-direction: column; gap: 10px"></div>
+<div style="background: #2F4A34; color: #F8F4EA; border-radius: 16px; padding: 18px 22px">
+<p id="resultTitle" style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 20px; font-weight: 700"></p>
+<p id="resultText" style="margin: 2px 0 0; font-size: 15px; color: #E6EBDF"></p>
+</div>
+</div>
+</section>
+
+<section style="padding: 40px 20px">
+<div style="max-width: 720px; margin: 0 auto; background: #FFFDF7; border: 2px solid #A9832E; border-radius: 18px; padding: 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div style="flex: 1 1 280px">
+<p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 21px; font-weight: 700">還沒要寫？先加 LINE 存起來。</p>
+<p style="margin: 4px 0 0; font-size: 15px; color: #4a5a4f">早鳥價 12/10 調整前，我們會提醒你一次。也可以在 LINE 搜尋 @505fyorn。</p>
+</div>
+<a id="lineLink" href="#line" style="background: #2F4A34; color: #E3C77A; text-decoration: none; font-weight: 700; font-size: 16px; padding: 12px 26px; border-radius: 999px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center; white-space: nowrap">加 LINE 好友</a>
+</div>
+</section>
+
+<!-- 常駐列放在這個容器的最後面：滑到這個區域之前，使用者看不到它 -->
+<div>
+
+<section style="padding: 56px 20px">
+<div style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #7A5E1E; letter-spacing: 0.12em">跑完診斷之後</p>
+<h2 style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: clamp(24px, 4.4vw, 32px); line-height: 1.4">看完 AI 的評語，你會走到兩條路之一。</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 12px">
+<div style="background: #FFFDF7; border: 1px solid #E2D9C3; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 13px; font-weight: 700; color: #55665a">自己改</p>
+<p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 19px; font-weight: 700">知道問題在哪，也知道怎麼改</p>
+<p style="margin: 0; font-size: 15px; color: #4a5a4f">用這組提示詞反覆跑，每改一版就再診斷一次。免費。</p>
+</div>
+<div style="background: #2F4A34; color: #F8F4EA; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 13px; font-weight: 700; color: #E3C77A">跟著課程改</p>
+<p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 19px; font-weight: 700">知道問題在哪，不知道怎麼下筆</p>
+<p style="margin: 0; font-size: 15px; color: #E6EBDF">課程拆解每一段怎麼寫，附動機信模板。課程版指令會在診斷後，再給你改寫建議。</p>
+<a href="#course" style="align-self: flex-start; color: #E3C77A; font-weight: 700; text-decoration: none; border-bottom: 2px solid #E3C77A; padding: 6px 0; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">看課程內容 ↓</a>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 56px 20px; background: #E9EDE1">
+<div style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #7A5E1E; letter-spacing: 0.12em">真實案例｜選跟你最像的背景</p>
+<div id="tabs" role="tablist" aria-label="依背景看案例" style="display: flex; flex-wrap: wrap; gap: 8px"></div>
+<div id="casePanel" role="tabpanel"></div>
+</div>
+</section>
+
+<section id="course" style="padding: 64px 20px; background: #2F4A34; color: #F8F4EA">
+<div style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #E3C77A; letter-spacing: 0.12em">HAHOW 線上課程｜高分拿下動機信、履歷與面試</p>
+<h2 style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: clamp(28px, 5.4vw, 40px); line-height: 1.3">叩關你的歐洲 Dream Offers</h2>
+<p style="margin: 0; font-size: 16px; color: #E6EBDF">8 個單元，從動機信的第一個字，到面試的最後一題。</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; font-size: 15px">
+<p style="margin: 0; border-bottom: 1px solid #4d6b52; padding: 8px 0"><span style="color: #E3C77A; font-weight: 700">01</span>　課堂筆記</p>
+<p style="margin: 0; border-bottom: 1px solid #4d6b52; padding: 8px 0"><span style="color: #E3C77A; font-weight: 700">02</span>　動機信模板</p>
+<p style="margin: 0; border-bottom: 1px solid #4d6b52; padding: 8px 0"><span style="color: #E3C77A; font-weight: 700">03</span>　CV 履歷模板</p>
+<p style="margin: 0; border-bottom: 1px solid #4d6b52; padding: 8px 0"><span style="color: #E3C77A; font-weight: 700">04</span>　送出前 AI 健檢指令包</p>
+<p style="margin: 0; border-bottom: 1px solid #4d6b52; padding: 8px 0"><span style="color: #E3C77A; font-weight: 700">05</span>　面試追問指令包</p>
+<p style="margin: 0; border-bottom: 1px solid #4d6b52; padding: 8px 0"><span style="color: #E3C77A; font-weight: 700">06</span>　面試實戰題型整理</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+<div><p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 26px; font-weight: 900; color: #E3C77A">300+</p><p style="margin: 0; font-size: 13px; color: #C9D3C2">份動機信、履歷修改</p></div>
+<div><p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 26px; font-weight: 900; color: #E3C77A">45+</p><p style="margin: 0; font-size: 13px; color: #C9D3C2">份錄取（2025–26 申請季）</p></div>
+<div><p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 26px; font-weight: 900; color: #E3C77A">3–4 成</p><p style="margin: 0; font-size: 13px; color: #C9D3C2">學員跨領域錄取</p></div>
+</div>
+<p style="margin: 0; font-size: 14px; color: #C9D3C2">講師：April Chen（TUM 碩士・國際金融集團首席科技轉型顧問）、Migo Wei（CBS 碩士・美商科技公司歐洲區活動行銷負責人）</p>
+<div id="bonusCard" hidden style="border: 1px solid #E3C77A; border-radius: 14px; padding: 16px 18px">
+<p style="margin: 0; font-weight: 700; color: #E3C77A">現在買，今天就能開始用</p>
+<p style="margin: 4px 0 0; font-size: 15px; color: #E6EBDF">把訂單截圖傳到青山 LINE，當天先拿到動機信模板和完整 AI 指令包。影片 2027/01/25 開課，終身觀看。</p>
+</div>
+<div style="background: #F8F4EA; color: #24392A; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span id="tierLabel" style="font-size: 15px; font-weight: 700"></span><span id="price" style="font-family: 'Noto Serif TC', serif; font-size: 40px; font-weight: 900; line-height: 1.2"></span></p>
+<p id="tierNote" style="margin: 0; font-size: 14px; color: #55665a"></p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a class="buy" data-pos="course" href="#" style="background: #2F4A34; color: #E3C77A; text-decoration: none; font-weight: 700; font-size: 17px; padding: 14px 30px; border-radius: 999px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center">到 Hahow 看課程</a>
+<a id="previewLink" hidden href="#" style="color: #2F4A34; font-weight: 700; text-decoration: none; border: 2px solid #2F4A34; font-size: 16px; padding: 12px 24px; border-radius: 999px; min-height: 52px; box-sizing: border-box; align-items: center">先看試看片段</a>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 56px 20px">
+<div style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0 0 6px; font-family: 'Noto Serif TC', serif; font-size: 24px">常見問題</h2>
+<details style="background: #FFFDF7; border: 1px solid #E2D9C3; border-radius: 14px; padding: 16px 20px"><summary style="font-weight: 700; font-size: 16px; min-height: 28px">我不是商管背景，適合嗎？</summary><p style="margin: 10px 0 0; font-size: 15px; color: #4a5a4f">課程教的是動機信的結構，不分科系。上面的案例有設計轉商、文科跨資工、社會科學跨領域和電機。</p></details>
+<details style="background: #FFFDF7; border: 1px solid #E2D9C3; border-radius: 14px; padding: 16px 20px"><summary style="font-weight: 700; font-size: 16px; min-height: 28px">我的申請截止在開課前，來得及嗎？</summary>
+<p id="faqBonus" hidden style="margin: 10px 0 0; font-size: 15px; color: #4a5a4f">購買後傳訂單截圖到 LINE，當天先拿到動機信模板和完整 AI 指令包。影片開課後，可以用在下一批申請和面試準備。</p>
+<p id="faqNoBonus" hidden style="margin: 10px 0 0; font-size: 15px; color: #4a5a4f">影片 2027/01/25 開放。截止在這之前的申請，先用這頁的提示詞把初稿診斷一輪。</p>
+</details>
+<details style="background: #FFFDF7; border: 1px solid #E2D9C3; border-radius: 14px; padding: 16px 20px"><summary style="font-weight: 700; font-size: 16px; min-height: 28px">還沒開始寫，適合嗎？</summary><p style="margin: 10px 0 0; font-size: 15px; color: #4a5a4f">適合。上課前不需要任何準備，從零開始也可以；手上已經有草稿的話，可以邊上課邊改。</p></details>
+<details style="background: #FFFDF7; border: 1px solid #E2D9C3; border-radius: 14px; padding: 16px 20px"><summary style="font-weight: 700; font-size: 16px; min-height: 28px">自學怕寫不好怎麼辦？</summary><p style="margin: 10px 0 0; font-size: 15px; color: #4a5a4f">課程有提問區，開課第一個月講師每週回覆。需要一對一把關，學員可以 7 折加購動機信或履歷的單次修改。</p></details>
+</div>
+</section>
+
+<section style="padding: 32px 20px 56px; text-align: center">
+<p style="margin: 0; font-size: 14px; color: #55665a">留德青山 Der Shine｜IG @der.shine</p>
+</section>
+
+<div style="position: sticky; bottom: 0; z-index: 10; background: rgba(36,57,42,0.97); color: #F8F4EA; padding: 10px 16px; box-shadow: 0 -6px 20px rgba(0,0,0,0.15)">
+<div style="max-width: 720px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span id="stickyText" style="font-weight: 700; font-size: 15px"></span>
+<a class="buy" data-pos="sticky" href="#" style="background: #E3C77A; color: #24392A; text-decoration: none; font-weight: 700; padding: 10px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; white-space: nowrap">看課程</a>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  // ===== 頁面設定（上線前只需要改這裡）=====
+  var CONFIG = {
+    buyUrl: 'https://hahow.in/cr/dershine-8steps',
+    tier1End: '2026-12-10T23:59:59+08:00',
+    tier2End: '2026-12-31T23:59:59+08:00',
+    lineUrl: 'https://lin.ee/Ssnpuv8',   // 官方 LINE @505fyorn
+    previewUrl: '',                      // Hahow 試看連結，空白＝不顯示試看按鈕
+    instantBonus: true,                  // ⚠️ 上線前 April 確認 Hahow 是否允許
+    gaId: ''                             // GA4 Measurement ID，空白＝不載入
+  };
+  var VARIANT = 'c';
+
+  // ===== 事件追蹤 =====
+  if (CONFIG.gaId) {
+    var gs = document.createElement('script');
+    gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(CONFIG.gaId);
+    document.head.appendChild(gs);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', CONFIG.gaId);
+  }
+  function track(name, params) {
+    params = params || {};
+    params.variant = VARIANT;
+    try { if (window.gtag) window.gtag('event', name, params); } catch (e) {}
+  }
+
+  // ===== 資料 =====
+  var PROMPT = '你是一位協助華語學生申請歐洲碩士的動機信顧問。\n請用審核委員的角度審我的動機信。你的任務是「診斷」，不是改寫，請不要直接幫我改，我要先自己改一次。\n\n【1】五段架構體檢\n逐段檢查每一段有沒有完成它的任務，並指出具體問題：\n1. Hook＋職涯目標：有沒有 2–3 句的具體場景，開頭就交代 career goal？\n2. 背景與可轉移能力：經歷有沒有搭出通往這個領域的橋，而不是流水帳？\n3. Knowledge Gap：有沒有說出「我已經開始做，但還缺什麼」，語氣自信而不自貶？\n4. Why 這所學校：有沒有指名 2–3 門課程，說明各補上我哪個缺口？\n5. Closing：有沒有說出想做的角色，收在有自信的語氣？\n\n【2】總評\n給我 1–10 分，並告訴我「還差什麼才能到 9 分」，最多 3 件事，依重要性排序。\n\n限制：不要編造任何我沒有提供的經歷或數字。全程用繁體中文說明，引用我的原句時保留英文原文。\n\n【我要申請的學校與學程】\n〔例：FH Münster, M.A. Digital Business and Innovation Management〕\n\n【我的動機信】\n〔貼上〕';
+
+  var PITFALLS = [
+    ['開頭先鋪陳背景，重點藏在最後', '委員讀完第一段，還不知道你要申請什麼。'],
+    ['把經歷寫成履歷的翻版', '列了做過什麼，卻沒寫出這些經驗證明了你什麼能力。'],
+    ['換個校名，就能投別間', '沒提到這個學程的課程或特色，看不出為什麼非這裡不可。'],
+    ['過度謙虛、委婉', '不敢強調自己，讀起來像在請委員「理解」你，而不是說服他。'],
+    ['跨領域，卻沒交代轉折', '從 A 跳到 B，中間的「為什麼」是空白的。']
+  ];
+
+  // 案例資料：新增一筆物件，就會多一個分頁。
+  // kind: 'compare' 左右對照段落 ｜ 'thread' 三點 vs 四步主線 ｜ 'simple' 簡單卡
+  // compare 的 afterHtml 允許 <mark>，其餘欄位皆為純文字。
+  var CASES = [
+    { kind: 'compare', label: '設計轉商',
+      headline: '產品設計背景、7 年行銷工作 → 德國、荷蘭、愛爾蘭、瑞典 12 份錄取',
+      who: '馬同學，轉領域申請數位商業，包括錄取率約 5% 的 FH Münster。同一段經歷，改的是說話的順序。',
+      beforeLabel: 'BEFORE｜場景 → 細節 → 感想 → 重點？',
+      beforeText: 'I was tasked with leading a major digital transformation. Expecting a structured database to guide my decisions, I was instead handed a spreadsheet personally maintained by the CEO—filled not with validated data, but with subjective opinions and fragments of unverified conversations…',
+      afterLabel: 'AFTER｜我做到了 → 但我還缺 → 所以來讀',
+      afterHtml: 'By using behavioral analytics to bridge the gap between user uncertainty and purchase anxiety, <mark>I achieved an 11.5% conversion lift and a 33% improvement in checkout completion.</mark> This success, however, <mark>exposed what I was missing:</mark> a framework to evaluate the underlying business model and a repeatable organizational method for innovation.',
+      quote: '「哇，這份改的好量身訂作，超好的欸！」', quoteBy: '— 馬同學看到定稿時' },
+    { kind: 'thread', label: '文科跨資工',
+      headline: '自己申請屢戰屢敗 → 錄取 Tilburg 與 Antwerp 的資料科學碩士',
+      who: '涂同學｜英文系、輔系資工，金融業 System Analyst。錄取 Tilburg University Data Science and Society、University of Antwerp Digital Text Analysis。',
+      beforeLabel: 'BEFORE｜同一份申請，三種職涯目標',
+      beforeChips: ['動機：想用科技解決「更大的社會問題」', '職涯目標：成為綠能產業的 data scientist', '為什麼選 Tilburg：喜歡安靜的小城市，靠近森林'],
+      beforeQuote: '…a change to a smaller, quieter city such as Tilburg, in particular the proximity to forests appealing to the nature lover in me.',
+      afterLabel: 'AFTER｜每一題，都回到同一條主線',
+      afterChain: ['在保險業看見金融詐騙的受害者', 'ML 能抓交易異常，NLP 能從語氣抓出詐騙', '英文＋資工的背景，剛好接上 NLP', '目標：用資料科學做金融防詐'],
+      afterQuote: 'Having witnessed the devastation of financial scams when working in the insurance industry, I was inspired to develop solutions to protect people from such threats.',
+      explain: '經歷都是原本就有的。改的是把每一題都綁回同一個目標，「為什麼讀這個學程」就有了答案。' },
+    { kind: 'thread', label: '社會科學跨領域',
+      headline: '外交系 → 錄取歐洲聯合碩士 JIMiSD 永續發展（University of Graz）',
+      who: 'C 同學｜外交系大四。Joint International Master’s Programme in Sustainable Development，Graz 入學。',
+      beforeLabel: 'BEFORE｜關心環境，但外交背景放在角落',
+      beforeChips: ['開頭：淨灘、辦無塑市集，熱情很真', '職涯：聯合國、政府、企業永續經理都考慮', '方向：讀碩士時再研究'],
+      beforeQuote: 'As an undergraduate student, my professional outlook is open to exploration.',
+      afterLabel: 'AFTER｜外交背景放到信的中心',
+      afterChain: ['環境問題跨國界，要靠各國一起談', '議題怎麼被排上國際議程，靠的是外交與談判', '還缺環境科學的跨領域訓練，所以來讀', '目標：在國際組織推動永續議程'],
+      afterQuote: 'Dealing with cross-boundary and multi-faceted environmental issues require international cooperation, and this is where my robust understanding of diplomacy … becomes instrumental.',
+      explain: '背景還是外交系。改的是讓它變成信的核心：環境問題要靠各國協商，外交訓練正好用得上。' },
+    { kind: 'simple', label: '理工', who: '周同學｜低 GPA', from: 'GPA 2.9、7 封拒信', to: '重整 CV 和動機信，錄取 Hochschule Darmstadt 電機碩士' },
+    { kind: 'simple', label: '被拒之後', who: '培凱｜國企系', from: '被洪堡大學拒絕', to: '補件說明後翻盤錄取，最後拿到 2 個 offer' }
+  ];
+
+  // ===== 小工具 =====
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+  // ===== 五個地雷勾選 =====
+  var checked = [];
+  var listEl = $('#checklist');
+  function renderChecklist() {
+    listEl.innerHTML = '';
+    PITFALLS.forEach(function (x, i) {
+      var on = checked.indexOf(i) >= 0;
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.style.cssText = 'display: flex; align-items: flex-start; gap: 14px; text-align: left; width: 100%; font-family: inherit; color: #24392A; cursor: pointer; border-radius: 14px; padding: 14px 16px; min-height: 44px; ' +
+        (on ? 'background: #F6EDD3; border: 2px solid #A9832E;' : 'background: #FFFDF7; border: 2px solid #E2D9C3;');
+      b.innerHTML = '<span aria-hidden="true" style="flex: none; width: 26px; height: 26px; margin-top: 2px; border-radius: 7px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 16px; ' +
+        (on ? 'background: #2F4A34; color: #E3C77A;' : 'background: #FFFDF7; border: 2px solid #A9B5A6;') + '">' + (on ? '✓' : '') + '</span>' +
+        '<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 17px">' + esc(x[0]) + '</span><span style="font-size: 14px; color: #55665a">' + esc(x[1]) + '</span></span>';
+      b.addEventListener('click', function () {
+        checked = on ? checked.filter(function (j) { return j !== i; }) : checked.concat([i]);
+        track('checklist_toggle', { checked_count: checked.length });
+        renderChecklist();
+        renderResult();
+      });
+      listEl.appendChild(b);
+    });
+  }
+  function renderResult() {
+    var n = checked.length;
+    $('#resultTitle').textContent = n === 0 ? '勾勾看，你中了幾個？' : n <= 2 ? '你中了 ' + n + ' 個' : '你中了 ' + n + ' 個，先別急著送出';
+    $('#resultText').textContent = n === 0 ? '還沒寫的人，把這 5 項當成動筆前的清單。' : '回到最上面，用提示詞讓 AI 逐段幫你找出來。';
+  }
+  renderChecklist();
+  renderResult();
+
+  // ===== 提示詞 + 一鍵複製（clipboard → execCommand → 手動選取）=====
+  var promptBox = $('#promptBox');
+  var copyBtn = $('#copyBtn');
+  var copiedMsg = $('#copiedMsg');
+  promptBox.textContent = PROMPT;
+  var copyTimer;
+
+  function selectPrompt() {
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(promptBox);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } catch (e) {}
+  }
+  function execCopy() {
+    var ta = document.createElement('textarea');
+    ta.value = PROMPT;
+    ta.className = 'sr-copy';
+    ta.setAttribute('readonly', '');
+    document.body.appendChild(ta);
+    var ok = false;
+    try {
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, ta.value.length);
+      ok = document.execCommand('copy');
+    } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function showCopied(label, showMsg) {
+    copyBtn.textContent = label;
+    copiedMsg.hidden = !showMsg;
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function () {
+      copyBtn.textContent = '一鍵複製';
+      copiedMsg.hidden = true;
+    }, 4000);
+  }
+  function fallback() {
+    if (execCopy()) {
+      track('prompt_copy', { method: 'execCommand' });
+      showCopied('已複製 ✓', true);
+    } else {
+      selectPrompt();
+      track('prompt_copy', { method: 'manual' });
+      showCopied('已選取，請長按複製', false);
+    }
+  }
+  copyBtn.addEventListener('click', function () {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(PROMPT).then(function () {
+        track('prompt_copy', { method: 'clipboard' });
+        showCopied('已複製 ✓', true);
+      }, fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  // ===== LINE =====
+  var lineLink = $('#lineLink');
+  if (CONFIG.lineUrl) {
+    lineLink.href = CONFIG.lineUrl;
+    lineLink.addEventListener('click', function () { track('line_click'); });
+  } else {
+    lineLink.textContent = '加 LINE 好友［待填連結］';
+  }
+
+  // ===== 案例分頁 =====
+  var caseIdx = 0;
+  var tabsEl = $('#tabs');
+  var panelEl = $('#casePanel');
+
+  function renderCase(c) {
+    if (c.kind === 'compare') {
+      return '<div style="display: flex; flex-direction: column; gap: 14px">' +
+        '<p style="margin: 0; font-family: \'Noto Serif TC\', serif; font-size: 22px; font-weight: 700; line-height: 1.45">' + esc(c.headline) + '</p>' +
+        '<p style="margin: 0; font-size: 15px; color: #4a5a4f">' + esc(c.who) + '</p>' +
+        '<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 12px">' +
+        '<div style="background: #FFFDF7; border: 1px solid #E2D9C3; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">' +
+        '<p style="margin: 0; font-size: 14px; font-weight: 700; color: #6b4a3a">' + esc(c.beforeLabel) + '</p>' +
+        '<p lang="en" style="margin: 0; font-size: 15px; color: #4a5a4f; font-family: Georgia, serif; line-height: 1.7">' + esc(c.beforeText) + '</p></div>' +
+        '<div style="background: #FFFDF7; border: 2px solid #A9832E; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">' +
+        '<p style="margin: 0; font-size: 14px; font-weight: 700; color: #2F4A34">' + esc(c.afterLabel) + '</p>' +
+        '<p lang="en" style="margin: 0; font-size: 15px; font-family: Georgia, serif; line-height: 1.7">' + c.afterHtml + '</p></div></div>' +
+        (c.quote ? '<p style="margin: 0; font-family: \'Noto Serif TC\', serif; font-size: 18px; font-weight: 700; color: #2F4A34">' + esc(c.quote) + '<span style="font-family: \'Noto Sans TC\', sans-serif; font-size: 14px; font-weight: 400; color: #55665a">' + esc(c.quoteBy || '') + '</span></p>' : '') +
+        '</div>';
+    }
+    if (c.kind === 'thread') {
+      var chips = c.beforeChips.map(function (t) {
+        return '<p style="margin: 0; display: flex; gap: 10px; align-items: flex-start; font-size: 15px; color: #4a5a4f"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #b08a7a; margin-top: 10px"></span><span>' + esc(t) + '</span></p>';
+      }).join('');
+      var chain = c.afterChain.map(function (t, i) {
+        return '<p style="margin: 0; display: flex; gap: 10px; align-items: flex-start; font-size: 15px"><span style="flex: none; width: 24px; height: 24px; border-radius: 50%; background: #2F4A34; color: #E3C77A; font-size: 13px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; margin-top: 3px">' + (i + 1) + '</span><span>' + esc(t) + '</span></p>';
+      }).join('');
+      return '<div style="display: flex; flex-direction: column; gap: 14px">' +
+        '<p style="margin: 0; font-family: \'Noto Serif TC\', serif; font-size: 22px; font-weight: 700; line-height: 1.45">' + esc(c.headline) + '</p>' +
+        '<p style="margin: 0; font-size: 15px; color: #4a5a4f">' + esc(c.who) + '</p>' +
+        '<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 12px">' +
+        '<div style="background: #FFFDF7; border: 1px solid #E2D9C3; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">' +
+        '<p style="margin: 0; font-size: 14px; font-weight: 700; color: #6b4a3a">' + esc(c.beforeLabel) + '</p>' + chips +
+        '<p lang="en" style="margin: 4px 0 0; font-size: 14px; color: #6b7a6f; font-family: Georgia, serif; line-height: 1.7; border-top: 1px dashed #E2D9C3; padding-top: 10px">“' + esc(c.beforeQuote) + '”</p></div>' +
+        '<div style="background: #FFFDF7; border: 2px solid #A9832E; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">' +
+        '<p style="margin: 0; font-size: 14px; font-weight: 700; color: #2F4A34">' + esc(c.afterLabel) + '</p>' + chain +
+        '<p lang="en" style="margin: 4px 0 0; font-size: 14px; font-family: Georgia, serif; line-height: 1.7; border-top: 1px dashed #E2D9C3; padding-top: 10px"><mark>“' + esc(c.afterQuote) + '”</mark></p></div></div>' +
+        '<p style="margin: 0; font-size: 15px; color: #4a5a4f">' + esc(c.explain) + '</p></div>';
+    }
+    return '<div style="background: #FFFDF7; border: 2px solid #A9832E; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px">' +
+      '<p style="margin: 0; font-size: 14px; color: #55665a">' + esc(c.who) + '</p>' +
+      '<p style="margin: 0; font-family: \'Noto Serif TC\', serif; font-size: 24px; font-weight: 900; line-height: 1.4">' + esc(c.from) + '</p>' +
+      '<p style="margin: 0; font-size: 17px; color: #2F4A34; font-weight: 500">→ ' + esc(c.to) + '</p></div>';
+  }
+  function renderCases() {
+    tabsEl.innerHTML = '';
+    CASES.forEach(function (c, i) {
+      var sel = i === caseIdx;
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('role', 'tab');
+      b.setAttribute('aria-selected', sel ? 'true' : 'false');
+      b.textContent = c.label;
+      b.style.cssText = 'font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer; border-radius: 999px; padding: 8px 18px; min-height: 44px; ' +
+        (sel ? 'background: #2F4A34; color: #E3C77A; border: 2px solid #2F4A34;' : 'background: #FFFDF7; color: #2F4A34; border: 2px solid #C9D3C2;');
+      b.addEventListener('click', function () {
+        if (i === caseIdx) return;
+        caseIdx = i;
+        track('case_tab', { tab: c.label });
+        renderCases();
+      });
+      tabsEl.appendChild(b);
+    });
+    panelEl.innerHTML = renderCase(CASES[caseIdx]);
+  }
+  renderCases();
+
+  // ===== 早鳥價（靜態文字，不跳動）=====
+  var t1 = new Date(CONFIG.tier1End).getTime();
+  var t2 = new Date(CONFIG.tier2End).getTime();
+  var now = Date.now();
+  var inT1 = now <= t1;
+  var inT2 = !inT1 && now <= t2;
+  $('#price').textContent = inT1 ? 'NT$1,880' : inT2 ? 'NT$1,980' : 'NT$3,680';
+  $('#tierLabel').textContent = inT1 ? '12/10 前早鳥' : inT2 ? '12/31 前最後一波早鳥' : '課程定價';
+  $('#tierNote').textContent = inT1 ? '12/11–12/31 NT$1,980・之後恢復原價 NT$3,680' : inT2 ? '1/1 起恢復原價 NT$3,680' : '2027/01/25 開課・終身觀看';
+  $('#stickyText').textContent = inT1 ? '12/10 前早鳥 NT$1,880' : inT2 ? '12/31 前早鳥 NT$1,980' : '線上課程 NT$3,680';
+
+  // ===== instantBonus / 試看 =====
+  $('#bonusCard').hidden = !CONFIG.instantBonus;
+  $('#faqBonus').hidden = !CONFIG.instantBonus;
+  $('#faqNoBonus').hidden = !!CONFIG.instantBonus;
+  if (CONFIG.previewUrl) {
+    var pv = $('#previewLink');
+    pv.href = CONFIG.previewUrl;
+    pv.hidden = false;
+    pv.style.display = 'inline-flex';
+  }
+
+  // ===== 購買連結（帶版本 UTM）=====
+  var utm = 'utm_source=ig&utm_medium=reels&utm_campaign=ml_lp&utm_content=' + VARIANT;
+  var buyHref = CONFIG.buyUrl + (CONFIG.buyUrl.indexOf('?') >= 0 ? '&' : '?') + utm;
+  $all('a.buy').forEach(function (a) {
+    a.href = buyHref;
+    a.addEventListener('click', function () { track('buy_click', { position: a.getAttribute('data-pos') }); });
+  });
+
+  // ===== 課程區第一次進入畫面 =====
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      if (entries.some(function (e) { return e.isIntersecting; })) {
+        track('scroll_course');
+        io.disconnect();
+      }
+    }, { threshold: 0.2 });
+    io.observe($('#course'));
+  }
+})();
+</script>
+</body>
+</html>
