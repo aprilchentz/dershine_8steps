@@ -192,6 +192,10 @@ mark{background:linear-gradient(transparent 55%,rgba(200,220,74,.75) 55%);color:
 .chain li::before{content:counter(c,decimal-leading-zero);font-family:var(--latin);font-size:18px;color:var(--brass);width:24px;flex:none}
 .case .quote{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.6;border-left:2px solid var(--brass);padding-left:16px}
 .case .quote small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:4px}
+.doc .notes{border-top:1px dashed var(--line);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.doc .notes-h{font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--muted)}
+.doc.after .notes .bullets li{color:#2C3A30}
+.doc.after .notes .bullets li::before{background:var(--green)}
 .case .explain{font-size:15px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
 .simple{border-top:1px solid var(--ink);padding-top:22px;display:flex;flex-direction:column;gap:8px}
 .simple .from{font-family:var(--serif);font-size:clamp(24px,5vw,34px);font-weight:600;line-height:1.35}
@@ -239,6 +243,9 @@ mark{background:linear-gradient(transparent 55%,rgba(200,220,74,.75) 55%);color:
 .register li{font-family:var(--en);font-size:16px;line-height:1.5;padding:7px 0;border-bottom:1px solid rgba(250,249,241,.07);color:#E8EDE4}
 .register .tu ul{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
 .fine{font-size:12.5px;color:var(--muted-dark);margin-top:26px}
+.review-shot{margin:16px 0 0;max-width:760px}
+.review-shot img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line-dark)}
+.review-shot figcaption{margin-top:10px;font-size:13px;color:var(--muted-dark)}
 .review{margin:40px 0 0;padding:4px 0 4px 20px;border-left:2px solid var(--brass-soft);max-width:40em}
 .review p{font-family:var(--serif);font-size:19px;line-height:1.75;color:var(--paper)}
 .review cite{display:block;margin-top:8px;font-style:normal;font-size:13px;color:var(--muted-dark)}
@@ -311,7 +318,7 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
 .iv b{font-family:var(--serif);font-size:17.5px;font-weight:600}
 .iv span{font-size:14.5px;color:var(--muted)}
 .iv-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-@media (min-width:860px){.schol-grid{grid-template-columns:1fr 1fr}.iv{grid-template-columns:1fr 1fr;column-gap:40px}}
+@media (min-width:860px){.schol-grid{grid-template-columns:1fr 1fr 1fr}.iv{grid-template-columns:1fr 1fr;column-gap:40px}}
 /* ---------- 常駐列 ---------- */
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;transform:translateY(110%);transition:transform .35s ease;padding:10px 0 calc(10px + env(safe-area-inset-bottom));background:rgba(20,40,28,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--paper);border-top:1px solid var(--line-dark)}
 .sticky.show{transform:none}
@@ -497,6 +504,7 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
       <div class="schol-grid">
         <div><p class="who">羅同學｜風險管理學系</p><p class="what">ESMT Berlin Master in Analytics and Artificial Intelligence</p><p class="award">Women's Academic Excellence 獎學金 <b>€7,000</b></p><p class="also">同時錄取 WHU Master in Management</p></div>
         <div><p class="who">馬同學｜設計背景、行銷工作</p><p class="what">Wageningen University</p><p class="award">獲邀獎學金</p><p class="also">最後選擇就讀其他學校</p></div>
+        <div><p class="who">Agnes｜旅遊管理背景、5 年電商與 IT 顧問</p><p class="what">ISM M.Sc. Business Intelligence and Data Science</p><p class="award">獎學金 <b>€1,500</b></p><p class="also">跨領域申請，面試隔天就收到錄取。過了第一關要在兩週內交 case study 簡報，顧問陪她收斂到一個案例、模擬面試。<a class="linkish" href="https://www.der-shine.com/post/agnes-ism-2025" target="_blank" rel="noopener">看完整分享 →</a></p></div>
       </div>
     </div>
     <div class="reveal">
@@ -580,7 +588,8 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
         <div><h3>還有</h3><ul><li>University of Mannheim</li><li>WHU</li><li>ESMT Berlin</li><li>Frankfurt School</li><li>ESSEC</li><li>NUS</li><li>Chalmers</li><li>Wageningen</li><li>Utrecht University</li><li>Tilburg University</li></ul></div>
       </div>
       <p class="fine">數字來自留德青山一對一服務與先前的動機信線上課程；50+ 是錄取 offer 數，不是人數。錄取學校為 2025–26 申請季部分結果，依學員提供的資料整理。</p>
-      <blockquote class="review"><p>「相比以往大海撈針般自行查資料，這門課幫我節省了大量摸索時間。課程提供的實用工具與實際範例，讓我順利寫出高品質的文件，最後申請上理想學校。」</p><cite>— 先前動機信與履歷線上課程學員</cite></blockquote>
+      <blockquote class="review"><p>「相比以往大海撈針般自行查資料，這門課幫我節省了大量摸索時間。課程提供的實用工具與實際範例，讓我順利寫出高品質的文件，最後申請上理想學校。」</p><cite>— H 同學｜英文系、輔系資工，先前動機信與履歷線上課程學員。錄取 4 個歐洲碩士，就讀 University of Antwerp</cite></blockquote>
+      <figure class="review-shot"><img src="../assets/review_h.jpg" alt="H 同學的課程心得截圖：相比以往大海撈針般自行查資料，這門課幫我節省了大量摸索時間，最後順利申請上理想學校。" loading="lazy" width="1464" height="240"><figcaption>H 同學的原始留言（截圖）</figcaption></figure>
       <div class="teachers">
         <div class="teacher"><b>April Chen</b><span>TUM 碩士・國際金融集團首席科技轉型顧問</span></div>
         <div class="teacher"><b>Migo Wei</b><span>CBS 碩士・美商科技公司歐洲區活動行銷負責人</span></div>
@@ -683,48 +692,53 @@ document.documentElement.className += ' js';
   ];
 
   // 案例資料：新增一筆物件，就會多一個分頁。
-  // kind: 'compare' 左右對照段落 ｜ 'thread' 三點 vs 四步主線 ｜ 'simple' 簡單卡
-  // compare 的 afterHtml 允許 <mark>，其餘欄位皆為純文字。
+  // kind: 'case' 統一格式（每格：標籤 → 中文 2–3 點 → 英文原句）｜ 'simple' 簡單卡
+  // 中文點最多 3 點。afterEn 允許 <mark>，其餘欄位皆為純文字。
   var CASES = [
-    { kind: 'compare', label: '設計轉商',
+    { kind: 'case', label: '設計轉商',
       headline: '產品設計背景、7 年行銷工作 → 德國、荷蘭、愛爾蘭、瑞典 10 所學校、11 個學程錄取',
-      who: '馬同學，轉領域申請數位商業，包括錄取率約 5% 的 FH Münster。同一段經歷，改的是說話的順序。',
-      beforeLabel: 'BEFORE｜場景 → 細節 → 感想 → 重點？',
-      beforeText: 'I was tasked with leading a major digital transformation. Expecting a structured database to guide my decisions, I was instead handed a spreadsheet personally maintained by the CEO—filled not with validated data, but with subjective opinions and fragments of unverified conversations…',
-      afterLabel: 'AFTER｜我做到了 → 但我還缺 → 所以來讀',
-      afterHtml: 'By using behavioral analytics to bridge the gap between user uncertainty and purchase anxiety, <mark>I achieved an 11.5% conversion lift and a 33% improvement in checkout completion.</mark> This success, however, <mark>exposed what I was missing:</mark> a framework to evaluate the underlying business model and a repeatable organizational method for innovation.',
+      who: '馬同學，轉領域申請數位商業，包括錄取率約 5% 的 FH Münster。',
+      beforeLabel: '場景 → 細節 → 感想 → 重點？',
+      before: ['開頭先鋪場景，讀到第三句還不知道重點', '只寫遇到的困難，沒寫你做到什麼', '看不出跟申請的學程有什麼關係'],
+      beforeEn: 'I was tasked with leading a major digital transformation. Expecting a structured database to guide my decisions, I was instead handed a spreadsheet personally maintained by the CEO…',
+      afterLabel: '我做到了 → 但我還缺 → 所以來讀',
+      after: ['第一句就交代成果，還有數字', '用「這次成功，也讓我看見缺口」帶出 knowledge gap', '缺的東西，正是學程要教的'],
+      afterEn: 'By using behavioral analytics…, <mark>I achieved an 11.5% conversion lift and a 33% improvement in checkout completion.</mark> This success, however, <mark>exposed what I was missing</mark>…',
+      explain: '經歷沒變，改的是說話的順序：先講成果，再講還缺什麼。',
       quote: '「哇，這份改的好量身訂作，超好的欸！」', quoteBy: '— 馬同學看到定稿時' },
-    { kind: 'thread', label: '文科跨資工',
+    { kind: 'case', label: '文科跨資工',
       headline: '自己申請屢戰屢敗 → 拿下 4 份碩士 offer，選擇就讀 Antwerp',
-      who: '涂同學｜英文系、輔系資工，金融業 System Analyst。錄取 Tilburg University Data Science and Society、University of Antwerp Digital Text Analysis、VU Amsterdam Language and AI、Trier University Natural Language Processing。',
-      beforeLabel: 'BEFORE｜同一份申請，三種職涯目標',
-      beforeChips: ['動機：想用科技解決「更大的社會問題」', '職涯目標：成為綠能產業的 data scientist', '為什麼選 Tilburg：喜歡安靜的小城市，靠近森林'],
-      beforeQuote: '…a change to a smaller, quieter city such as Tilburg, in particular the proximity to forests appealing to the nature lover in me.',
-      afterLabel: 'AFTER｜每一題，都回到同一條主線',
-      afterChain: ['在保險業看見金融詐騙的受害者', 'ML 能抓交易異常，NLP 能從語氣抓出詐騙', '英文＋資工的背景，剛好接上 NLP', '目標：用資料科學做金融防詐'],
-      afterQuote: 'Having witnessed the devastation of financial scams when working in the insurance industry, I was inspired to develop solutions to protect people from such threats.',
-      explain: '經歷都是原本就有的。改的是把每一題都綁回同一個目標，「為什麼讀這個學程」就有了答案。' },
-    { kind: 'thread', label: '社會科學跨領域',
+      who: 'H 同學｜英文系、輔系資工，金融業 System Analyst。錄取 Tilburg、Antwerp、VU Amsterdam、Trier。',
+      beforeLabel: '同一份申請，三種職涯目標',
+      before: ['動機：想用科技解決「更大的社會問題」', '職涯目標：綠能產業的 data scientist', '選 Tilburg：喜歡小城市、靠近森林'],
+      beforeEn: '…a change to a smaller, quieter city such as Tilburg, in particular the proximity to forests appealing to the nature lover in me.',
+      afterLabel: '每一題，都回到同一條主線',
+      after: ['在保險業看見金融詐騙的受害者', 'ML＋NLP 能抓出詐騙，英文＋資工背景剛好接上', '目標：用資料科學做金融防詐'],
+      afterEn: '<mark>Having witnessed the devastation of financial scams when working in the insurance industry, I was inspired to develop solutions to protect people from such threats.</mark>',
+      explain: '經歷都是原本就有的。改的是每一題都綁回同一個目標。' },
+    { kind: 'case', label: '社會科學跨領域',
       headline: '外交系 → 錄取歐洲聯合碩士 JIMiSD 永續發展（University of Graz）',
-      who: 'C 同學｜外交系大四。Joint International Master’s Programme in Sustainable Development，Graz 入學。',
-      beforeLabel: 'BEFORE｜關心環境，但外交背景放在角落',
-      beforeChips: ['開頭：淨灘、辦無塑市集，熱情很真', '職涯：聯合國、政府、企業永續經理都考慮', '方向：讀碩士時再研究'],
-      beforeQuote: 'As an undergraduate student, my professional outlook is open to exploration.',
-      afterLabel: 'AFTER｜外交背景放到信的中心',
-      afterChain: ['環境問題跨國界，要靠各國一起談', '議題怎麼被排上國際議程，靠的是外交與談判', '還缺環境科學的跨領域訓練，所以來讀', '目標：在國際組織推動永續議程'],
-      afterQuote: 'Dealing with cross-boundary and multi-faceted environmental issues require international cooperation, and this is where my robust understanding of diplomacy … becomes instrumental.',
-      explain: '背景還是外交系。改的是讓它變成信的核心：環境問題要靠各國協商，外交訓練正好用得上。' },
-    { kind: 'thread', label: '非電資跨資訊',
+      who: 'C 同學｜政大外交系大四，曾到德國交換一年。Graz 入學、Utrecht 專攻。',
+      beforeLabel: '先講大道理，外交背景像在道歉',
+      before: ['開頭花一整段定義「環境治理」，讀不到你是誰', '外交背景寫成「跟環境不直接相關」', '想去的地方太多，最後說「讀碩士再探索」'],
+      beforeEn: 'While my academic background in diplomacy isn’t directly aligned with environmental studies, I’ve come to realize that no single major can comprehensively serve this area.',
+      afterLabel: '外交背景變成解題的工具',
+      after: ['開頭就交代目標：進國際組織推動永續議程', '環境問題要靠各國談判，外交訓練正好用得上', '還缺環境科學，指名 Graz、Utrecht 的課程來補'],
+      afterEn: '<mark>Dealing with cross-boundary and multi-faceted environmental issues requires international cooperation, and this is where my robust understanding of diplomacy … becomes instrumental.</mark>',
+      explain: '經歷完全一樣。舊版把外交背景當缺點解釋，新版把它當解決問題的工具。',
+      link: ['https://www.der-shine.com/post/master_university_of_graz_and_utrecht_university', '看 C 同學的完整分享'] },
+    { kind: 'case', label: '非電資跨資訊',
       headline: '大學非電資科系 → 錄取新加坡國立大學 NUS Master of Computing',
       who: '倪同學｜大學非電資科系，兩年科技業經驗，跨領域申請 26 Fall NUS Master of Computing。',
-      beforeLabel: 'BEFORE｜用 AI 和模板，寫出來卻空洞',
-      beforeChips: ['用 AI 產出看起來專業的詞彙', '模仿網路上成功的模板', '寫完連自己都不信服'],
-      afterLabel: 'AFTER｜挖出被忽略的亮點，對接課程',
-      afterChain: ['顧問追問工作細節：最底層的技術邏輯是什麼？', '挖出原本忽略的亮點', '「非本科」轉成跨學科融合的優勢', '對接 NUS 課程設置：你的背景，是他們缺的那塊拼圖'],
-      explain: '經歷都是原本就有的。改的是從「我不是本科生」，變成「我的背景，正是這個課程缺的那塊拼圖」。',
+      beforeLabel: '用 AI 和模板，寫出來卻空洞',
+      before: ['用 AI 產出看起來專業的詞彙', '模仿網路上成功的模板', '寫完連自己都不信服'],
+      afterLabel: '挖出被忽略的亮點，對接課程',
+      after: ['顧問追問工作細節，挖出原本忽略的亮點', '「非本科」轉成跨學科的優勢', '對接 NUS 課程：你的背景正是他們缺的拼圖'],
+      explain: '經歷都是原本就有的。改的是從「我不是本科生」，變成「我正是這個課程缺的那塊拼圖」。',
       link: ['https://www.der-shine.com/post/ni-study-in-singapore', '看倪同學的完整分享'] },
     { kind: 'simple', label: '被拒之後', who: '培同學｜國企系', from: '被洪堡大學拒絕', to: '補件說明後翻盤錄取，最後拿到 3 個 offer，選擇就讀 FAU' }
   ];
+
 
   
   function $(s, r) { return (r || document).querySelector(s); }
@@ -814,19 +828,13 @@ document.documentElement.className += ' js';
   function head(c) { return '<h3 class="headline">' + esc(c.headline) + '</h3><p class="who">' + esc(c.who) + '</p>'; }
   function lbl(word, text) { return '<p class="lbl"><span class="latin">' + word + '</span><span>' + esc(text.replace(/^(BEFORE|AFTER)｜/, '')) + '</span></p>'; }
   function renderCase(c) {
-    if (c.kind === 'compare') {
+    if (c.kind === 'case') {
+      var pts = function (list, cls) { return '<' + (cls === 'chain' ? 'ol' : 'ul') + ' class="' + cls + '">' + list.slice(0, 3).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</' + (cls === 'chain' ? 'ol' : 'ul') + '>'; };
       return '<div class="case">' + head(c) + '<div class="ba">' +
-        '<div class="doc before">' + lbl('Before', c.beforeLabel) + '<p class="en" lang="en">' + esc(c.beforeText) + '</p></div>' +
-        '<div class="doc after">' + lbl('After', c.afterLabel) + '<p class="en" lang="en">' + c.afterHtml + '</p></div></div>' +
-        (c.quote ? '<p class="quote">' + esc(c.quote) + '<small>' + esc(c.quoteBy || '') + '</small></p>' : '') + '</div>';
-    }
-    if (c.kind === 'thread') {
-      var chips = '<ul class="bullets">' + c.beforeChips.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>';
-      var chain = '<ol class="chain">' + c.afterChain.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ol>';
-      return '<div class="case">' + head(c) + '<div class="ba">' +
-        '<div class="doc before">' + lbl('Before', c.beforeLabel) + chips + (c.beforeQuote ? '<p class="q" lang="en">“' + esc(c.beforeQuote) + '”</p>' : '') + '</div>' +
-        '<div class="doc after">' + lbl('After', c.afterLabel) + chain + (c.afterQuote ? '<p class="q" lang="en"><mark>“' + esc(c.afterQuote) + '”</mark></p>' : '') + '</div></div>' +
+        '<div class="doc before">' + lbl('Before', c.beforeLabel) + pts(c.before, 'bullets') + (c.beforeEn ? '<p class="q" lang="en">“' + esc(c.beforeEn) + '”</p>' : '') + '</div>' +
+        '<div class="doc after">' + lbl('After', c.afterLabel) + pts(c.after, 'chain') + (c.afterEn ? '<p class="q" lang="en">“' + c.afterEn + '”</p>' : '') + '</div></div>' +
         '<p class="explain">' + esc(c.explain) + '</p>' +
+        (c.quote ? '<p class="quote">' + esc(c.quote) + '<small>' + esc(c.quoteBy || '') + '</small></p>' : '') +
         (c.link ? '<p><a href="' + esc(c.link[0]) + '" target="_blank" rel="noopener" class="linkish">' + esc(c.link[1]) + ' →</a></p>' : '') + '</div>';
     }
     return '<div class="case"><div class="simple"><p class="who">' + esc(c.who) + '</p><p class="from">' + esc(c.from) + '</p><p class="to">→ ' + esc(c.to) + '</p></div></div>';
