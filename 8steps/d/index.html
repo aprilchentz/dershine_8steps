@@ -143,7 +143,7 @@ html{scroll-behavior:smooth}
 </div>
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
 <div><p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 26px; font-weight: 900; color: #E3C77A">300+</p><p style="margin: 0; font-size: 13px; color: #C9D3C2">份動機信、履歷修改</p></div>
-<div><p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 26px; font-weight: 900; color: #E3C77A">45+</p><p style="margin: 0; font-size: 13px; color: #C9D3C2">份錄取（2025–26 申請季）</p></div>
+<div><p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 26px; font-weight: 900; color: #E3C77A">50+</p><p style="margin: 0; font-size: 13px; color: #C9D3C2">份錄取（2025–26 申請季）</p></div>
 <div><p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 26px; font-weight: 900; color: #E3C77A">3–4 成</p><p style="margin: 0; font-size: 13px; color: #C9D3C2">學員跨領域錄取</p></div>
 </div>
 <div style="border: 1px solid #4d6b52; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 14px">
@@ -249,7 +249,7 @@ html{scroll-behavior:smooth}
   // compare 的 afterHtml 允許 <mark>，其餘欄位皆為純文字。
   var CASES = [
     { kind: 'compare', label: '設計轉商',
-      headline: '產品設計背景、7 年行銷工作 → 德國、荷蘭、愛爾蘭、瑞典 12 份錄取',
+      headline: '產品設計背景、7 年行銷工作 → 德國、荷蘭、愛爾蘭、瑞典 10 所學校、11 個學程錄取',
       who: '馬同學，轉領域申請數位商業，包括錄取率約 5% 的 FH Münster。同一段經歷，改的是說話的順序。',
       beforeLabel: 'BEFORE｜場景 → 細節 → 感想 → 重點？',
       beforeText: 'I was tasked with leading a major digital transformation. Expecting a structured database to guide my decisions, I was instead handed a spreadsheet personally maintained by the CEO—filled not with validated data, but with subjective opinions and fragments of unverified conversations…',
@@ -276,8 +276,17 @@ html{scroll-behavior:smooth}
       afterChain: ['環境問題跨國界，要靠各國一起談', '議題怎麼被排上國際議程，靠的是外交與談判', '還缺環境科學的跨領域訓練，所以來讀', '目標：在國際組織推動永續議程'],
       afterQuote: 'Dealing with cross-boundary and multi-faceted environmental issues require international cooperation, and this is where my robust understanding of diplomacy … becomes instrumental.',
       explain: '背景還是外交系。改的是讓它變成信的核心：環境問題要靠各國協商，外交訓練正好用得上。' },
+    { kind: 'thread', label: '非電資跨資訊',
+      headline: '大學非電資科系 → 錄取新加坡國立大學 NUS Master of Computing',
+      who: '倪同學｜大學非電資科系，兩年科技業經驗，跨領域申請 26 Fall NUS Master of Computing。',
+      beforeLabel: 'BEFORE｜用 AI 和模板，寫出來卻空洞',
+      beforeChips: ['用 AI 產出看起來專業的詞彙', '模仿網路上成功的模板', '寫完連自己都不信服'],
+      afterLabel: 'AFTER｜挖出被忽略的亮點，對接課程',
+      afterChain: ['顧問追問工作細節：最底層的技術邏輯是什麼？', '挖出原本忽略的亮點', '「非本科」轉成跨學科融合的優勢', '對接 NUS 課程設置：你的背景，是他們缺的那塊拼圖'],
+      explain: '經歷都是原本就有的。改的是從「我不是本科生」，變成「我的背景，正是這個課程缺的那塊拼圖」。',
+      link: ['https://www.der-shine.com/post/ni-study-in-singapore', '看倪同學的完整分享'] },
     { kind: 'simple', label: '理工', who: '周同學｜低 GPA', from: 'GPA 2.9、7 封拒信', to: '重整 CV 和動機信，錄取 Hochschule Darmstadt 電機碩士' },
-    { kind: 'simple', label: '被拒之後', who: '培凱｜國企系', from: '被洪堡大學拒絕', to: '補件說明後翻盤錄取，最後拿到 2 個 offer' }
+    { kind: 'simple', label: '被拒之後', who: '培同學｜國企系', from: '被洪堡大學拒絕', to: '補件說明後翻盤錄取，最後拿到 3 個 offer，選擇就讀 FAU' }
   ];
 
   // ===== 小工具 =====
@@ -430,11 +439,12 @@ html{scroll-behavior:smooth}
         '<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 12px">' +
         '<div style="background: #FFFDF7; border: 1px solid #E2D9C3; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">' +
         '<p style="margin: 0; font-size: 14px; font-weight: 700; color: #6b4a3a">' + esc(c.beforeLabel) + '</p>' + chips +
-        '<p lang="en" style="margin: 4px 0 0; font-size: 14px; color: #6b7a6f; font-family: Georgia, serif; line-height: 1.7; border-top: 1px dashed #E2D9C3; padding-top: 10px">“' + esc(c.beforeQuote) + '”</p></div>' +
+        (c.beforeQuote ? '<p lang="en" style="margin: 4px 0 0; font-size: 14px; color: #6b7a6f; font-family: Georgia, serif; line-height: 1.7; border-top: 1px dashed #E2D9C3; padding-top: 10px">“' + esc(c.beforeQuote) + '”</p>' : '') + '</div>' +
         '<div style="background: #FFFDF7; border: 2px solid #A9832E; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">' +
         '<p style="margin: 0; font-size: 14px; font-weight: 700; color: #2F4A34">' + esc(c.afterLabel) + '</p>' + chain +
-        '<p lang="en" style="margin: 4px 0 0; font-size: 14px; font-family: Georgia, serif; line-height: 1.7; border-top: 1px dashed #E2D9C3; padding-top: 10px"><mark>“' + esc(c.afterQuote) + '”</mark></p></div></div>' +
-        '<p style="margin: 0; font-size: 15px; color: #4a5a4f">' + esc(c.explain) + '</p></div>';
+        (c.afterQuote ? '<p lang="en" style="margin: 4px 0 0; font-size: 14px; font-family: Georgia, serif; line-height: 1.7; border-top: 1px dashed #E2D9C3; padding-top: 10px"><mark>“' + esc(c.afterQuote) + '”</mark></p>' : '') + '</div></div>' +
+        '<p style="margin: 0; font-size: 15px; color: #4a5a4f">' + esc(c.explain) + '</p>' +
+        (c.link ? '<p style="margin: 0; font-size: 15px"><a href="' + esc(c.link[0]) + '" target="_blank" rel="noopener" style="font-weight: 700">' + esc(c.link[1]) + ' →</a></p>' : '') + '</div>';
     }
     return '<div style="background: #FFFDF7; border: 2px solid #A9832E; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px">' +
       '<p style="margin: 0; font-size: 14px; color: #55665a">' + esc(c.who) + '</p>' +
