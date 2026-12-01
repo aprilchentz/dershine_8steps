@@ -492,7 +492,8 @@ html{scroll-behavior:smooth}
   $('#price').textContent = inT1 ? 'NT$1,880' : inT2 ? 'NT$1,980' : 'NT$3,680';
   $('#tierLabel').textContent = inT1 ? '12/10 前早鳥' : inT2 ? '12/31 前最後一波早鳥' : '課程定價';
   $('#tierNote').textContent = inT1 ? '12/11–12/31 NT$1,980・之後恢復原價 NT$3,680' : inT2 ? '1/1 起恢復原價 NT$3,680' : '2027/01/25 開課・終身觀看';
-  $('#stickyText').textContent = inT1 ? '12/10 前早鳥 NT$1,880' : inT2 ? '12/31 前早鳥 NT$1,980' : '線上課程 NT$3,680';
+  var STRIKE = ' <span style="text-decoration: line-through; color: #A9B5A6; font-weight: 400; font-size: 13px">NT$3,680</span>';
+  $('#stickyText').innerHTML = inT1 ? '12/10 前早鳥 NT$1,880' + STRIKE : inT2 ? '12/31 前早鳥 NT$1,980' + STRIKE : '線上課程 NT$3,680';
 
   // ===== instantBonus / 試看 =====
   $('#bonusCard').hidden = !CONFIG.instantBonus;
