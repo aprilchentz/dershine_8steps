@@ -227,6 +227,29 @@ mark{background:linear-gradient(transparent 55%,rgba(200,220,74,.75) 55%);color:
 .res li{padding:16px 12px 16px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:500;display:flex;gap:10px;align-items:baseline}
 .res li span{font-family:var(--latin);color:var(--brass);font-size:16px}
 .sub-h{font-size:13px;letter-spacing:.2em;font-weight:700;color:var(--muted);margin-bottom:14px}
+.kit{display:flex;flex-direction:column;gap:20px}
+.kit-k{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.24em;color:var(--brass)}
+.kit-k::after{content:"";flex:1;height:1px;background:currentColor;opacity:.35}
+.kit-h{font-family:var(--serif);font-size:clamp(22px,4.6vw,28px);font-weight:600;line-height:1.4;margin-top:-6px}
+.kit-h em{font-style:normal;background:linear-gradient(transparent 62%,rgba(200,220,74,.55) 62%)}
+.kit-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.kit-grid li{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;padding:16px 8px 18px;min-height:168px;border-radius:4px;
+  background:linear-gradient(180deg,#FFFEFA 0%,#F7F4E8 100%);
+  box-shadow:0 0 0 1px rgba(20,40,28,.08),0 1px 0 rgba(255,255,255,.9) inset,0 18px 28px -22px rgba(20,40,28,.45);
+  transition:transform .25s ease,box-shadow .25s ease}
+.kit-grid li::before{content:"";position:absolute;left:14px;right:14px;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--brass-soft),transparent);opacity:.9}
+@media (hover:hover){.kit-grid li:hover{transform:translateY(-3px);box-shadow:0 0 0 1px rgba(20,40,28,.12),0 24px 34px -22px rgba(20,40,28,.5)}}
+.kit-grid .rn{align-self:flex-start;font-family:var(--latin);font-style:italic;font-size:15px;color:var(--brass);line-height:1;padding-left:4px}
+.kit-grid .ri{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;color:var(--ink);margin-top:-4px;
+  background:radial-gradient(circle at 50% 35%,#FFFFFF 0%,#F1EEDF 70%);box-shadow:0 0 0 1px rgba(168,135,79,.28),0 0 0 5px rgba(250,249,241,.9),0 0 0 6px rgba(168,135,79,.14)}
+.kit-grid .ri svg{width:42px;height:42px;display:block}
+.kit-grid .ri svg [stroke-width]{stroke-width:1.4}
+.kit-grid .ri .acc{stroke:var(--green);fill:rgba(200,220,74,.6)}
+.kit-grid b{font-family:var(--serif);font-size:14.5px;font-weight:600;line-height:1.45;letter-spacing:.02em;word-break:keep-all;color:var(--ink)}
+.kit-note{display:flex;align-items:stretch;border-radius:3px;overflow:hidden;background:var(--ink);color:var(--paper);font-size:14px;line-height:1.6}
+.kit-note .tag{flex:none;display:flex;align-items:center;padding:10px 14px;background:var(--green-2);color:var(--brass-soft);font-size:12px;font-weight:700;letter-spacing:.14em}
+.kit-note .txt{padding:10px 14px}
+.kit-note mark{background:none;color:var(--lime);font-weight:700;padding:0;white-space:nowrap}
 .res-banner{margin:0;border:1px solid var(--line);border-radius:3px;overflow:hidden;background:var(--sheet)}
 .res-banner img{display:block;width:100%;height:auto}
 .not-for{margin-top:22px;font-size:14px;color:var(--muted);border-left:2px solid var(--line);padding-left:14px}
@@ -566,7 +589,12 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
         </ol>
       </div>
       <div class="reveal">
-        <figure class="res-banner"><img src="../assets/banner_resources.jpg" width="1200" height="1500" loading="lazy" alt="買完課，你可以直接開始寫：課程附贈 6 大實用資源——課堂筆記、動機信模板、CV 履歷模板、送出前 AI 健檢指令包、面試追問指令包、面試實戰題型整理；學員專屬加購 7 折：留學動機信單次修改、履歷單次修改"></figure>
+        <div class="kit">
+          <p class="kit-k">INCLUDED · 6 份可帶走的資源</p>
+          <p class="kit-h">買完課，你可以<em>直接開始寫</em></p>
+          <ul class="kit-grid"><li><span class="rn">01</span><span class="ri" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect class="acc" x="15" y="9" width="24" height="31" rx="2"/><rect x="11" y="7" width="24" height="33" rx="2" fill="var(--sheet)"/><path d="M11 13h-2M11 20h-2M11 27h-2M11 34h-2"/><path d="M17 15h12M17 21h12M17 27h8"/></svg></span><b>課堂筆記</b></li><li><span class="rn">02</span><span class="ri" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="8" width="28" height="34" rx="2"/><path d="M16 15h16M16 21h16M16 27h16M16 33h10"/><path class="acc" d="M30 36l6-6 3 3-6 6h-3z"/></svg></span><b>動機信模板</b></li><li><span class="rn">03</span><span class="ri" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="8" width="28" height="34" rx="2"/><circle class="acc" cx="19" cy="18" r="4"/><path d="M27 16h6M27 20h6M16 28h16M16 33h16"/></svg></span><b>CV 履歷模板</b></li><li><span class="rn">04</span><span class="ri" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="10" width="24" height="31" rx="2"/><path d="M14 18l2 2 4-4M14 26l2 2 4-4M14 34l2 2 4-4M23 18h5M23 26h5M23 34h5"/><path class="acc" d="M37 7v8M33 11h8M39 19v5M36.5 21.5h5"/></svg></span><b>送出前 AI <wbr>健檢指令包</b></li><li><span class="rn">05</span><span class="ri" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12h22v15H17l-6 5v-5H7z"/><path class="acc" d="M21 31v3h12l6 5v-5h3V19h-9"/><path d="M15.5 17.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.6M18 24.5v.01"/></svg></span><b>面試追問<wbr>指令包</b></li><li><span class="rn">06</span><span class="ri" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect class="acc" x="16" y="7" width="24" height="30" rx="2"/><rect x="12" y="11" width="24" height="30" rx="2" fill="var(--sheet)"/><path d="M17 19h14M17 25h14M17 31h9"/></svg></span><b>面試實戰<wbr>題型整理</b></li></ul>
+          <p class="kit-note"><span class="tag">課程版指令包</span><span class="txt">先指出問題與原因，再給你<mark>改寫建議</mark>。</span></p>
+        </div>
         <p class="not-for">課程不涵蓋：代寫、作品集、選校與職涯定位。需要一對一把關，學員可以 7 折加購修改服務（見常見問題）。</p>
       </div>
     </div>
