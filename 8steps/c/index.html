@@ -46,6 +46,9 @@ html{scroll-behavior:smooth}
 </div>
 </header>
 
+<!-- 常駐列放在這個容器的最後面：滑過第一屏（提示詞）之前，使用者看不到它 -->
+<div>
+
 <section style="padding: 56px 20px">
 <div style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
 <p style="margin: 0; font-size: 14px; font-weight: 700; color: #7A5E1E; letter-spacing: 0.12em">AI 會回你什麼</p>
@@ -90,9 +93,6 @@ html{scroll-behavior:smooth}
 </div>
 </section>
 
-<!-- 常駐列放在這個容器的最後面：滑到這個區域之前，使用者看不到它 -->
-<div>
-
 <section style="padding: 56px 20px">
 <div style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
 <p style="margin: 0; font-size: 14px; font-weight: 700; color: #7A5E1E; letter-spacing: 0.12em">跑完診斷之後</p>
@@ -100,15 +100,25 @@ html{scroll-behavior:smooth}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 12px">
 <div style="background: #FFFDF7; border: 1px solid #E2D9C3; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 8px">
 <p style="margin: 0; font-size: 13px; font-weight: 700; color: #55665a">自己改</p>
-<p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 19px; font-weight: 700">知道問題在哪，也知道怎麼改</p>
-<p style="margin: 0; font-size: 15px; color: #4a5a4f">用這組提示詞反覆跑，每改一版就再診斷一次。免費。</p>
+<p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 19px; font-weight: 700">知道缺什麼，但故事要自己挖</p>
+<p style="margin: 0; font-size: 15px; color: #4a5a4f">AI 能指出你的信缺了什麼，卻不會替你找出「你的故事」該從哪個角度切進去。這一步最容易卡住，也最花時間。</p>
 </div>
 <div style="background: #2F4A34; color: #F8F4EA; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 8px">
 <p style="margin: 0; font-size: 13px; font-weight: 700; color: #E3C77A">跟著課程改</p>
-<p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 19px; font-weight: 700">知道問題在哪，不知道怎麼下筆</p>
-<p style="margin: 0; font-size: 15px; color: #E6EBDF">課程拆解每一段怎麼寫，附動機信模板。課程版指令會在診斷後，再給你改寫建議。</p>
+<p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 19px; font-weight: 700">不用自己絞盡腦汁，把切角抓出來</p>
+<p style="margin: 0; font-size: 15px; color: #E6EBDF">同一段經歷，換一個切入角度，就是完全不同的一封信。課程帶你挖出自己的故事，再對應到每一個學程。</p>
 <a href="#course" style="align-self: flex-start; color: #E3C77A; font-weight: 700; text-decoration: none; border-bottom: 2px solid #E3C77A; padding: 6px 0; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">看課程內容 ↓</a>
 </div>
+</div>
+<div style="margin-top: 12px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: 20px; font-weight: 700; line-height: 1.5">同一個故事，用不同角度，打中不同的學程。</p>
+<p style="margin: 0; font-size: 15px; color: #4a5a4f">馬同學的分享：設計背景、行銷工作，申請橫跨數位創新、消費者研究、資料科學，最後用同一份底稿，切出不同的版本。</p>
+<div id="videoBox" style="position: relative; width: 100%; aspect-ratio: 16 / 9; background: #24392A; border-radius: 16px; overflow: hidden">
+<button id="videoBtn" type="button" aria-label="播放學員分享影片" style="position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: none; cursor: pointer; background: #24392A url('https://i.ytimg.com/vi/kna3M3Vphbs/hqdefault.jpg') center / cover no-repeat">
+<span style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 68px; height: 68px; border-radius: 50%; background: #E3C77A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="#24392A"><path d="M8 5v14l11-7z"/></svg></span>
+</button>
+</div>
+<p style="margin: 0; font-size: 14px; color: #55665a">影片：學員分享留德青山改求學動機信（<a href="https://youtu.be/kna3M3Vphbs" target="_blank" rel="noopener">在 YouTube 開啟</a>）</p>
 </div>
 </div>
 </section>
@@ -280,11 +290,11 @@ html{scroll-behavior:smooth}
       var b = document.createElement('button');
       b.type = 'button';
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      b.style.cssText = 'display: flex; align-items: flex-start; gap: 14px; text-align: left; width: 100%; font-family: inherit; color: #24392A; cursor: pointer; border-radius: 14px; padding: 14px 16px; min-height: 44px; ' +
+      b.style.cssText = 'display: flex; align-items: center; gap: 14px; text-align: left; width: 100%; font-family: inherit; color: #24392A; cursor: pointer; border-radius: 14px; padding: 16px 18px; min-height: 44px; ' +
         (on ? 'background: #F6EDD3; border: 2px solid #A9832E;' : 'background: #FFFDF7; border: 2px solid #E2D9C3;');
-      b.innerHTML = '<span aria-hidden="true" style="flex: none; width: 26px; height: 26px; margin-top: 2px; border-radius: 7px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 16px; ' +
+      b.innerHTML = '<span aria-hidden="true" style="flex: none; width: 26px; height: 26px; border-radius: 7px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 16px; ' +
         (on ? 'background: #2F4A34; color: #E3C77A;' : 'background: #FFFDF7; border: 2px solid #A9B5A6;') + '">' + (on ? '✓' : '') + '</span>' +
-        '<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 17px">' + esc(x[0]) + '</span><span style="font-size: 14px; color: #55665a">' + esc(x[1]) + '</span></span>';
+        '<span style="font-weight: 700; font-size: 18px; line-height: 1.5; align-self: center">' + esc(x[0]) + '</span>';
       b.addEventListener('click', function () {
         checked = on ? checked.filter(function (j) { return j !== i; }) : checked.concat([i]);
         track('checklist_toggle', { checked_count: checked.length });
@@ -372,6 +382,12 @@ html{scroll-behavior:smooth}
   var MSG_SAMPLE = '已複製馬同學的範例。下一步：直接貼到 AI，看委員會怎麼評。';
   copyBtn.addEventListener('click', function () { doCopy(PROMPT, 'prompt_copy', copyBtn, '一鍵複製', MSG_OWN); });
   sampleBtn.addEventListener('click', function () { doCopy(SAMPLE_PROMPT, 'sample_copy', sampleBtn, '沒有初稿？用馬同學的範例先試跑', MSG_SAMPLE); });
+
+  // ===== 影片（點擊才載入 YouTube）=====
+  $('#videoBtn').addEventListener('click', function () {
+    track('video_play');
+    $('#videoBox').innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/kna3M3Vphbs?autoplay=1&rel=0" title="學員分享留德青山改求學動機信" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+  });
 
   // ===== LINE =====
   var lineLink = $('#lineLink');

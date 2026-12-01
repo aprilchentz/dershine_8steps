@@ -14,14 +14,14 @@
 (function () {
   var KEY = 'ds_lp_variant';
   var v = null;
-  var m = /[?&]v=([ac])(?:&|$)/.exec(location.search);
+  var m = /[?&]v=([acd])(?:&|$)/.exec(location.search);
   if (m) v = m[1];
   try {
     if (v) {
       localStorage.setItem(KEY, v);
     } else {
       var saved = localStorage.getItem(KEY);
-      if (saved === 'a' || saved === 'c') v = saved;
+      if (saved === 'a' || saved === 'c' || saved === 'd') v = saved;
     }
   } catch (e) {}
   if (!v) {
@@ -29,7 +29,7 @@
     try { localStorage.setItem(KEY, v); } catch (e) {}
   }
   // 保留原本的 query string（UTM 等），但拿掉測試用的 v 參數
-  var qs = location.search.replace(/([?&])v=[ac](&|$)/, function (_, a, b) { return b ? a : ''; }).replace(/[?&]$/, '');
+  var qs = location.search.replace(/([?&])v=[acd](&|$)/, function (_, a, b) { return b ? a : ''; }).replace(/[?&]$/, '');
   location.replace(v + '/' + qs + location.hash);
 })();
 </script>
