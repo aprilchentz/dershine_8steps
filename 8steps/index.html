@@ -15,7 +15,7 @@
   // 2026/12/01：A 版停用，隨機分流改為 C／E 各 50%。D 只用 ?v=d 指定（面試主題 Reels 專用）。
   var KEY = 'ds_lp_variant';
   var v = null;
-  var m = /[?&]v=([acde])(?:&|$)/.exec(location.search);
+  var m = /[?&]v=([cde])(?:&|$)/.exec(location.search);
   if (m) v = m[1];
   try {
     if (v) {
@@ -29,7 +29,7 @@
   if (!v) v = Math.random() < 0.5 ? 'c' : 'e';
   try { localStorage.setItem(KEY, v); } catch (e) {}
   // 保留原本的 query string（UTM 等），但拿掉測試用的 v 參數
-  var qs = location.search.replace(/([?&])v=[acde](&|$)/, function (_, a, b) { return b ? a : ''; }).replace(/[?&]$/, '');
+  var qs = location.search.replace(/([?&])v=[cde](&|$)/, function (_, a, b) { return b ? a : ''; }).replace(/[?&]$/, '');
   location.replace(v + '/' + qs + location.hash);
 })();
 </script>
