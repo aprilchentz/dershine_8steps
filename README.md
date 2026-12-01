@@ -1,4 +1,4 @@
-# 動機信 Landing Page（A/C 版分流測試）
+# 動機信 Landing Page（C/E 版分流測試）
 
 - 網址：https://onlinecourse.der-shine.com/8steps/
 - `8steps/` 分流頁：50/50 隨機導到 `/c/` 或 `/e/`；`?v=c` / `?v=d` / `?v=e` 強制指定（D 只用指定）
