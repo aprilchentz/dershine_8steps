@@ -36,6 +36,7 @@ html{scroll-behavior:smooth}
 </div>
 <pre id="promptBox" style="margin: 0; padding: 18px; white-space: pre-wrap; font-family: 'Noto Sans TC', sans-serif; font-size: 15px; line-height: 1.8; color: #24392A; max-height: 240px; overflow-y: auto"></pre>
 </div>
+<button id="sampleBtn" type="button" style="align-self: flex-start; background: transparent; color: #E3C77A; border: 2px solid #E3C77A; border-radius: 999px; padding: 8px 20px; min-height: 44px; font-weight: 700; font-size: 15px; font-family: inherit; cursor: pointer">沒有初稿？用馬同學的範例先試跑</button>
 <p id="copiedMsg" role="status" hidden style="margin: 0; font-size: 15px; color: #E3C77A; font-weight: 700">已複製。下一步：貼到 AI，填上學程名稱和你的初稿。</p>
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; font-size: 14px; color: #C9D3C2">
 <div style="border-top: 2px solid #E3C77A; padding-top: 8px"><span style="color: #E3C77A; font-weight: 700">1</span>　複製提示詞</div>
@@ -49,7 +50,7 @@ html{scroll-behavior:smooth}
 <div style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
 <p style="margin: 0; font-size: 14px; font-weight: 700; color: #7A5E1E; letter-spacing: 0.12em">AI 會回你什麼</p>
 <h2 style="margin: 0; font-family: 'Noto Serif TC', serif; font-size: clamp(24px, 4.4vw, 32px); line-height: 1.4">一份分數，加上到 9 分還差的 3 件事。</h2>
-<p style="margin: 0; color: #55665a; font-size: 15px">示意：把下方馬同學的初稿段落丟進去，AI 大致會這樣回。</p>
+<p style="margin: 0; color: #55665a; font-size: 15px">示意：把馬同學的初稿段落丟進去，AI 大致會這樣回。沒有初稿的話，按上方「用馬同學的範例先試跑」，就能自己看看。</p>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <div style="align-self: flex-end; max-width: 82%; background: #2F4A34; color: #F8F4EA; border-radius: 16px 16px 4px 16px; padding: 12px 16px; font-size: 14px">【我要申請的學校與學程】FH Münster, M.A. Digital Business…<br>【我的動機信】I was tasked with leading a major digital transformation…</div>
 <div style="align-self: flex-start; max-width: 92%; background: #FFFDF7; border: 1px solid #E2D9C3; border-radius: 16px 16px 16px 4px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; font-size: 15px">
@@ -308,7 +309,12 @@ html{scroll-behavior:smooth}
   promptBox.textContent = PROMPT;
   var copyTimer;
 
-  function selectPrompt() {
+  var SAMPLE_PROGRAM = 'FH Münster, M.A. Digital Business and Innovation Management';
+  var SAMPLE_LETTER = 'I was tasked with leading a major digital transformation. Expecting a structured database to guide my decisions, I was instead handed a spreadsheet personally maintained by the CEO—filled not with validated data, but with subjective opinions and fragments of unverified conversations. I realized then that critical business decisions were being driven by intuition rather than a true understanding of digital markets.';
+  var SAMPLE_PROMPT = PROMPT.replace('〔例：FH Münster, M.A. Digital Business and Innovation Management〕', SAMPLE_PROGRAM).replace('〔貼上〕', SAMPLE_LETTER);
+  var sampleBtn = $('#sampleBtn');
+
+  function selectBox() {
     try {
       var range = document.createRange();
       range.selectNodeContents(promptBox);
@@ -317,9 +323,9 @@ html{scroll-behavior:smooth}
       sel.addRange(range);
     } catch (e) {}
   }
-  function execCopy() {
+  function execCopy(text) {
     var ta = document.createElement('textarea');
-    ta.value = PROMPT;
+    ta.value = text;
     ta.className = 'sr-copy';
     ta.setAttribute('readonly', '');
     document.body.appendChild(ta);
@@ -333,35 +339,39 @@ html{scroll-behavior:smooth}
     document.body.removeChild(ta);
     return ok;
   }
-  function showCopied(label, showMsg) {
-    copyBtn.textContent = label;
-    copiedMsg.hidden = !showMsg;
-    clearTimeout(copyTimer);
-    copyTimer = setTimeout(function () {
-      copyBtn.textContent = '一鍵複製';
-      copiedMsg.hidden = true;
-    }, 4000);
-  }
-  function fallback() {
-    if (execCopy()) {
-      track('prompt_copy', { method: 'execCommand' });
-      showCopied('已複製 ✓', true);
-    } else {
-      selectPrompt();
-      track('prompt_copy', { method: 'manual' });
-      showCopied('已選取，請長按複製', false);
+  // text: 要複製的內容；evt: 事件名；btn/idle: 要變文字的按鈕與原文字；msg: 成功後的提示
+  function doCopy(text, evt, btn, idle, msg) {
+    function done(label, method, showMsg) {
+      track(evt, { method: method });
+      btn.textContent = label;
+      copiedMsg.textContent = msg;
+      copiedMsg.hidden = !showMsg;
+      clearTimeout(copyTimer);
+      copyTimer = setTimeout(function () {
+        btn.textContent = idle;
+        copiedMsg.hidden = true;
+        promptBox.textContent = PROMPT;
+      }, 4000);
     }
-  }
-  copyBtn.addEventListener('click', function () {
+    function fallback() {
+      if (execCopy(text)) {
+        done('已複製 ✓', 'execCommand', true);
+      } else {
+        promptBox.textContent = text;   // 手動複製：把要複製的內容放進框裡並選取
+        selectBox();
+        done('已選取，請長按複製', 'manual', false);
+      }
+    }
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(PROMPT).then(function () {
-        track('prompt_copy', { method: 'clipboard' });
-        showCopied('已複製 ✓', true);
-      }, fallback);
+      navigator.clipboard.writeText(text).then(function () { done('已複製 ✓', 'clipboard', true); }, fallback);
     } else {
       fallback();
     }
-  });
+  }
+  var MSG_OWN = '已複製。下一步：貼到 AI，填上學程名稱和你的初稿。';
+  var MSG_SAMPLE = '已複製馬同學的範例。下一步：直接貼到 AI，看委員會怎麼評。';
+  copyBtn.addEventListener('click', function () { doCopy(PROMPT, 'prompt_copy', copyBtn, '一鍵複製', MSG_OWN); });
+  sampleBtn.addEventListener('click', function () { doCopy(SAMPLE_PROMPT, 'sample_copy', sampleBtn, '沒有初稿？用馬同學的範例先試跑', MSG_SAMPLE); });
 
   // ===== LINE =====
   var lineLink = $('#lineLink');
