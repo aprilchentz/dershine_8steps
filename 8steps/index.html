@@ -7,34 +7,34 @@
 <title>留德青山｜動機信提示詞</title>
 <meta property="og:title" content="讓 AI 當招生委員，幫你抓動機信的問題">
 <meta property="og:description" content="免費提示詞，複製貼上就能用。留德青山 Der Shine">
-<meta property="og:image" content="https://onlinecourse.der-shine.com/8steps/assets/og.jpg">
+<meta property="og:image" content="https://onlinecourse.der-shine.com/8steps/assets/og_v2.jpg">
 <meta property="og:type" content="website">
 <style>body{margin:0;background:#F8F4EA;color:#24392A;font-family:system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}a{color:#2F4A34;font-weight:700}</style>
 <script>
 (function () {
+  // 2026/12/01：A 版停用，隨機分流改為 C／E 各 50%。D 只用 ?v=d 指定（面試主題 Reels 專用）。
   var KEY = 'ds_lp_variant';
   var v = null;
-  var m = /[?&]v=([acd])(?:&|$)/.exec(location.search);
+  var m = /[?&]v=([acde])(?:&|$)/.exec(location.search);
   if (m) v = m[1];
   try {
     if (v) {
       localStorage.setItem(KEY, v);
     } else {
       var saved = localStorage.getItem(KEY);
-      if (saved === 'a' || saved === 'c' || saved === 'd') v = saved;
+      if (saved === 'a') saved = 'e';   // 之前分到 A 的人改看 E
+      if (saved === 'c' || saved === 'd' || saved === 'e') v = saved;
     }
   } catch (e) {}
-  if (!v) {
-    v = Math.random() < 0.5 ? 'a' : 'c';
-    try { localStorage.setItem(KEY, v); } catch (e) {}
-  }
+  if (!v) v = Math.random() < 0.5 ? 'c' : 'e';
+  try { localStorage.setItem(KEY, v); } catch (e) {}
   // 保留原本的 query string（UTM 等），但拿掉測試用的 v 參數
-  var qs = location.search.replace(/([?&])v=[acd](&|$)/, function (_, a, b) { return b ? a : ''; }).replace(/[?&]$/, '');
+  var qs = location.search.replace(/([?&])v=[acde](&|$)/, function (_, a, b) { return b ? a : ''; }).replace(/[?&]$/, '');
   location.replace(v + '/' + qs + location.hash);
 })();
 </script>
 </head>
 <body>
-<noscript><p>請開啟 JavaScript，或選擇：<a href="a/">版本 A</a>｜<a href="c/">版本 C</a></p></noscript>
+<noscript><p>請開啟 JavaScript，或選擇：<a href="c/">版本 C</a>｜<a href="e/">版本 E</a></p></noscript>
 </body>
 </html>
