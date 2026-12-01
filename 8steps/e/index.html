@@ -284,13 +284,14 @@ mark{background:linear-gradient(transparent 55%,rgba(200,220,74,.75) 55%);color:
 .flag.se{background:linear-gradient(90deg,transparent 30%,#FECC02 30% 46%,transparent 46%),linear-gradient(transparent 42%,#FECC02 42% 58%,transparent 58%),#006AA7}
 .flag.be{background:linear-gradient(90deg,#000 33.4%,#FDDA24 33.4% 66.6%,#EF3340 66.6%)}
 .flag.at{background:linear-gradient(#ED2939 33.4%,#fff 33.4% 66.6%,#ED2939 66.6%)}
+.flag.ie{background:linear-gradient(90deg,#169B62 33.4%,#fff 33.4% 66.6%,#FF883E 66.6%)}
 .flag.sg{background:radial-gradient(circle at 37% 27%,#EF3340 0 15%,transparent 16%),radial-gradient(circle at 30% 27%,#fff 0 17%,transparent 18%),linear-gradient(#EF3340 50%,#fff 50%)}
 .countries{margin-top:44px;display:flex;flex-direction:column;gap:16px}
 .countries .lbl{font-size:13px;letter-spacing:.2em;color:var(--brass-soft);font-weight:700}
 .countries .lbl b{font-family:var(--latin);font-size:22px;color:var(--paper);letter-spacing:.02em;margin:0 4px}
 .countries ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:14px 22px}
 .countries li{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;color:#E8EDE4;min-width:48px}
-@media (max-width:599px){.countries ul{display:grid;grid-template-columns:repeat(7,1fr);gap:0 4px}.countries li{min-width:0;font-size:12px;letter-spacing:0}.flag.lg{width:30px;height:30px}}
+@media (max-width:599px){.countries ul{display:grid;grid-template-columns:repeat(8,1fr);gap:0 2px}.countries li{min-width:0;font-size:11.5px;letter-spacing:0;white-space:nowrap}.flag.lg{width:30px;height:30px}}
 .register .intl{grid-column:1/-1}
 .register .intl ul{display:grid;grid-template-columns:1fr;column-gap:24px}
 @media (min-width:600px){.register .intl ul{grid-template-columns:1fr 1fr}}
@@ -653,11 +654,12 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
         <div><b>3–4<small style="font-size:.4em"> 成</small></b><span>學員跨領域錄取</span></div>
       </div>
       <div class="countries reveal">
-        <p class="lbl">錄取遍及<b>7</b>國</p>
+        <p class="lbl">錄取遍及<b>8</b>國</p>
         <ul>
           <li><span class="flag lg de" role="img" aria-label="德國國旗"></span>德國</li>
           <li><span class="flag lg nl" role="img" aria-label="荷蘭國旗"></span>荷蘭</li>
           <li><span class="flag lg fr" role="img" aria-label="法國國旗"></span>法國</li>
+          <li><span class="flag lg ie" role="img" aria-label="愛爾蘭國旗"></span>愛爾蘭</li>
           <li><span class="flag lg se" role="img" aria-label="瑞典國旗"></span>瑞典</li>
           <li><span class="flag lg be" role="img" aria-label="比利時國旗"></span>比利時</li>
           <li><span class="flag lg at" role="img" aria-label="奧地利國旗"></span>奧地利</li>
@@ -665,14 +667,17 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
         </ul>
       </div>
       <div class="register reveal">
-        <div class="intl"><h3><span class="h">德國以外</span> <b>8</b></h3><ul>
+        <div class="intl"><h3><span class="h">德國以外</span> <b>11</b></h3><ul>
           <li><span class="flag nl" aria-hidden="true"></span>Wageningen University<small>荷蘭</small></li>
           <li><span class="flag sg" aria-hidden="true"></span>National University of Singapore<small>新加坡</small></li>
           <li><span class="flag nl" aria-hidden="true"></span>Utrecht University<small>荷蘭</small></li>
           <li><span class="flag fr" aria-hidden="true"></span>ESSEC Business School<small>法國</small></li>
           <li><span class="flag nl" aria-hidden="true"></span>Tilburg University<small>荷蘭</small></li>
           <li><span class="flag se" aria-hidden="true"></span>Chalmers University of Technology<small>瑞典</small></li>
+          <li><span class="flag ie" aria-hidden="true"></span>University College Cork<small>愛爾蘭</small></li>
           <li><span class="flag be" aria-hidden="true"></span>University of Antwerp<small>比利時</small></li>
+          <li><span class="flag ie" aria-hidden="true"></span>Maynooth University<small>愛爾蘭</small></li>
+          <li><span class="flag ie" aria-hidden="true"></span>University of Galway<small>愛爾蘭</small></li>
           <li><span class="flag at" aria-hidden="true"></span>University of Graz<small>奧地利</small></li>
         </ul></div>
         <div class="tu"><h3><span class="h"><span class="flag de" aria-hidden="true"></span>TU9 理工大學聯盟</span> <b>4</b></h3><ul><li>TU München</li><li>TU Berlin</li><li>TU Dresden</li><li>RWTH Aachen</li></ul></div>
