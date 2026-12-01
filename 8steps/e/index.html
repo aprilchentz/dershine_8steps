@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#14281C;          /* 深墨綠：主背景、主文字 */
@@ -32,6 +32,7 @@
   --serif:'Noto Serif TC','Noto Serif CJK TC',serif;
   --sans:'Noto Sans TC','Noto Sans CJK TC',system-ui,sans-serif;
   --latin:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --en:'Source Serif 4',Georgia,'Times New Roman',serif;   /* 英文內文：比 Cormorant 粗、好讀 */
   --wrap:min(1080px,100% - 40px);
 }
 *{box-sizing:border-box}
@@ -177,12 +178,12 @@ mark{background:linear-gradient(transparent 55%,rgba(200,220,74,.75) 55%);color:
 .ba{display:grid;gap:16px}
 .doc{background:var(--sheet);border:1px solid var(--line);border-radius:3px;padding:22px;display:flex;flex-direction:column;gap:12px;position:relative}
 .doc .lbl{display:flex;gap:10px;align-items:baseline;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--muted)}
-.doc .lbl .latin{font-size:18px;letter-spacing:.14em;color:#8C6A5A;font-weight:600}
+.doc .lbl .latin{font-family:var(--sans);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:#8C6A5A;font-weight:700}
 .doc.after{border-color:var(--ink);box-shadow:6px 6px 0 var(--ink)}
 .doc.after .lbl .latin{color:var(--green)}
-.doc .en{font-family:var(--latin);font-size:18px;line-height:1.65;color:#2C3A30}
-.doc.before .en{color:#6E7A70}
-.doc .q{font-family:var(--latin);font-size:17px;line-height:1.6;border-top:1px dashed var(--line);padding-top:12px;color:#4B5A4F}
+.doc .en{font-family:var(--en);font-size:16px;line-height:1.75;color:#1E2B22}
+.doc.before .en{color:#4B574D}
+.doc .q{font-family:var(--en);font-size:15.5px;line-height:1.7;border-top:1px dashed var(--line);padding-top:12px;color:#2C3A30}
 .bullets,.chain{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
 .bullets li{display:flex;gap:12px;font-size:15px;color:var(--muted)}
 .bullets li::before{content:"";flex:none;width:12px;height:1px;background:#B08A7A;margin-top:14px}
@@ -222,6 +223,8 @@ mark{background:linear-gradient(transparent 55%,rgba(200,220,74,.75) 55%);color:
 .res li{padding:16px 12px 16px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:500;display:flex;gap:10px;align-items:baseline}
 .res li span{font-family:var(--latin);color:var(--brass);font-size:16px}
 .sub-h{font-size:13px;letter-spacing:.2em;font-weight:700;color:var(--muted);margin-bottom:14px}
+.res-banner{margin:0;border:1px solid var(--line);border-radius:3px;overflow:hidden;background:var(--sheet)}
+.res-banner img{display:block;width:100%;height:auto}
 .not-for{margin-top:22px;font-size:14px;color:var(--muted);border-left:2px solid var(--line);padding-left:14px}
 
 /* 成績冊 */
@@ -233,7 +236,7 @@ mark{background:linear-gradient(transparent 55%,rgba(200,220,74,.75) 55%);color:
 .register h3{font-family:var(--sans);font-size:13px;letter-spacing:.2em;color:var(--brass-soft);font-weight:700;display:flex;justify-content:space-between;border-bottom:1px solid var(--line-dark);padding-bottom:10px}
 .register h3 b{font-family:var(--latin);font-size:18px;color:var(--paper);letter-spacing:.04em}
 .register ul{list-style:none;margin:0;padding:0}
-.register li{font-family:var(--latin);font-size:19px;line-height:1.5;padding:7px 0;border-bottom:1px solid rgba(250,249,241,.07);color:#E8EDE4}
+.register li{font-family:var(--en);font-size:16px;line-height:1.5;padding:7px 0;border-bottom:1px solid rgba(250,249,241,.07);color:#E8EDE4}
 .register .tu ul{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
 .fine{font-size:12.5px;color:var(--muted-dark);margin-top:26px}
 .review{margin:40px 0 0;padding:4px 0 4px 20px;border-left:2px solid var(--brass-soft);max-width:40em}
@@ -276,6 +279,39 @@ footer{background:var(--ink);color:var(--muted-dark);padding:40px 0 120px;font-s
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
 
+
+/* ---------- C′ 影片 ---------- */
+.video{position:relative;aspect-ratio:16/9;background:var(--ink);border-radius:3px;overflow:hidden}
+.video button{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;cursor:pointer;background:var(--ink) url("https://i.ytimg.com/vi/kna3M3Vphbs/hqdefault.jpg") center/cover no-repeat;display:flex;align-items:flex-end;justify-content:space-between}
+.video button::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(20,40,28,.85))}
+.video .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;background:var(--paper);color:var(--ink);display:grid;place-items:center;font-size:22px;padding-left:4px}
+.video .vlabel{position:relative;color:var(--paper);font-weight:700;font-size:14px;padding:14px 16px;text-align:left}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* ---------- D′ 漏斗與獎學金 ---------- */
+.funnel{border-top:1px solid var(--ink);padding-top:8px;max-width:760px}
+.f-row{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.f-bar{grid-column:1/-1;display:block;height:14px;width:max(var(--w),6px);background:var(--green);opacity:.35}
+.f-row.accent .f-bar{background:var(--lime);opacity:1}
+.f-row b{grid-column:1;font-family:var(--latin);font-size:44px;font-weight:600;line-height:1}
+.f-row span:last-child{grid-column:2;font-size:15px;color:var(--muted)}
+.f-row b + span{justify-self:start}
+.f-note{font-size:14px;color:var(--muted);padding-top:12px}
+.schol{margin-top:56px}
+.schol h3{font-size:clamp(21px,4.4vw,26px);margin-bottom:18px}
+.schol-grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.schol-grid>div{background:var(--sheet);padding:22px;display:flex;flex-direction:column;gap:4px}
+.schol .who{font-size:13px;letter-spacing:.08em;color:var(--brass);font-weight:700}
+.schol .what{font-family:var(--en);font-size:17px;line-height:1.5;color:var(--ink)}
+.schol .award{font-size:15px;color:var(--green);font-weight:700}
+.schol .award b{display:block;font-family:var(--latin);font-size:34px;line-height:1.2}
+.schol .also{font-size:13.5px;color:var(--muted)}
+.iv{list-style:none;margin:0;padding:0;counter-reset:iv;border-top:1px solid var(--ink);display:grid}
+.iv li{counter-increment:iv;display:grid;grid-template-columns:44px 1fr;gap:2px 12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.iv li::before{content:counter(iv,decimal-leading-zero);grid-row:span 2;font-family:var(--latin);font-size:22px;color:var(--brass)}
+.iv b{font-family:var(--serif);font-size:17.5px;font-weight:600}
+.iv span{font-size:14.5px;color:var(--muted)}
+.iv-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+@media (min-width:860px){.schol-grid{grid-template-columns:1fr 1fr}.iv{grid-template-columns:1fr 1fr;column-gap:40px}}
 /* ---------- 常駐列 ---------- */
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;transform:translateY(110%);transition:transform .35s ease;padding:10px 0 calc(10px + env(safe-area-inset-bottom));background:rgba(20,40,28,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--paper);border-top:1px solid var(--line-dark)}
 .sticky.show{transform:none}
@@ -300,7 +336,7 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
   .split .sec-head{position:sticky;top:40px}
   .paths{grid-template-columns:1fr 1fr}
   .ba{grid-template-columns:1fr 1fr}
-  .two-col{grid-template-columns:1.25fr .75fr;gap:72px}
+  .two-col{grid-template-columns:1fr 1fr;gap:64px}
   .register{grid-template-columns:1fr 1fr 1fr}
   .register ul{columns:1}
   .teachers{grid-template-columns:1fr 1fr}
@@ -402,7 +438,7 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
 </section>
 
 <!-- ===== 03 跑完診斷之後 ===== -->
-<section class="sec" id="line">
+<section class="sec" id="line" data-only="ce">
   <div class="wrap">
     <div class="sec-head reveal">
       <p class="kicker"><span class="no">03</span><span>跑完診斷之後</span></p>
@@ -427,12 +463,61 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
 </section>
 
 <!-- ===== 04 案例 ===== -->
+<!-- ===== C′ 真人版：學員影片 ===== -->
+<section class="sec" data-only="c" style="padding-top:0">
+  <div class="wrap split">
+    <div class="sec-head reveal">
+      <p class="kicker"><span>學員分享</span></p>
+      <h2>同一個故事，用不同角度，打中不同的學程。</h2>
+      <p class="lede">馬同學：設計背景、行銷工作，申請橫跨數位創新、消費者研究、資料科學，最後用同一份底稿，切出不同的版本。</p>
+    </div>
+    <div class="reveal">
+      <div id="videoBox" class="video"><button id="videoBtn" type="button" aria-label="播放學員分享影片"><span class="play" aria-hidden="true">▶</span><span class="vlabel">學員分享：留德青山怎麼改動機信</span></button></div>
+      <p class="note">影片：學員分享留德青山改求學動機信（<a href="https://youtu.be/kna3M3Vphbs" target="_blank" rel="noopener">在 YouTube 開啟</a>）</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== D′ 面試＋獎學金版：取代「兩條路」 ===== -->
+<section class="sec" id="line" data-only="d">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="no">03</span><span>動機信之後</span></p>
+      <h2>拿到面試，還有 43% 會被刷掉。</h2>
+      <p class="lede">2026 年，馬同學錄取的德國應用科技大學數位商管碩士：611 人申請，60 人進面試，34 人錄取。</p>
+    </div>
+    <div class="funnel reveal" aria-label="611 人申請，60 人進面試，34 人錄取">
+      <div class="f-row"><span class="f-bar" style="--w:100%"></span><b>611</b><span>人申請</span></div>
+      <div class="f-row"><span class="f-bar" style="--w:9.8%"></span><b>60</b><span>人進面試</span></div>
+      <div class="f-row accent"><span class="f-bar" style="--w:5.6%"></span><b>34</b><span>人錄取</span></div>
+      <p class="f-note">進入面試的 60 人裡，26 人（43%）沒有拿到錄取。數字為面試時教授告知。</p>
+    </div>
+    <div class="schol reveal">
+      <h3>面試答得好，也是在爭取獎學金</h3>
+      <div class="schol-grid">
+        <div><p class="who">羅同學｜風險管理學系</p><p class="what">ESMT Berlin Master in Analytics and Artificial Intelligence</p><p class="award">Women's Academic Excellence 獎學金 <b>€7,000</b></p><p class="also">同時錄取 WHU Master in Management</p></div>
+        <div><p class="who">馬同學｜設計背景、行銷工作</p><p class="what">Wageningen University</p><p class="award">獲邀獎學金</p><p class="also">最後選擇就讀其他學校</p></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="sub-h" style="margin-top:56px">課程第 8 章：歐洲留學面試準備</p>
+      <ol class="iv">
+        <li><b>各國面試概況</b><span>德國、荷蘭、瑞士、比利時、愛爾蘭、英國等國的常見規律</span></li>
+        <li><b>三種面試形式</b><span>一對一、選委會、錄影答題，各自的應對策略</span></li>
+        <li><b>面試官想問的</b><span>常見面試問題解析，以及最需要準備的部分</span></li>
+        <li><b>實戰準備方法</b><span>從你的文件出發，用 C.A.R. 結構組織回答</span></li>
+      </ol>
+      <p class="iv-cta"><a class="btn btn-ink" href="#course">看 8 章課綱 <span class="arrow">↓</span></a> <a id="lineLink" class="btn btn-ghost" href="#">加 LINE，12/10 前提醒我</a></p>
+    </div>
+  </div>
+</section>
+
 <section class="sec" style="background:var(--paper-2)">
   <div class="wrap">
     <div class="sec-head reveal">
       <p class="kicker"><span class="no">04</span><span>真實改寫案例</span></p>
-      <h2>選跟你最像的背景。</h2>
-      <p class="lede">經歷都是原本就有的，改的是說話的順序和主線。</p>
+      <h2>把落榜的申請，改寫成錄取。</h2>
+      <p class="lede">經歷原本就有，重寫的是順序和主線。點你最接近的背景。</p>
     </div>
     <div class="reveal">
       <div id="tabs" class="tabs" role="tablist"></div>
@@ -473,15 +558,7 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
         </ol>
       </div>
       <div class="reveal">
-        <p class="sub-h">買完就能帶走</p>
-        <ul class="res">
-          <li><span>01</span>動機信模板</li>
-          <li><span>02</span>CV 履歷模板</li>
-          <li><span>03</span>送出前 AI 健檢指令包</li>
-          <li><span>04</span>面試追問指令包</li>
-          <li><span>05</span>面試實戰題型整理</li>
-          <li><span>06</span>課堂筆記</li>
-        </ul>
+        <figure class="res-banner"><img src="../assets/banner_resources.jpg" width="1200" height="1500" loading="lazy" alt="買完課，你可以直接開始寫：課程附贈 6 大實用資源——課堂筆記、動機信模板、CV 履歷模板、送出前 AI 健檢指令包、面試追問指令包、面試實戰題型整理；學員專屬加購 7 折：留學動機信單次修改、履歷單次修改"></figure>
         <p class="not-for">課程不涵蓋：代寫、作品集、選校與職涯定位。需要一對一把關，學員可以 7 折加購修改服務（見常見問題）。</p>
       </div>
     </div>
@@ -579,7 +656,11 @@ document.documentElement.className += ' js';
     instantBonus: true,                  // 購買後在 Hahow 課程公告下載模板（12/01 April 確認）
     gaId: ''
   };
-  var VARIANT = 'e';
+  // 同一份檔案放在 c／d／e 三個資料夾：依網址決定版本，只保留該版本的模組
+  var VARIANT = ((/\/([cde])\/(?:index\.html)?$/.exec(location.pathname) || [])[1]) || 'e';
+  Array.prototype.slice.call(document.querySelectorAll('[data-only]')).forEach(function (el) {
+    if (el.getAttribute('data-only').indexOf(VARIANT) < 0) el.parentNode.removeChild(el);
+  });
 
   if (CONFIG.gaId) {
     var gs = document.createElement('script'); gs.async = true;
@@ -660,7 +741,7 @@ document.documentElement.className += ' js';
       var b = document.createElement('button');
       b.type = 'button'; b.className = 'check-row';
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      b.innerHTML = '<span class="n">' + pad(i + 1) + '</span><span class="t"><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></span><span class="box" aria-hidden="true">✓</span>';
+      b.innerHTML = '<span class="n">' + pad(i + 1) + '</span><span class="t"><b>' + esc(x[0]) + '</b></span><span class="box" aria-hidden="true">✓</span>';
       b.addEventListener('click', function () {
         checked = on ? checked.filter(function (j) { return j !== i; }) : checked.concat([i]);
         track('checklist_toggle', { checked_count: checked.length });
@@ -713,6 +794,13 @@ document.documentElement.className += ' js';
   }
   copyBtn.addEventListener('click', function () { doCopy(PROMPT, 'prompt_copy', copyBtn, '一鍵複製', '已複製。下一步：貼到 AI，填上學程名稱和你的初稿。'); });
   sampleBtn.addEventListener('click', function () { doCopy(SAMPLE_PROMPT, 'sample_copy', sampleBtn, '沒有初稿？用馬同學的範例先試跑', '已複製馬同學的範例。下一步：直接貼到 AI，看委員會怎麼評。'); });
+
+  // ===== C′ 影片（點擊才載入 YouTube）=====
+  var vb = document.getElementById('videoBtn');
+  if (vb) vb.addEventListener('click', function () {
+    track('video_play');
+    document.getElementById('videoBox').innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/kna3M3Vphbs?autoplay=1&rel=0" title="學員分享留德青山改求學動機信" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+  });
 
   // ===== LINE =====
   [$('#lineLink'), $('#lineLinkTop')].forEach(function (a, k) {
