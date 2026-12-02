@@ -140,6 +140,9 @@ mark{background:linear-gradient(transparent 55%,rgba(200,220,74,.75) 55%);color:
 .gap ol{margin:0;padding:0;list-style:none;counter-reset:g}
 .gap li{counter-increment:g;display:flex;gap:14px;padding:6px 0;font-size:15.5px}
 .gap li::before{content:counter(g);font-family:var(--latin);font-size:22px;color:var(--lime);line-height:1.2;width:14px}
+.gap p{font-size:15px;line-height:1.7;color:var(--muted-dark);margin-top:6px}
+.gap .gap-big{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--paper);margin-top:0}
+.gap-cta{display:inline-block;margin-top:14px;color:var(--lime);font-weight:700;text-decoration:none;border-bottom:1px solid var(--lime);padding-bottom:1px}
 .note{font-size:13px;color:var(--muted);margin-top:14px}
 
 /* ---------- 02 地雷清單 ---------- */
@@ -302,6 +305,9 @@ mark{background:linear-gradient(transparent 55%,rgba(200,220,74,.75) 55%);color:
 .review{margin:40px 0 0;padding:4px 0 4px 20px;border-left:2px solid var(--brass-soft);max-width:40em}
 .review p{font-family:var(--serif);font-size:19px;line-height:1.75;color:var(--paper)}
 .review cite{display:block;margin-top:8px;font-style:normal;font-size:13px;color:var(--muted-dark)}
+.review-light{margin-top:32px;border-left-color:var(--brass)}
+.review-light p{color:var(--ink)}
+.review-light cite{color:var(--muted)}
 .teachers{margin-top:44px;padding-top:24px;border-top:1px solid var(--line-dark);display:grid;gap:14px}
 .teacher{display:flex;flex-direction:column}
 .teacher b{font-family:var(--latin);font-size:24px;font-weight:600;letter-spacing:.02em}
@@ -346,6 +352,9 @@ mark{background:linear-gradient(transparent 55%,rgba(200,220,74,.75) 55%);color:
 footer{background:var(--ink);color:var(--muted-dark);padding:40px 0 120px;font-size:13px;letter-spacing:.08em}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
+footer .ft-r{display:inline-flex;align-items:center;gap:14px}
+footer .ig{display:inline-flex;width:44px;height:44px;align-items:center;justify-content:center;color:var(--paper);border:1px solid var(--line-dark);border-radius:50%;transition:color .2s,border-color .2s}
+footer .ig:hover{color:var(--lime);border-color:var(--lime)}
 
 
 /* ---------- C′ 影片 ---------- */
@@ -455,7 +464,7 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
         <div class="sheet-body"><pre id="promptBox"></pre></div>
         <div class="sheet-foot">
           <button id="expandBtn" class="linkish" type="button">展開全文</button>
-          <button id="sampleBtn" class="linkish" type="button">沒有初稿？用馬同學的範例先試跑</button>
+          <a id="sampleBtn" class="linkish" href="#preview">沒有初稿？先看馬同學的初稿被打幾分 ↓</a>
         </div>
       </div>
       <p id="copiedMsg" class="copied" role="status" hidden>已複製。AI 會告訴你缺什麼；怎麼補，往下看馬同學的改法 ↓</p>
@@ -471,8 +480,8 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
   <div class="wrap split">
     <div class="sec-head reveal">
       <p class="kicker"><span class="no">01</span><span>AI 會回你什麼</span></p>
-      <h2>一份分數，加上到 9 分還差的 3 件事。</h2>
-      <p class="lede">示意：把馬同學的初稿段落丟進去，AI 大致會這樣回。</p>
+      <h2>馬同學申請前的初稿：6 分。</h2>
+      <p class="lede">示意：把他的初稿段落丟進提示詞，委員角度大致會這樣評。</p>
     </div>
     <div class="reveal">
       <div class="scorecard">
@@ -487,8 +496,10 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
           <li><h3>Knowledge Gap</h3><span class="pill no">缺少</span><p>缺少「我已經做到什麼、還缺什麼」。</p></li>
         </ul>
         <div class="gap">
-          <h3>到 9 分還差</h3>
-          <ol><li>第一段就交代職涯目標</li><li>用一個有數字的成果證明能力</li><li>指名 2–3 門課，對應你的缺口</li></ol>
+          <h3>從 6 分到 9 分</h3>
+          <p class="gap-big">我們看過的初稿，檢查完大多落在 5、6 分。</p>
+          <p>差的不是文法。AI 指得出哪裡不夠，但從哪段經歷切進去、怎麼接到學程，要你自己決定。拉開分數的，就是這一步。</p>
+          <a class="gap-cta" href="#course">看課程怎麼教這一步 <span class="arrow">↓</span></a>
         </div>
       </div>
     </div>
@@ -570,9 +581,10 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
       <div class="schol-grid">
         <div><p class="who">羅同學｜風險管理學系</p><p class="what">ESMT Berlin Master in Analytics and Artificial Intelligence</p><p class="award">Women's Academic Excellence 獎學金 <b>€7,000</b></p><p class="also">同時錄取 WHU Master in Management</p></div>
         <div><p class="who">馬同學｜設計背景、行銷工作</p><p class="what">Wageningen University</p><p class="award">獲邀獎學金</p><p class="also">最後選擇就讀其他學校</p></div>
-        <div><p class="who">Agnes｜旅遊管理背景、5 年電商與 IT 顧問</p><p class="what">ISM M.Sc. Business Intelligence and Data Science</p><p class="award">獎學金 <b>€1,500</b></p><p class="also">跨領域申請，面試隔天就收到錄取。過了第一關要在兩週內交 case study 簡報，顧問陪她收斂到一個案例、模擬面試。<a class="linkish" href="https://www.der-shine.com/post/agnes-ism-2025" target="_blank" rel="noopener">看完整分享 →</a></p></div>
+        <div><p class="who">Agnes｜旅遊管理背景、5 年電商與 IT 顧問</p><p class="what">ISM M.Sc. Business Intelligence and Data Science</p><p class="award">獎學金 <b>€1,500</b></p><p class="also">跨領域申請，面試隔天就收到錄取。</p></div>
       </div>
     </div>
+    <blockquote class="review review-light reveal"><p>「她在文件準備及面試指導方面的盡責態度與細心投入，使我在整個申請碩士課程的過程中倍感放心與信任。」</p><cite>— Agnes｜一對一服務學員，談講師 April。錄取 ISM，獲 €1,500 獎學金</cite></blockquote>
     <div class="reveal">
       <p class="sub-h" style="margin-top:56px">課程第 8 章：歐洲留學面試準備</p>
       <ol class="iv">
@@ -702,6 +714,7 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
       <p class="kicker"><span class="no">06</span><span>早鳥價</span></p>
       <h2>現在買，今天就能開始用。</h2>
     </div>
+    <blockquote class="review review-light reveal" style="margin:0 0 8px"><p>「讓我了解到撰寫履歷上的眉角，還有怎麼寫出抓人眼球的動機信。」</p><cite>— C 同學｜一對一服務學員，錄取 University of Graz 永續發展聯合碩士</cite></blockquote>
     <div id="bonusCard" class="bonus reveal">
       <b>開課前申請截止，也用得上</b>
       <div class="bonus-cols">
@@ -735,7 +748,7 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
       <h2>還在猶豫的話。</h2>
     </div>
     <div class="faq reveal">
-      <details><summary>我不是商管背景，適合嗎？</summary><p>課程教的是動機信的結構，不分科系。上面的案例有設計轉商、文科跨資工、社會科學跨領域和非電資跨資訊。</p></details>
+      <details><summary>什麼樣的科系適合？</summary><p>不限科系。課程教的是動機信的結構，以及怎麼把你的背景接到想申請的學程，本科升學或跨領域都適用。上面的案例有設計轉商、文科跨資工、社會科學跨領域、心理跨資訊和商管跨資訊。</p></details>
       <details id="faqBonus"><summary>我的申請截止在開課前，來得及嗎？</summary><p>可以。購買後到 Hahow 課程公告下載註冊大禮包（動機信範本＋送出前 AI 健檢指令包），先拿來改初稿。影片和其餘資源 2027/01/25 開課後開放，再接著準備履歷與面試。</p></details>
       <details><summary>我申請的學程不一定有面試，還有必要嗎？</summary><p>不是每個學程都會面試。課程會整理哪些學校、哪些學程通常有面試、會問什麼題型，以及怎麼準備。</p></details>
       <details><summary>還沒開始寫，適合嗎？</summary><p>適合。上課前不需要任何準備，從零開始也可以；手上已經有草稿的話，可以邊上課邊改。</p></details>
@@ -746,7 +759,7 @@ footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
 
 </main>
 
-<footer><div class="wrap"><span class="latin">DER SHINE</span><span>留德青山｜IG @der.shine</span></div></footer>
+<footer><div class="wrap"><span class="latin">DER SHINE</span><span class="ft-r">留德青山<a class="ig" id="igLink" href="https://www.instagram.com/der.shine/" target="_blank" rel="noopener" aria-label="留德青山 Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></span></div></footer>
 
 <div class="sticky" id="sticky" aria-hidden="true"><div class="wrap">
   <span class="t"><span class="gift">立即領取註冊大禮包</span><span class="p" id="stickyText">12/10 前早鳥<b>NT$1,880</b><s>NT$3,680</s></span></span>
@@ -793,60 +806,60 @@ document.documentElement.className += ' js';
   ];
 
   // 案例資料：新增一筆物件，就會多一個分頁。
-  // kind: 'case' 統一格式（每格：標籤 → 中文 2–3 點 → 英文原句）｜ 'simple' 簡單卡
-  // 中文點最多 3 點。afterEn 允許 <mark>，其餘欄位皆為純文字。
+  // kind: 'case' 統一格式（每格：標籤 → 中文 2 點 → 英文原句）｜ 'simple' 簡單卡
+  // 中文點最多 2 點（最嚴重的問題／最有效的改法）。afterEn 允許 <mark>，其餘欄位皆為純文字。
   var CASES = [
     { kind: 'case', label: '設計轉商',
       headline: '產品設計背景、7 年行銷工作 → 德國、荷蘭、愛爾蘭、瑞典 10 所學校、11 個學程錄取',
       who: '馬同學，轉領域申請數位商業，包括錄取率約 5% 的 FH Münster。',
       beforeLabel: '場景 → 細節 → 感想 → 重點？',
-      before: ['開頭先鋪場景，讀到第三句還不知道重點', '只寫遇到的困難，沒寫你做到什麼', '看不出跟申請的學程有什麼關係'],
+      before: ['開頭先鋪場景，讀到第三句還不知道重點', '看不出跟申請的學程有什麼關係'],
       beforeEn: 'I was tasked with leading a major digital transformation. Expecting a structured database to guide my decisions, I was instead handed a spreadsheet personally maintained by the CEO…',
       afterLabel: '我做到了 → 但我還缺 → 所以來讀',
-      after: ['第一句就交代成果，還有數字', '用「這次成功，也讓我看見缺口」帶出 knowledge gap', '缺的東西，正是學程要教的'],
+      after: ['第一句就交代成果，還有數字', '用「這次成功，也讓我看見缺口」帶出 knowledge gap'],
       afterEn: 'By using behavioral analytics…, <mark>I achieved an 11.5% conversion lift and a 33% improvement in checkout completion.</mark> This success, however, <mark>exposed what I was missing</mark>…',
       explain: '經歷沒變，改的是說話的順序：先講成果，再講還缺什麼。' },
     { kind: 'case', label: '文科跨資工',
       headline: '自己申請屢戰屢敗 → 拿下 4 份碩士 offer，選擇就讀 Antwerp',
       who: 'H 同學｜英文系、輔系資工，金融業 System Analyst。錄取 Tilburg、Antwerp、VU Amsterdam、Trier。',
-      beforeLabel: '同一份申請，三種職涯目標',
-      before: ['動機：想用科技解決「更大的社會問題」', '職涯目標：綠能產業的 data scientist', '選 Tilburg：喜歡小城市、靠近森林'],
+      beforeLabel: '動機和選校，各講各的',
+      before: ['動機：想用科技解決「更大的社會問題」', '選 Tilburg：喜歡小城市、靠近森林'],
       beforeEn: '…a change to a smaller, quieter city such as Tilburg, in particular the proximity to forests appealing to the nature lover in me.',
       afterLabel: '每一題，都回到同一條主線',
-      after: ['在保險業看見金融詐騙的受害者', 'ML＋NLP 能抓出詐騙，英文＋資工背景剛好接上', '目標：用資料科學做金融防詐'],
+      after: ['在保險業看見金融詐騙的受害者', '目標：用資料科學做金融防詐'],
       afterEn: '<mark>Having witnessed the devastation of financial scams when working in the insurance industry, I was inspired to develop solutions to protect people from such threats.</mark>',
       explain: '經歷都是原本就有的。改的是每一題都綁回同一個目標。' },
     { kind: 'case', label: '社會科學跨領域',
       headline: '外交系 → 錄取歐洲聯合碩士 JIMiSD 永續發展（University of Graz）',
       who: 'C 同學｜政大外交系大四，曾到德國交換一年。Graz 入學、Utrecht 專攻。',
       beforeLabel: '先講大道理，外交背景像在道歉',
-      before: ['開頭花一整段定義「環境治理」，讀不到你是誰', '外交背景寫成「跟環境不直接相關」', '想去的地方太多，最後說「讀碩士再探索」'],
+      before: ['開頭花一整段定義「環境治理」，讀不到你是誰', '外交背景寫成「跟環境不直接相關」'],
       beforeEn: 'While my academic background in diplomacy isn’t directly aligned with environmental studies, I’ve come to realize that no single major can comprehensively serve this area.',
       afterLabel: '外交背景變成解題的工具',
-      after: ['開頭就交代目標：進國際組織推動永續議程', '環境問題要靠各國談判，外交訓練正好用得上', '還缺環境科學，指名 Graz、Utrecht 的課程來補'],
+      after: ['開頭就交代目標：進國際組織推動永續議程', '環境問題要靠各國談判，外交訓練正好用得上'],
       afterEn: '<mark>Dealing with cross-boundary and multi-faceted environmental issues requires international cooperation, and this is where my robust understanding of diplomacy … becomes instrumental.</mark>',
       explain: '經歷完全一樣。舊版把外交背景當缺點解釋，新版把它當解決問題的工具。',
-      link: ['https://www.der-shine.com/post/master_university_of_graz_and_utrecht_university', '看 C 同學的完整分享'] },
+      quote: '「每次都從讀者視角給我精闢和富有建設性的建議……申請文件從第一版到第三版漸趨完美！！超有效率」', quoteBy: '— C 同學寫給顧問的訊息（2023 年 12 月）' },
     { kind: 'case', label: '心理跨資訊',
       headline: '心理系 → 錄取新加坡國立大學 NUS Master of Computing',
       who: '倪同學｜心理系，兩年科技業經驗，跨領域申請 26 Fall NUS Master of Computing。',
-      beforeLabel: '用 AI 和模板，寫出來卻空洞',
-      before: ['用 AI 產出看起來專業的詞彙', '模仿網路上成功的模板', '寫完連自己都不信服'],
-      afterLabel: '挖出被忽略的亮點，對接課程',
-      after: ['顧問追問工作細節，挖出原本忽略的亮點', '「非本科」轉成跨學科的優勢', '對接 NUS 課程：你的背景正是他們缺的拼圖'],
-      explain: '經歷都是原本就有的。改的是從「我不是本科生」，變成「我正是這個課程缺的那塊拼圖」。',
-      link: ['https://www.der-shine.com/post/ni-study-in-singapore', '看倪同學的完整分享'] },
+      beforeLabel: '心理和科技，各講各的',
+      before: ['最早用 AI 和模板寫：詞彙很專業，寫完連自己都不信服', '改過幾輪後（下方原句），心理仍只是「主修過的科目」，沒接到技術'],
+      beforeEn: 'Motivated by this realization, I chose to major in psychology, where I studied attention, decision-making, and emotion through experimental design, data analysis, and statistical inference.',
+      afterLabel: '心理變成串起每段經歷的那條線',
+      after: ['開頭就定位自己：連接「人」與「技術系統」的橋', '每段經歷都回到這條線：把疲勞、注意力等心理指標放進電腦視覺系統'],
+      afterEn: 'I majored in psychology and trained in experimental design, data analysis, and statistical inference. <mark>This foundation also shaped my identity as a bridge between human insights and technical systems, a role I have carried forward in every subsequent project.</mark>',
+      explain: '經歷沒有變。改的是第一段就把心理定位成連接人與技術的橋，之後每段經歷都回到這條線。' },
     { kind: 'case', label: '商管跨資訊',
       headline: '國企系、半導體業 2 年 → 錄取 3 間，選擇就讀 FAU 國際資訊系統碩士',
-      who: '馬同學｜國企系，半導體業供應鏈 2 年，想跨進資訊領域。M.Sc. International Information Systems，Friedrich-Alexander-Universität（FAU）。',
+      who: '培同學｜國企系，半導體業供應鏈 2 年，想跨進資訊領域。M.Sc. International Information Systems，Friedrich-Alexander-Universität（FAU）。',
       beforeLabel: '經歷寫成職務說明',
-      before: ['寫負責什麼、熟悉什麼系統，像職務說明', '沒有一個數字證明做出什麼成果', '想往資料、數位走，前面完全沒鋪'],
+      before: ['寫負責什麼、熟悉什麼系統，像職務說明', '沒有一個數字證明做出什麼成果'],
       beforeEn: 'Besides being familiar with the SAP ERP system and Excel for integrated data analysis, I conducted weekly cross-departmental meetings to ensure smooth production flows.',
       afterLabel: '用一個專案證明他已經在做',
-      after: ['開頭就講：在半導體業看見資訊系統讓流程變快', '主動提案做自動化，手動作業少 60%', '指名課程和產業論文，接上製造業的實際問題'],
+      after: ['主動提案做自動化，手動作業少 60%', '指名課程和產業論文，接上製造業的實際問題'],
       afterEn: '<mark>I proposed and led a data automation project, using Excel VBA and structured logic rules, in collaboration with the IT department.</mark> As a result, … <mark>reduced the manual effort by 60%</mark>…',
-      explain: '同一段半導體業經歷。舊版是職務說明，新版挑出一個自己發起的專案，證明他已經在做資訊的事。',
-      link: ['https://www.der-shine.com/post/fau-information-systems-admission', '看馬同學的完整分享'] }
+      explain: '同一段半導體業經歷。舊版是職務說明，新版挑出一個自己發起的專案，證明他已經在做資訊的事。' }
   ];
 
 
@@ -917,7 +930,7 @@ document.documentElement.className += ' js';
     else fallback();
   }
   copyBtn.addEventListener('click', function () { doCopy(PROMPT, 'prompt_copy', copyBtn, '一鍵複製', '已複製。AI 會告訴你缺什麼；怎麼補，往下看馬同學的改法 ↓'); });
-  sampleBtn.addEventListener('click', function () { doCopy(SAMPLE_PROMPT, 'sample_copy', sampleBtn, '沒有初稿？用馬同學的範例先試跑', '已複製馬同學的範例。下一步：直接貼到 AI，看委員會怎麼評。'); });
+  sampleBtn.addEventListener('click', function () { track('sample_view'); });
 
   // ===== C′ 影片（點擊才載入 YouTube）=====
   var vb = document.getElementById('videoBtn');
@@ -939,7 +952,7 @@ document.documentElement.className += ' js';
   function lbl(word, text) { return '<p class="lbl"><span class="latin">' + word + '</span><span>' + esc(text.replace(/^(BEFORE|AFTER)｜/, '')) + '</span></p>'; }
   function renderCase(c) {
     if (c.kind === 'case') {
-      var pts = function (list, cls) { return '<' + (cls === 'chain' ? 'ol' : 'ul') + ' class="' + cls + '">' + list.slice(0, 3).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</' + (cls === 'chain' ? 'ol' : 'ul') + '>'; };
+      var pts = function (list, cls) { return '<' + (cls === 'chain' ? 'ol' : 'ul') + ' class="' + cls + '">' + list.slice(0, 2).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</' + (cls === 'chain' ? 'ol' : 'ul') + '>'; };
       return '<div class="case">' + head(c) + '<div class="ba">' +
         '<div class="doc before">' + lbl('Before', c.beforeLabel) + pts(c.before, 'bullets') + (c.beforeEn ? '<p class="q" lang="en">“' + esc(c.beforeEn) + '”</p>' : '') + '</div>' +
         '<div class="doc after">' + lbl('After', c.afterLabel) + pts(c.after, 'chain') + (c.afterEn ? '<p class="q" lang="en">“' + c.afterEn + '”</p>' : '') + '</div></div>' +
@@ -973,6 +986,7 @@ document.documentElement.className += ' js';
 
   $('#bonusCard').hidden = !CONFIG.instantBonus;
   $('#faqBonus').hidden = !CONFIG.instantBonus;
+  var ig = $('#igLink'); if (ig) ig.addEventListener('click', function () { track('ig_click'); });
   if (CONFIG.previewUrl) { var pv = $('#previewLink'); pv.href = CONFIG.previewUrl; pv.hidden = false; }
 
   var utm = 'utm_source=ig&utm_medium=reels&utm_campaign=ml_lp&utm_content=' + VARIANT;
