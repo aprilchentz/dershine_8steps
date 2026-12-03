@@ -792,7 +792,9 @@ document.documentElement.className += ' js';
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     // 三版是同一個 <title>：只在送給 GA 的標題前面加版本（放前面，即時報表卡片才不會截掉）
-    window.gtag('js', new Date()); window.gtag('config', CONFIG.gaId, { page_title: VARIANT.toUpperCase() + '｜' + document.title });
+    window.gtag('js', new Date());
+    window.gtag('set', { page_title: VARIANT.toUpperCase() + '｜' + document.title });   // 寫在 config 裡實測不會生效，要用 set
+    window.gtag('config', CONFIG.gaId);
   }
   function track(name, params) { params = params || {}; params.variant = VARIANT; try { if (window.gtag) window.gtag('event', name, params); } catch (e) {} }
 
