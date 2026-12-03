@@ -793,8 +793,11 @@ document.documentElement.className += ' js';
     window.gtag = function () { window.dataLayer.push(arguments); };
     // 三版是同一個 <title>：只在送給 GA 的標題前面加版本（放前面，即時報表卡片才不會截掉）
     window.gtag('js', new Date());
-    window.gtag('set', { page_title: VARIANT.toUpperCase() + '｜' + document.title });   // 寫在 config 裡實測不會生效，要用 set
-    window.gtag('config', CONFIG.gaId);
+    var gaTitle = VARIANT.toUpperCase() + '｜' + document.title;
+    window.gtag('set', { page_title: gaTitle });
+    // 自動送出的第一筆 page_view 實測不吃上面的標題：關掉自動送出，改成手動帶標題送一次
+    window.gtag('config', CONFIG.gaId, { send_page_view: false });
+    window.gtag('event', 'page_view', { page_title: gaTitle });
   }
   function track(name, params) { params = params || {}; params.variant = VARIANT; try { if (window.gtag) window.gtag('event', name, params); } catch (e) {} }
 
