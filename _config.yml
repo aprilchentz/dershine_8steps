@@ -1,0 +1,3 @@
+# 這個 repo 是公開網站；說明文件不得發佈（原文放在 vault）
+exclude:
+  - README.md
