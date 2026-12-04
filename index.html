@@ -439,17 +439,30 @@ footer .ig:hover{color:var(--lime);border-color:var(--lime)}
 /* ===== 官網長期版（2026/12/04）===== */
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .topbar a.tag{text-decoration:none}
-.kv-hero{background:var(--ink);color:var(--paper)}
-.kv-img{display:block;width:100%;max-width:min(1200px,calc((100svh - 240px) * 1.61));height:auto;aspect-ratio:1200/745;margin:0 auto}
-.kv-bar{display:grid;gap:22px;padding:28px 0 44px}
-.kv-lede{font-size:16.5px;color:#D5DDD3}
-.kv-proof{display:flex;flex-wrap:wrap;gap:10px 30px;border-top:1px solid var(--line-dark);padding-top:16px;margin-top:16px}
-.kv-proof span{font-size:13.5px;color:var(--muted-dark);letter-spacing:.06em}
-.kv-proof b{font-family:var(--latin);font-size:30px;font-weight:600;color:var(--paper);margin-right:6px;line-height:1}
+.kv-hero{position:relative;color:var(--paper);overflow:hidden;
+  background:radial-gradient(70% 85% at 50% 32%,#3b493d 0%,#2a392d 45%,var(--ink) 82%),var(--ink)}
+.kv-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(217,196,154,.35),transparent)}
+.kv-stage{position:relative;max-width:1280px;margin:0 auto}
+.kv-img{display:block;width:100%;height:auto;aspect-ratio:1200/745;margin:0 auto;max-width:min(1200px,calc((100svh - 200px) * 1.61));
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%),linear-gradient(180deg,#000 80%,transparent 100%);
+  -webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%),linear-gradient(180deg,#000 80%,transparent 100%);mask-composite:intersect}
+.kv-bar{position:relative;display:grid;gap:24px;padding:0 0 52px}
+.kv-lede{font-size:16.5px;color:#D9E0D6;text-shadow:0 1px 12px rgba(20,40,28,.6)}
+.kv-proof{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 20px;border-top:1px solid rgba(217,196,154,.28);padding-top:18px;margin-top:18px}
+.kv-proof span{display:flex;flex-direction:column;font-size:13px;color:var(--muted-dark);letter-spacing:.06em;line-height:1.5}
+.kv-proof b{font-family:var(--latin);font-size:34px;font-weight:600;color:var(--paper);line-height:1.05}
+.kv-proof b small{font-family:var(--serif);font-size:.5em;margin-left:2px;color:var(--brass-soft)}
 .kv-cta{display:flex;flex-wrap:wrap;gap:12px}
 .kv-cta .btn{flex:1 1 220px}
-.kv-note{font-size:13px;color:var(--muted-dark)}
-@media (min-width:860px){.kv-bar{grid-template-columns:1fr auto;align-items:end;gap:40px}.kv-cta{flex-direction:column;min-width:280px}.kv-cta .btn{flex:none}}
+.kv-cta .btn-primary{background:var(--lime);color:var(--ink);box-shadow:0 12px 30px -14px rgba(200,220,74,.6)}
+.kv-cta .btn-primary:hover{background:#d6e86a}
+.kv-cta .btn-ghost{border-color:rgba(250,249,241,.4)}
+@media (min-width:860px){
+  .kv-bar{grid-template-columns:1fr auto;align-items:end;gap:48px;margin-top:-20px}
+  .kv-proof{grid-template-columns:repeat(4,auto);justify-content:start;gap:0 36px}
+  .kv-cta{flex-direction:column;min-width:290px}.kv-cta .btn{flex:none}
+}
+@media (max-width:859px){.kv-img{-webkit-mask-image:linear-gradient(180deg,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,#000 84%,transparent 100%)}.kv-bar{margin-top:6px}}
 .course-band{background-image:none!important;min-height:0!important;display:block!important;padding:88px 0 0!important}
 .course-band + .sec{padding-top:44px}
 .course-band::before{display:none!important}
@@ -477,14 +490,15 @@ footer .ig:hover{color:var(--lime);border-color:var(--lime)}
 <!-- ===== Hero：Key visual ===== -->
 <header class="kv-hero">
   <h1 class="sr-only">8 步驟前進歐洲夢校：高分拿下動機信、履歷與面試｜留德青山 Hahow 線上課程</h1>
-  <img class="kv-img" src="8steps/assets/keyvisual_v2.jpg" width="1200" height="745" fetchpriority="high" alt="8 步驟前進歐洲夢校，高分拿下動機信、履歷與面試。叩關你的歐洲 Dream Offers。講師 April 與 Migo。">
+  <div class="kv-stage"><img class="kv-img" src="8steps/assets/keyvisual_v2.jpg" width="1200" height="745" fetchpriority="high" alt="8 步驟前進歐洲夢校，高分拿下動機信、履歷與面試。叩關你的歐洲 Dream Offers。講師 April 與 Migo。"></div>
   <div class="wrap kv-bar">
     <div>
       <p class="kv-lede">Hahow 線上課程，8 章 17 單元：動機信、德式履歷、留學面試，一次準備完。</p>
       <div class="kv-proof">
+        <span><b>300+</b>份文書修改</span>
         <span><b>50+</b>個錄取 offer</span>
-        <span><b>8</b>國</span>
-        <span><b>3–4</b>成學員跨領域錄取</span>
+        <span><b>8</b>國錄取</span>
+        <span><b>3–4<small>成</small></b>學員跨領域錄取</span>
         <span id="buyersChip" hidden><b id="buyersN"></b>人已加入課程</span>
       </div>
     </div>
@@ -610,7 +624,7 @@ footer .ig:hover{color:var(--lime);border-color:var(--lime)}
         <p class="kicker"><span>我們的學員，錄取了這些學校</span></p>
       </div>
       <div class="stats reveal">
-        <div><b>300+</b><span>份動機信、履歷修改</span></div>
+        <div><b>300+</b><span>份文書修改</span></div>
         <div><b>50+</b><span>個錄取 offer<br>2025–26 申請季</span></div>
         <div><b>3–4<small style="font-size:.4em"> 成</small></b><span>學員跨領域錄取</span></div>
       </div>
