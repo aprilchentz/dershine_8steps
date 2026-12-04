@@ -2,11 +2,905 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>留德青山 Der Shine</title>
-<script>location.replace('/8steps/' + location.search + location.hash);</script>
-<noscript><meta http-equiv="refresh" content="0; url=/8steps/"></noscript>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14281C">
+<title>8 步驟前進歐洲夢校｜動機信、履歷與面試線上課程｜留德青山</title>
+<meta name="description" content="留德青山 Der Shine 的 Hahow 線上課程：8 章 17 單元，教你寫歐洲碩士動機信、德式履歷，準備留學面試。看設計轉商、文科跨資工、心理跨資訊等學員的真實改寫案例。">
+<link rel="canonical" href="https://onlinecourse.der-shine.com/">
+<meta property="og:title" content="8 步驟前進歐洲夢校｜留德青山線上課程">
+<meta property="og:description" content="高分拿下動機信、履歷與面試。8 章 17 單元＋6 份可帶走的資源。">
+<meta property="og:image" content="https://onlinecourse.der-shine.com/8steps/assets/og_v2.jpg">
+<meta property="og:url" content="https://onlinecourse.der-shine.com/">
+<meta property="og:type" content="website">
+<link rel="preload" as="image" href="8steps/assets/keyvisual_v2.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"8 步驟前進歐洲夢校：高分拿下動機信、履歷與面試","description":"歐洲碩士申請線上課程：動機信、德式履歷與留學面試，8 章 17 單元。","inLanguage":"zh-Hant","url":"https://onlinecourse.der-shine.com/","provider":{"@type":"Organization","name":"留德青山 Der Shine","sameAs":["https://www.der-shine.com/","https://www.instagram.com/der.shine/"]},"offers":{"@type":"Offer","url":"https://hahow.in/cr/dershine-8steps","priceCurrency":"TWD","price":"3680","category":"Paid"}}
+</script>
+<style>
+:root{
+  --ink:#14281C;          /* 深墨綠：主背景、主文字 */
+  --green:#1F3D2B;        /* 品牌深綠 */
+  --green-2:#2B4F38;
+  --paper:#FAF9F1;        /* 品牌米白 */
+  --paper-2:#F2EFE3;
+  --sheet:#FFFEFA;
+  --line:#DCD7C6;         /* 髮絲線 */
+  --line-dark:rgba(250,249,241,.16);
+  --muted:#5E6B60;
+  --muted-dark:#AEBBAE;
+  --brass:#A8874F;        /* 黃銅：只用在細線、序號 */
+  --brass-soft:#D9C49A;
+  --lime:#C8DC4A;         /* 品牌萊姆：螢光筆 */
+  --serif:'Noto Serif TC','Noto Serif CJK TC',serif;
+  --sans:'Noto Sans TC','Noto Sans CJK TC',system-ui,sans-serif;
+  --latin:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --en:'Source Serif 4',Georgia,'Times New Roman',serif;   /* 英文內文：比 Cormorant 粗、好讀 */
+  --wrap:min(1080px,100% - 40px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.8;letter-spacing:.01em;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:.01em;text-wrap:balance}
+p{text-wrap:pretty}
+a{color:inherit}
+button{font:inherit;color:inherit}
+mark{background:linear-gradient(transparent 55%,rgba(200,220,74,.75) 55%);color:inherit;padding:0 1px}
+.wrap{width:var(--wrap);margin:0 auto}
+.nowrap{white-space:nowrap}
+.latin{font-family:var(--latin)}
+.sr-copy{position:fixed;left:-9999px;top:0;opacity:0}
+[hidden]{display:none!important}
+
+/* ---------- 共用：章節標頭 ---------- */
+.kicker{display:flex;align-items:center;gap:12px;font-size:12.5px;font-weight:700;letter-spacing:.22em;color:var(--brass)}
+.kicker .no{font-family:var(--latin);font-size:17px;letter-spacing:.04em;font-weight:600}
+.kicker::after{content:"";flex:1;height:1px;background:currentColor;opacity:.35}
+.sec{padding:88px 0}
+.sec-head{display:flex;flex-direction:column;gap:18px;margin-bottom:40px;max-width:720px}
+.sec-head h2{font-size:clamp(26px,5.2vw,40px);line-height:1.35}
+.sec-head .lede{color:var(--muted);font-size:16px}
+.dark{background:var(--ink);color:var(--paper)}
+.dark .sec-head .lede{color:var(--muted-dark)}
+.dark .kicker{color:var(--brass-soft)}
+
+/* ---------- 按鈕 ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:2px;font-weight:700;font-size:15px;letter-spacing:.06em;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:background .2s,color .2s,border-color .2s}
+.btn-primary{background:var(--paper);color:var(--ink)}
+.btn-primary:hover{background:var(--lime)}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-ink:hover{background:var(--green-2)}
+.btn-ghost{background:transparent;border-color:currentColor}
+.btn .arrow{font-family:var(--latin);font-size:20px;line-height:1}
+
+/* ---------- 頂部列 ---------- */
+.topbar{background:var(--ink);color:var(--paper);border-bottom:1px solid var(--line-dark)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:56px;font-size:12px;letter-spacing:.2em}
+.brand{display:flex;align-items:baseline;gap:10px;font-weight:700}
+.brand .latin{font-size:16px;letter-spacing:.16em;font-weight:600}
+.topbar .tag{color:var(--brass-soft)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;background:
+  radial-gradient(120% 80% at 100% 0%,rgba(200,220,74,.10),transparent 55%),
+  radial-gradient(90% 60% at 0% 100%,rgba(168,135,79,.14),transparent 60%),
+  var(--ink);color:var(--paper);padding:56px 0 72px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line-dark) 1px,transparent 1px);background-size:100% 36px;opacity:.25;mask-image:linear-gradient(180deg,#000,transparent 70%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;gap:40px}
+.hero-copy{display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(34px,8.4vw,60px);line-height:1.22;font-weight:700}
+.hero h1 em{font-style:normal;white-space:nowrap;background:linear-gradient(transparent 62%,rgba(200,220,74,.55) 62%)}
+.hero .sub{font-size:17px;color:#D5DDD3;max-width:30em}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;color:var(--muted-dark);letter-spacing:.08em}
+@media (max-width:859px){.hero .meta{display:none}}
+.hero .meta span::before{content:"— ";color:var(--brass-soft)}
+
+/* 審查單（提示詞卡） */
+.sheet{background:var(--sheet);color:var(--ink);border-radius:3px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.04);position:relative}
+.sheet-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px 14px 22px;border-bottom:1px solid var(--line)}
+.sheet-title{display:flex;flex-direction:column;line-height:1.3}
+.sheet-title .latin{font-size:13px;letter-spacing:.24em;color:var(--brass);font-weight:600}
+.sheet-title strong{font-family:var(--serif);font-size:17px;font-weight:600}
+.copy-btn{background:var(--ink);color:var(--paper);border:0;border-radius:2px;min-height:46px;padding:0 20px;font-weight:700;letter-spacing:.08em;cursor:pointer;white-space:nowrap}
+.copy-btn:hover{background:var(--green-2)}
+.sheet-body{position:relative;padding:20px 22px 8px}
+.sheet-body pre{margin:0;white-space:pre-wrap;font-family:var(--sans);font-size:14.5px;line-height:1.85;max-height:212px;overflow:hidden;transition:max-height .4s ease}
+.sheet.open .sheet-body pre{max-height:2000px}
+.sheet-body::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:80px;background:linear-gradient(rgba(255,254,250,0),var(--sheet));pointer-events:none;transition:opacity .3s}
+.sheet.open .sheet-body::after{opacity:0}
+.sheet-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 22px 16px;font-size:13px;color:var(--muted)}
+.linkish{background:none;border:0;padding:6px 0;cursor:pointer;font-weight:700;color:var(--green);border-bottom:1px solid var(--brass);font-size:13.5px}
+.stamp{position:absolute;bottom:58px;right:18px;z-index:2;transform:rotate(-8deg);border:1.5px solid rgba(168,135,79,.55);color:rgba(168,135,79,.8);font-family:var(--latin);font-weight:600;font-size:12px;letter-spacing:.2em;padding:3px 8px;border-radius:2px;pointer-events:none}
+.after-copy{display:flex;flex-direction:column;gap:14px}
+.copied{color:var(--lime);font-weight:700;font-size:15px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line-dark)}
+.steps li{padding:14px 10px 0 0;font-size:13.5px;color:#C9D3C6;line-height:1.5}
+.steps b{display:block;font-family:var(--latin);font-size:26px;font-weight:500;color:var(--brass-soft);line-height:1.1;margin-bottom:4px}
+.save-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;font-size:14px;color:#C9D3C6}
+.save-row a{color:var(--paper);font-weight:700;text-decoration:none;border-bottom:1px solid var(--lime);padding-bottom:1px}
+
+/* ---------- 01 AI 回覆：評分表 ---------- */
+.scorecard{display:grid;gap:0;background:var(--sheet);border:1px solid var(--line);border-radius:3px}
+.scorecard .input{padding:18px 22px;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--muted);line-height:1.7}
+.scorecard .input b{color:var(--ink);font-weight:700}
+.score-top{display:flex;align-items:center;gap:22px;padding:24px 22px;border-bottom:1px solid var(--line)}
+.dial{--p:60;width:96px;height:96px;flex:none;border-radius:50%;background:conic-gradient(var(--green) calc(var(--p)*1%),var(--paper-2) 0);display:grid;place-items:center}
+.dial span{width:78px;height:78px;border-radius:50%;background:var(--sheet);display:grid;place-items:center;font-family:var(--latin);font-size:34px;font-weight:600;line-height:1}
+.dial small{font-size:15px;color:var(--muted)}
+.score-top p{font-size:14.5px;color:var(--muted)}
+.score-top strong{display:block;font-family:var(--serif);font-size:20px;color:var(--ink);font-weight:600}
+.crit{list-style:none;margin:0;padding:6px 22px}
+.crit li{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.crit li:last-child{border-bottom:0}
+.crit h3{font-family:var(--sans);font-size:15px;font-weight:700}
+.crit p{grid-column:1/-1;font-size:14.5px;color:var(--muted)}
+.pill{font-size:12px;font-weight:700;letter-spacing:.1em;padding:2px 10px;border-radius:99px;align-self:center}
+.pill.ok{background:#E6ECDD;color:var(--green)}
+.pill.no{background:#F3E7CF;color:#7A5A22}
+.gap{background:var(--ink);color:var(--paper);padding:22px;border-radius:0 0 3px 3px}
+.gap h3{font-size:16px;color:var(--brass-soft);font-family:var(--sans);font-weight:700;letter-spacing:.12em;margin-bottom:10px}
+.gap ol{margin:0;padding:0;list-style:none;counter-reset:g}
+.gap li{counter-increment:g;display:flex;gap:14px;padding:6px 0;font-size:15.5px}
+.gap li::before{content:counter(g);font-family:var(--latin);font-size:22px;color:var(--lime);line-height:1.2;width:14px}
+.gap p{font-size:15px;line-height:1.7;color:var(--muted-dark);margin-top:6px}
+.gap .gap-big{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--paper);margin-top:0}
+.gap-cta{display:inline-block;margin-top:14px;color:var(--lime);font-weight:700;text-decoration:none;border-bottom:1px solid var(--lime);padding-bottom:1px}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+
+/* ---------- 02 地雷清單 ---------- */
+.checklist{border-top:1px solid var(--ink)}
+.check-row{display:grid;grid-template-columns:44px 1fr 28px;align-items:center;gap:12px;width:100%;background:none;border:0;border-bottom:1px solid var(--line);padding:18px 0;text-align:left;cursor:pointer}
+.check-row .n{font-family:var(--latin);font-size:22px;color:var(--brass)}
+.check-row .t{display:flex;flex-direction:column;gap:2px}
+.check-row .t b{font-family:var(--serif);font-size:18px;font-weight:600;line-height:1.5}
+.check-row .t span{font-size:14px;color:var(--muted);line-height:1.6}
+.check-row .box{width:24px;height:24px;border:1.5px solid #9AA79A;border-radius:2px;display:grid;place-items:center;font-size:14px;color:transparent}
+.check-row[aria-pressed="true"] .box{background:var(--ink);border-color:var(--ink);color:var(--lime)}
+.check-row[aria-pressed="true"] .t b{background:linear-gradient(transparent 60%,rgba(200,220,74,.6) 60%)}
+.verdict{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0 0}
+.verdict p:first-child{font-family:var(--serif);font-size:20px;font-weight:600}
+.verdict p:last-child{color:var(--muted);font-size:14.5px}
+
+/* ---------- 03 兩條路 ---------- */
+.paths{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.path{background:var(--paper);padding:28px 24px;display:flex;flex-direction:column;gap:10px}
+.path .lbl{font-size:12.5px;letter-spacing:.2em;font-weight:700;color:var(--brass)}
+.path h3{font-size:21px;line-height:1.45}
+.path p{color:var(--muted);font-size:15px}
+.path.course{background:var(--ink);color:var(--paper)}
+.path.course p{color:var(--muted-dark)}
+.path.course .lbl{color:var(--lime)}
+.path a{margin-top:6px;align-self:flex-start}
+
+/* ---------- 04 案例 ---------- */
+.tabs{display:flex;gap:26px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:34px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;background:none;border:0;border-bottom:2px solid transparent;padding:12px 0;margin-bottom:-1px;font-size:15px;font-weight:700;color:var(--muted);cursor:pointer;white-space:nowrap}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.case{display:flex;flex-direction:column;gap:22px}
+.case .headline{font-size:clamp(22px,4.6vw,30px);line-height:1.45;font-weight:600}
+.case .who{font-size:15px;color:var(--muted);max-width:44em}
+.ba{display:grid;gap:16px}
+.doc{background:var(--sheet);border:1px solid var(--line);border-radius:3px;padding:22px;display:flex;flex-direction:column;gap:12px;position:relative}
+.doc .lbl{display:flex;gap:10px;align-items:baseline;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--muted)}
+.doc .lbl .latin{font-family:var(--sans);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:#8C6A5A;font-weight:700}
+.doc.after{border-color:var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.doc.after .lbl .latin{color:var(--green)}
+.doc .en{font-family:var(--en);font-size:16px;line-height:1.75;color:#1E2B22}
+.doc.before .en{color:#4B574D}
+.doc .q{font-family:var(--en);font-size:15.5px;line-height:1.7;border-top:1px dashed var(--line);padding-top:12px;color:#2C3A30}
+.bullets,.chain{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.bullets li{display:flex;gap:12px;font-size:15px;color:var(--muted)}
+.bullets li::before{content:"";flex:none;width:12px;height:1px;background:#B08A7A;margin-top:14px}
+.chain{counter-reset:c}
+.chain li{counter-increment:c;display:flex;gap:14px;font-size:15.5px;line-height:1.6;position:relative}
+.chain li::before{content:counter(c,decimal-leading-zero);font-family:var(--latin);font-size:18px;color:var(--brass);width:24px;flex:none}
+.case .quote{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.6;border-left:2px solid var(--brass);padding-left:16px}
+.case .quote small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:4px}
+.doc .notes{border-top:1px dashed var(--line);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.doc .notes-h{font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--muted)}
+.doc.after .notes .bullets li{color:#2C3A30}
+.doc.after .notes .bullets li::before{background:var(--green)}
+.case .explain{font-size:15px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+.simple{border-top:1px solid var(--ink);padding-top:22px;display:flex;flex-direction:column;gap:8px}
+.simple .from{font-family:var(--serif);font-size:clamp(24px,5vw,34px);font-weight:600;line-height:1.35}
+.simple .to{font-size:17px;color:var(--green);font-weight:500}
+
+/* ---------- 05 課程 ---------- */
+.course-band{position:relative;min-height:520px;display:flex;align-items:flex-end;background:var(--ink) url("8steps/assets/keyvisual_v2.jpg") 0% 0%/auto 78% no-repeat;color:var(--paper)}
+.course-band::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 55%,var(--ink) 92%),linear-gradient(180deg,rgba(20,40,28,0) 0%,rgba(20,40,28,.35) 40%,var(--ink) 76%)}
+.course-band .wrap{position:relative;padding:48px 0 44px;display:flex;flex-direction:column;gap:14px}
+.course-band .kicker{color:var(--brass-soft)}
+.course-band h2{font-size:clamp(30px,7vw,52px);line-height:1.2;font-weight:700}
+.course-band h2 .latin{font-style:italic;font-weight:500;font-size:1.12em}
+.course-band p{color:#D5DDD3;max-width:34em}
+.course-band .slogan{font-family:var(--serif);font-size:19px;color:var(--brass-soft)}
+.course-band .slogan .latin{font-style:italic;font-size:1.25em}
+/* 手機：主視覺整張放上方，文字排在照片下面，不壓在人臉上 */
+@media (max-width:859px){
+  .course-band{min-height:0;display:block;background-size:100% auto;background-position:top center;padding-top:calc(100vw * 745 / 1200)}
+  .course-band::before{background:linear-gradient(180deg,transparent calc(100vw * 745 / 1200 - 36px),var(--ink) calc(100vw * 745 / 1200))}
+  .course-band .wrap{padding:22px 0 40px}
+  .course-band .mob-hide{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark)}
+.facts div{padding:16px 8px 14px 0}
+.facts b{display:block;font-family:var(--latin);font-size:34px;font-weight:500;line-height:1.1}
+.facts span{font-size:12.5px;color:var(--muted-dark);letter-spacing:.06em}
+.syllabus{list-style:none;margin:0;padding:0;counter-reset:s;border-top:1px solid var(--ink)}
+.syllabus li{counter-increment:s;display:grid;grid-template-columns:52px 1fr auto;gap:4px 12px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.syllabus li::before{content:counter(s,decimal-leading-zero);font-family:var(--latin);font-size:24px;color:var(--brass);line-height:1}
+.syllabus h3{font-size:17.5px;line-height:1.5;font-weight:600}
+.syllabus .u{font-size:12.5px;color:var(--muted);white-space:nowrap;letter-spacing:.06em}
+.syllabus li.focus{background:linear-gradient(90deg,rgba(200,220,74,.18),transparent 80%)}
+.syllabus li.focus p{grid-column:2/-1;font-size:14px;color:var(--muted)}
+.two-col{display:grid;gap:48px}
+.res{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink)}
+.res li{padding:16px 12px 16px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:500;display:flex;gap:10px;align-items:baseline}
+.res li span{font-family:var(--latin);color:var(--brass);font-size:16px}
+.sub-h{font-size:13px;letter-spacing:.2em;font-weight:700;color:var(--muted);margin-bottom:14px}
+.kit{display:flex;flex-direction:column;gap:20px}
+.kit-k{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.24em;color:var(--brass)}
+.kit-k::after{content:"";flex:1;height:1px;background:currentColor;opacity:.35}
+.kit-h{font-family:var(--serif);font-size:clamp(22px,4.6vw,28px);font-weight:600;line-height:1.4;margin-top:-6px}
+.kit-h em{font-style:normal;background:linear-gradient(transparent 62%,rgba(200,220,74,.55) 62%)}
+.kit-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.kit-grid li{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;padding:16px 8px 18px;min-height:168px;border-radius:4px;
+  background:linear-gradient(180deg,#FFFEFA 0%,#F7F4E8 100%);
+  box-shadow:0 0 0 1px rgba(20,40,28,.08),0 1px 0 rgba(255,255,255,.9) inset,0 18px 28px -22px rgba(20,40,28,.45);
+  transition:transform .25s ease,box-shadow .25s ease}
+.kit-grid li::before{content:"";position:absolute;left:14px;right:14px;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--brass-soft),transparent);opacity:.9}
+@media (hover:hover){.kit-grid li:hover{transform:translateY(-3px);box-shadow:0 0 0 1px rgba(20,40,28,.12),0 24px 34px -22px rgba(20,40,28,.5)}}
+.kit-grid .rn{align-self:flex-start;font-family:var(--latin);font-style:italic;font-size:15px;color:var(--brass);line-height:1;padding-left:4px}
+.kit-grid .ri{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;color:var(--ink);margin-top:-4px;
+  background:radial-gradient(circle at 50% 35%,#FFFFFF 0%,#F1EEDF 70%);box-shadow:0 0 0 1px rgba(168,135,79,.28),0 0 0 5px rgba(250,249,241,.9),0 0 0 6px rgba(168,135,79,.14)}
+.kit-grid .ri svg{width:42px;height:42px;display:block}
+.kit-grid .ri svg [stroke-width]{stroke-width:1.4}
+.kit-grid .ri .acc{stroke:var(--green);fill:rgba(200,220,74,.6)}
+.kit-grid b{font-family:var(--serif);font-size:14.5px;font-weight:600;line-height:1.45;letter-spacing:.02em;word-break:keep-all;color:var(--ink)}
+.kit-note{display:flex;align-items:stretch;border-radius:3px;overflow:hidden;background:var(--ink);color:var(--paper);font-size:14px;line-height:1.6}
+.kit-note .tag{flex:none;display:flex;align-items:center;padding:10px 14px;background:var(--green-2);color:var(--brass-soft);font-size:12px;font-weight:700;letter-spacing:.14em}
+.kit-note .txt{padding:10px 14px}
+.kit-note mark{background:none;color:var(--lime);font-weight:700;padding:0;white-space:nowrap}
+.res-banner{margin:0;border:1px solid var(--line);border-radius:3px;overflow:hidden;background:var(--sheet)}
+.res-banner img{display:block;width:100%;height:auto}
+.not-for{margin-top:22px;font-size:14px;color:var(--muted);border-left:2px solid var(--line);padding-left:14px}
+
+/* 成績冊 */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line-dark)}
+.stats div{padding:22px 10px 0 0}
+.stats b{display:block;font-family:var(--latin);font-size:clamp(40px,9vw,64px);font-weight:500;line-height:1;color:var(--paper)}
+.stats span{font-size:13px;color:var(--muted-dark);line-height:1.5;display:block;margin-top:8px}
+.register{margin-top:56px;display:grid;gap:34px}
+.register h3{font-family:var(--sans);font-size:13px;letter-spacing:.2em;color:var(--brass-soft);font-weight:700;display:flex;justify-content:space-between;border-bottom:1px solid var(--line-dark);padding-bottom:10px}
+.register h3 b{font-family:var(--latin);font-size:18px;color:var(--paper);letter-spacing:.04em}
+.register ul{list-style:none;margin:0;padding:0}
+.register li{font-family:var(--en);font-size:16px;line-height:1.5;padding:7px 0;border-bottom:1px solid rgba(250,249,241,.07);color:#E8EDE4}
+.register .tu ul{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.register h3 .h{display:inline-flex;align-items:center;gap:10px}
+.register li{display:flex;align-items:center;gap:10px}
+.register li small{font-family:var(--sans);font-size:12px;color:var(--muted-dark);margin-left:auto;letter-spacing:.06em;white-space:nowrap}
+/* 圓形國旗：純 CSS，不靠 emoji（Windows 不顯示國旗 emoji） */
+.flag{flex:none;display:inline-block;width:18px;height:18px;border-radius:50%;box-shadow:0 0 0 1.5px rgba(250,249,241,.55);overflow:hidden}
+.flag.lg{width:34px;height:34px;box-shadow:0 0 0 2px rgba(250,249,241,.7),0 6px 14px -6px rgba(0,0,0,.6)}
+.flag.de{background:linear-gradient(#000 33.4%,#DD0000 33.4% 66.6%,#FFCE00 66.6%)}
+.flag.nl{background:linear-gradient(#AE1C28 33.4%,#fff 33.4% 66.6%,#21468B 66.6%)}
+.flag.fr{background:linear-gradient(90deg,#0055A4 33.4%,#fff 33.4% 66.6%,#EF4135 66.6%)}
+.flag.se{background:linear-gradient(90deg,transparent 30%,#FECC02 30% 46%,transparent 46%),linear-gradient(transparent 42%,#FECC02 42% 58%,transparent 58%),#006AA7}
+.flag.be{background:linear-gradient(90deg,#000 33.4%,#FDDA24 33.4% 66.6%,#EF3340 66.6%)}
+.flag.at{background:linear-gradient(#ED2939 33.4%,#fff 33.4% 66.6%,#ED2939 66.6%)}
+.flag.ie{background:linear-gradient(90deg,#169B62 33.4%,#fff 33.4% 66.6%,#FF883E 66.6%)}
+.flag.sg{background:radial-gradient(circle at 37% 27%,#EF3340 0 15%,transparent 16%),radial-gradient(circle at 30% 27%,#fff 0 17%,transparent 18%),linear-gradient(#EF3340 50%,#fff 50%)}
+.countries{margin-top:44px;display:flex;flex-direction:column;gap:16px}
+.countries .lbl{font-size:13px;letter-spacing:.2em;color:var(--brass-soft);font-weight:700}
+.countries .lbl b{font-family:var(--latin);font-size:22px;color:var(--paper);letter-spacing:.02em;margin:0 4px}
+.countries ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:14px 22px}
+.countries li{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;color:#E8EDE4;min-width:48px}
+@media (max-width:599px){.countries ul{display:grid;grid-template-columns:repeat(8,1fr);gap:0 2px}.countries li{min-width:0;font-size:11.5px;letter-spacing:0;white-space:nowrap}.flag.lg{width:30px;height:30px}}
+.register .intl{grid-column:1/-1}
+.register .intl ul{display:grid;grid-template-columns:1fr;column-gap:24px}
+@media (min-width:600px){.register .intl ul{grid-template-columns:1fr 1fr}}
+.fine{font-size:14px;line-height:1.7;color:var(--muted-dark);margin-top:26px}
+.review-shot{margin:16px 0 0;max-width:760px}
+.review-shot img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line-dark)}
+.review-shot figcaption{margin-top:10px;font-size:13px;color:var(--muted-dark)}
+.review{margin:40px 0 0;padding:4px 0 4px 20px;border-left:2px solid var(--brass-soft);max-width:40em}
+.review p{font-family:var(--serif);font-size:19px;line-height:1.75;color:var(--paper)}
+.review cite{display:block;margin-top:8px;font-style:normal;font-size:13px;color:var(--muted-dark)}
+.review-light{margin-top:32px;border-left-color:var(--brass)}
+.review-light p{color:var(--ink)}
+.review-light cite{color:var(--muted)}
+.teachers{margin-top:44px;padding-top:24px;border-top:1px solid var(--line-dark);display:grid;gap:14px}
+.teacher{display:flex;flex-direction:column}
+.teacher b{font-family:var(--latin);font-size:24px;font-weight:600;letter-spacing:.02em}
+.teacher span{font-size:14px;color:var(--muted-dark)}
+
+/* ---------- 06 價格票卡 ---------- */
+.ticket{background:var(--sheet);border:1px solid var(--ink);display:grid;position:relative}
+.ticket .main{padding:30px 26px;display:flex;flex-direction:column;gap:6px}
+.ticket .tier{font-size:13px;letter-spacing:.18em;font-weight:700;color:var(--brass)}
+.ticket .price{font-family:var(--latin);font-size:clamp(56px,14vw,84px);font-weight:600;line-height:1;letter-spacing:-.01em}
+.ticket .price small{font-size:.32em;font-family:var(--sans);font-weight:700;letter-spacing:.06em;margin-right:6px;vertical-align:.9em}
+.ticket .tier-note{font-size:14px;color:var(--muted)}
+.ticket .incl{list-style:none;margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px;font-size:14.5px}
+.ticket .incl li::before{content:"✓";color:var(--green);font-weight:700;margin-right:10px}
+.ticket .side{border-top:1px dashed var(--ink);padding:22px 26px 26px;display:flex;flex-direction:column;gap:12px;position:relative}
+.ticket .side::before,.ticket .side::after{content:"";position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:var(--paper);border:1px solid var(--ink)}
+.ticket .side::before{left:-11px;clip-path:inset(0 0 0 50%)}
+.ticket .side::after{right:-11px;clip-path:inset(0 50% 0 0)}
+.ticket .side .btn{width:100%}
+.ticket .tiny{font-size:12.5px;color:var(--muted);text-align:center}
+.bonus{margin-top:22px;padding:20px 22px;background:var(--paper-2);border-left:3px solid var(--lime);display:flex;flex-direction:column;gap:6px}
+.bonus b{font-family:var(--serif);font-size:18px;font-weight:600}
+.bonus p{font-size:14.5px;color:var(--muted)}
+.bonus{margin:0 0 22px}
+.bonus-cols{display:grid;gap:12px;margin:6px 0 4px}
+.bonus-cols>div{background:var(--sheet);border:1px solid var(--line);padding:12px 14px;border-radius:2px}
+.bonus-cols .now{border-color:var(--ink)}
+.bonus-cols .bh{font-size:12.5px;font-weight:700;letter-spacing:.1em;color:var(--brass);margin-bottom:4px}
+.bonus-cols .now .bh{color:var(--green)}
+.bonus-cols ul{margin:0;padding-left:1.1em;font-size:14.5px;line-height:1.7}
+@media (min-width:600px){.bonus-cols{grid-template-columns:1fr 1fr}}
+
+/* ---------- 07 FAQ ---------- */
+.faq{border-top:1px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-family:var(--serif);font-size:17.5px;font-weight:600;line-height:1.5}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--latin);font-size:28px;line-height:.9;color:var(--brass);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 22px;color:var(--muted);font-size:15px;max-width:44em}
+
+footer{background:var(--ink);color:var(--muted-dark);padding:40px 0 120px;font-size:13px;letter-spacing:.08em}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer .latin{color:var(--paper);font-size:16px;letter-spacing:.16em}
+footer .ft-r{display:inline-flex;align-items:center;gap:14px}
+footer .ig{display:inline-flex;width:44px;height:44px;align-items:center;justify-content:center;color:var(--paper);border:1px solid var(--line-dark);border-radius:50%;transition:color .2s,border-color .2s}
+footer .ig:hover{color:var(--lime);border-color:var(--lime)}
+
+
+/* ---------- C′ 影片 ---------- */
+.video{position:relative;aspect-ratio:16/9;background:var(--ink);border-radius:3px;overflow:hidden}
+.video button{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;cursor:pointer;background:var(--ink) url("https://i.ytimg.com/vi/kna3M3Vphbs/hqdefault.jpg") center/cover no-repeat;display:flex;align-items:flex-end;justify-content:space-between}
+.video button::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(20,40,28,.85))}
+.video .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;background:var(--paper);color:var(--ink);display:grid;place-items:center;font-size:22px;padding-left:4px}
+.video .vlabel{position:relative;color:var(--paper);font-weight:700;font-size:14px;padding:14px 16px;text-align:left}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* ---------- D′ 漏斗與獎學金 ---------- */
+.funnel{border-top:1px solid var(--ink);padding-top:8px;max-width:760px}
+.f-row{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.f-bar{grid-column:1/-1;display:block;height:14px;width:max(var(--w),6px);background:var(--green);opacity:.35}
+.f-row.accent .f-bar{background:var(--lime);opacity:1}
+.f-row b{grid-column:1;font-family:var(--latin);font-size:44px;font-weight:600;line-height:1}
+.f-row span:last-child{grid-column:2;font-size:15px;color:var(--muted)}
+.f-row b + span{justify-self:start}
+.f-note{font-size:14px;color:var(--muted);padding-top:12px}
+.schol{margin-top:56px}
+.schol h3{font-size:clamp(21px,4.4vw,26px);margin-bottom:18px}
+.schol-grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.schol-grid>div{background:var(--sheet);padding:22px;display:flex;flex-direction:column;gap:4px}
+.schol .who{font-size:13px;letter-spacing:.08em;color:var(--brass);font-weight:700}
+.schol .what{font-family:var(--en);font-size:17px;line-height:1.5;color:var(--ink)}
+.schol .award{font-size:15px;color:var(--green);font-weight:700}
+.schol .award b{display:block;font-family:var(--latin);font-size:34px;line-height:1.2}
+.schol .also{font-size:13.5px;color:var(--muted)}
+.iv{list-style:none;margin:0;padding:0;counter-reset:iv;border-top:1px solid var(--ink);display:grid}
+.iv li{counter-increment:iv;display:grid;grid-template-columns:44px 1fr;gap:2px 12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.iv li::before{content:counter(iv,decimal-leading-zero);grid-row:span 2;font-family:var(--latin);font-size:22px;color:var(--brass)}
+.iv b{font-family:var(--serif);font-size:17.5px;font-weight:600}
+.iv span{font-size:14.5px;color:var(--muted)}
+.iv-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+@media (min-width:860px){.schol-grid{grid-template-columns:1fr 1fr 1fr}.iv{grid-template-columns:1fr 1fr;column-gap:40px}}
+/* ---------- 常駐列 ---------- */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;transform:translateY(130%);transition:transform .35s ease;padding:12px 0 calc(10px + env(safe-area-inset-bottom));background:rgba(20,40,28,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--paper);box-shadow:0 -14px 32px -10px rgba(0,0,0,.45)}
+/* 頂部黃銅→萊姆亮線：深色、淺色區塊上都看得出常駐列的邊界 */
+.sticky::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,var(--brass) 0%,var(--lime) 50%,var(--brass) 100%)}
+.sticky.show{transform:none}
+.sticky .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sticky .t{display:flex;flex-direction:column;min-width:0;font-size:13px;line-height:1.35}
+.sticky .gift{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--ink);background:var(--lime);padding:2px 8px;border-radius:2px;margin-bottom:4px;white-space:nowrap}
+.sticky .p{white-space:nowrap}
+.sticky .p b{font-family:var(--latin);font-size:22px;font-weight:600;margin-left:4px}
+.sticky .p s{color:var(--muted-dark);font-size:12px;margin-left:6px}
+.sticky .btn{flex:none;white-space:nowrap;min-height:46px;padding:0 18px;font-size:15px;letter-spacing:.08em}
+@media (max-width:374px){.sticky .p s{display:none}.sticky .btn{padding:0 14px}}
+
+/* ---------- 進場動畫（JS 加 .js 才啟用，避免沒 JS 時看不到） ---------- */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ---------- 桌機 ---------- */
+@media (min-width:860px){
+  .hero{padding:84px 0 96px}
+  .hero h1{font-size:50px}
+  .hero .wrap{grid-template-columns:1fr 1.05fr;align-items:start;gap:64px}
+  .sec{padding:120px 0}
+  .split{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+  .split .sec-head{position:sticky;top:40px}
+  .paths{grid-template-columns:1fr 1fr}
+  .ba{grid-template-columns:1fr 1fr}
+  .two-col{grid-template-columns:1fr 1fr;gap:64px}
+  .register{grid-template-columns:1fr 1fr 1fr}
+  .register ul{columns:1}
+  .teachers{grid-template-columns:1fr 1fr}
+  .ticket{grid-template-columns:1.3fr .9fr}
+  .ticket .side{border-top:0;border-left:1px dashed var(--ink);justify-content:center}
+  .ticket .side::before{left:-11px;top:-11px;clip-path:inset(50% 0 0 0)}
+  .ticket .side::after{left:-11px;right:auto;top:auto;bottom:-11px;clip-path:inset(0 0 50% 0)}
+  .course-band{min-height:600px;background-size:auto 100%}
+  .course-band::before{background:linear-gradient(90deg,transparent 22%,var(--ink) 33%),linear-gradient(180deg,transparent 50%,var(--ink) 100%)}
+  .course-band .wrap{padding-left:40%}
+}
+
+/* ===== 官網長期版（2026/12/04）===== */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.topbar a.tag{text-decoration:none}
+.kv-hero{background:var(--ink);color:var(--paper)}
+.kv-img{display:block;width:100%;max-width:min(1200px,calc((100svh - 240px) * 1.61));height:auto;aspect-ratio:1200/745;margin:0 auto}
+.kv-bar{display:grid;gap:22px;padding:28px 0 44px}
+.kv-lede{font-size:16.5px;color:#D5DDD3}
+.kv-proof{display:flex;flex-wrap:wrap;gap:10px 30px;border-top:1px solid var(--line-dark);padding-top:16px;margin-top:16px}
+.kv-proof span{font-size:13.5px;color:var(--muted-dark);letter-spacing:.06em}
+.kv-proof b{font-family:var(--latin);font-size:30px;font-weight:600;color:var(--paper);margin-right:6px;line-height:1}
+.kv-cta{display:flex;flex-wrap:wrap;gap:12px}
+.kv-cta .btn{flex:1 1 220px}
+.kv-note{font-size:13px;color:var(--muted-dark)}
+@media (min-width:860px){.kv-bar{grid-template-columns:1fr auto;align-items:end;gap:40px}.kv-cta{flex-direction:column;min-width:280px}.kv-cta .btn{flex:none}}
+.course-band{background-image:none!important;min-height:0!important;display:block!important;padding:88px 0 0!important}
+.course-band + .sec{padding-top:44px}
+.course-band::before{display:none!important}
+.course-band .wrap{padding:0!important}
+.line-row{margin-top:28px;font-size:15px;color:var(--muted)}
+.line-row a{color:var(--green);font-weight:700;text-decoration:none;border-bottom:1px solid var(--brass)}
+
+/* 錄取學校名冊預設收合（2026/12/04）*/
+.reg-more{margin-top:8px}
+.reg-more>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-size:14.5px;letter-spacing:.06em;color:var(--paper);border-bottom:1px solid var(--lime)}
+.reg-more>summary::-webkit-details-marker{display:none}
+.reg-more>summary .less{display:none}
+.reg-more[open]>summary .more{display:none}
+.reg-more[open]>summary .less{display:inline}
+.reg-more[open]>summary{margin-bottom:24px}
+</style>
 </head>
-<body></body>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span class="brand"><span>留德青山</span><span class="latin">DER SHINE</span></span>
+  <a class="tag" href="https://www.der-shine.com/" target="_blank" rel="noopener">HAHOW 線上課程</a>
+</div></div>
+
+<!-- ===== Hero：Key visual ===== -->
+<header class="kv-hero">
+  <h1 class="sr-only">8 步驟前進歐洲夢校：高分拿下動機信、履歷與面試｜留德青山 Hahow 線上課程</h1>
+  <img class="kv-img" src="8steps/assets/keyvisual_v2.jpg" width="1200" height="745" fetchpriority="high" alt="8 步驟前進歐洲夢校，高分拿下動機信、履歷與面試。叩關你的歐洲 Dream Offers。講師 April 與 Migo。">
+  <div class="wrap kv-bar">
+    <div>
+      <p class="kv-lede">Hahow 線上課程，8 章 17 單元：動機信、德式履歷、留學面試，一次準備完。</p>
+      <div class="kv-proof">
+        <span><b>50+</b>個錄取 offer</span>
+        <span><b>8</b>國</span>
+        <span><b>3–4</b>成學員跨領域錄取</span>
+        <span id="buyersChip" hidden><b id="buyersN"></b>人已加入課程</span>
+      </div>
+    </div>
+    <div class="kv-cta">
+      <a class="btn btn-primary buy" data-pos="hero" href="#"><span id="heroBuy">馬上註冊</span> <span class="arrow">→</span></a>
+      <a class="btn btn-ghost" href="#course">先看 8 章課綱 <span class="arrow">↓</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== 01 學員影片 ===== -->
+<section class="sec" id="video">
+  <div class="wrap split">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="no">01</span><span>學員分享</span></p>
+      <h2>同一個故事，用不同角度，打中不同的學程。</h2>
+      <p class="lede">馬同學：設計背景、7 年行銷工作，申請橫跨數位創新、消費者研究、資料科學，最後在 4 個國家拿到 11 個學程的錄取。</p>
+    </div>
+    <div class="reveal">
+      <div id="videoBox" class="video"><button id="videoBtn" type="button" aria-label="播放學員分享影片"><span class="play" aria-hidden="true">▶</span><span class="vlabel">學員分享：留德青山怎麼改動機信</span></button></div>
+      <p class="note">影片：學員分享留德青山改求學動機信（<a href="https://youtu.be/kna3M3Vphbs" target="_blank" rel="noopener">在 YouTube 開啟</a>）</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 02 真實改寫案例 ===== -->
+<section class="sec" id="cases" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="no">02</span><span>真實改寫案例</span></p>
+      <h2>把落榜的申請，改寫成錄取。</h2>
+      <p class="lede">經歷原本就有，重寫的是順序和主線。點你最接近的背景。</p>
+    </div>
+    <div class="reveal">
+      <div id="tabs" class="tabs" role="tablist"></div>
+      <div id="casePanel"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 03 面試 ===== -->
+<section class="sec" id="interview">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="no">03</span><span>動機信之後</span></p>
+      <h2>60 人進面試，26 人沒拿到錄取。</h2>
+      <p class="lede">2026 年，馬同學錄取的德國應用科技大學數位商管碩士：611 人申請，60 人進面試，34 人錄取。</p>
+    </div>
+    <div class="funnel reveal" aria-label="611 人申請，60 人進面試，34 人錄取">
+      <div class="f-row"><span class="f-bar" style="--w:100%"></span><b>611</b><span>人申請</span></div>
+      <div class="f-row"><span class="f-bar" style="--w:9.8%"></span><b>60</b><span>人進面試</span></div>
+      <div class="f-row accent"><span class="f-bar" style="--w:5.6%"></span><b>34</b><span>人錄取</span></div>
+      <p class="f-note">進入面試的 60 人裡，26 人（43%）沒有拿到錄取。數字為面試時教授告知。</p>
+    </div>
+    <div class="schol reveal">
+      <h3>面試答得好，也是在爭取獎學金</h3>
+      <div class="schol-grid">
+        <div><p class="who">羅同學｜風險管理學系</p><p class="what">ESMT Berlin Master in Analytics and Artificial Intelligence</p><p class="award">Women's Academic Excellence 獎學金 <b>€7,000</b></p><p class="also">同時錄取 WHU Master in Management</p></div>
+        <div><p class="who">馬同學｜設計背景、行銷工作</p><p class="what">Wageningen University</p><p class="award">獲邀獎學金</p><p class="also">最後選擇就讀其他學校</p></div>
+        <div><p class="who">Agnes｜旅遊管理背景、5 年電商與 IT 顧問</p><p class="what">ISM M.Sc. Business Intelligence and Data Science</p><p class="award">獎學金 <b>€1,500</b></p><p class="also">跨領域申請，面試隔天就收到錄取。</p></div>
+      </div>
+    </div>
+    <blockquote class="review review-light reveal"><p>「她在文件準備及面試指導方面的盡責態度與細心投入，使我在整個申請碩士課程的過程中倍感放心與信任。」</p><cite>— Agnes｜一對一服務學員，談講師 April。錄取 ISM，獲 €1,500 獎學金</cite></blockquote>
+    <div class="reveal">
+      <p class="sub-h" style="margin-top:56px">課程第 8 章：歐洲留學面試準備</p>
+      <ol class="iv">
+        <li><b>各國面試概況</b><span>德國、荷蘭、瑞士、比利時、愛爾蘭、英國等國的常見規律</span></li>
+        <li><b>三種面試形式</b><span>一對一、選委會、錄影答題，各自的應對策略</span></li>
+        <li><b>面試官想問的</b><span>常見面試問題解析，以及最需要準備的部分</span></li>
+        <li><b>實戰準備方法</b><span>從你的文件出發，用 C.A.R. 結構組織回答</span></li>
+      </ol>
+      <p class="iv-cta"><a class="btn btn-ink" href="#course">看 8 章課綱 <span class="arrow">↓</span></a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 04 課程 ===== -->
+<section id="course" style="background:var(--paper-2)">
+  <div class="course-band" style="background:var(--paper-2);color:var(--ink)">
+    <div class="wrap">
+      <div class="sec-head reveal" style="margin-bottom:0">
+        <p class="kicker"><span class="no">04</span><span>課綱與資源</span></p>
+        <h2>8 章，從動機信寫到面試。</h2>
+        <p class="lede">影片教方法，資源讓你上完課直接動手。</p>
+      </div>
+    </div>
+  </div>
+  <div class="sec">
+    <div class="wrap two-col">
+      <div class="reveal">
+        <p class="sub-h">課綱</p>
+        <ol class="syllabus">
+          <li><h3>知己知彼：動機信和履歷的底層邏輯</h3><span class="u">2 單元</span></li>
+          <li><h3>德式履歷必學知識</h3><span class="u">1 單元</span></li>
+          <li><h3>打造優質動機信的關鍵</h3><span class="u">5 單元</span></li>
+          <li><h3>高手過招：進階的履歷技巧</h3><span class="u">2 單元</span></li>
+          <li><h3>插入關鍵字在動機信</h3><span class="u">2 單元</span></li>
+          <li><h3>履歷篇：關鍵字與個人故事連結</h3><span class="u">1 單元</span></li>
+          <li><h3>校稿和關鍵字比對工具</h3><span class="u">1 單元</span></li>
+          <li class="focus"><h3>歐洲留學面試準備</h3><span class="u">3 單元</span><p>哪些學校、學程會面試，各自常見的題型；面對追問的回答方法。</p></li>
+        </ol>
+      </div>
+      <div class="reveal">
+        <div class="kit">
+          <p class="kit-k">INCLUDED · 6 份可帶走的資源</p>
+          <p class="kit-h">買完課，你可以<em>直接開始寫</em></p>
+          <ul class="kit-grid"><li><span class="rn">01</span><span class="ri" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect class="acc" x="15" y="9" width="24" height="31" rx="2"/><rect x="11" y="7" width="24" height="33" rx="2" fill="var(--sheet)"/><path d="M11 13h-2M11 20h-2M11 27h-2M11 34h-2"/><path d="M17 15h12M17 21h12M17 27h8"/></svg></span><b>課堂筆記</b></li><li><span class="rn">02</span><span class="ri" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="8" width="28" height="34" rx="2"/><path d="M16 15h16M16 21h16M16 27h16M16 33h10"/><path class="acc" d="M30 36l6-6 3 3-6 6h-3z"/></svg></span><b>動機信範本</b></li><li><span class="rn">03</span><span class="ri" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="8" width="28" height="34" rx="2"/><circle class="acc" cx="19" cy="18" r="4"/><path d="M27 16h6M27 20h6M16 28h16M16 33h16"/></svg></span><b>CV 履歷模板</b></li><li><span class="rn">04</span><span class="ri" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="10" width="24" height="31" rx="2"/><path d="M14 18l2 2 4-4M14 26l2 2 4-4M14 34l2 2 4-4M23 18h5M23 26h5M23 34h5"/><path class="acc" d="M37 7v8M33 11h8M39 19v5M36.5 21.5h5"/></svg></span><b>送出前 AI <wbr>健檢指令包</b></li><li><span class="rn">05</span><span class="ri" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12h22v15H17l-6 5v-5H7z"/><path class="acc" d="M21 31v3h12l6 5v-5h3V19h-9"/><path d="M15.5 17.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.6M18 24.5v.01"/></svg></span><b>面試追問<wbr>指令包</b></li><li><span class="rn">06</span><span class="ri" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect class="acc" x="16" y="7" width="24" height="30" rx="2"/><rect x="12" y="11" width="24" height="30" rx="2" fill="var(--sheet)"/><path d="M17 19h14M17 25h14M17 31h9"/></svg></span><b>面試實戰<wbr>題型整理</b></li></ul>
+          <p class="kit-note"><span class="tag">課程版指令包</span><span class="txt">先指出問題與原因，再給你<mark>改寫建議</mark>。</span></p>
+        </div>
+        <p class="not-for">課程不涵蓋：代寫、作品集、選校與職涯定位。需要一對一把關，學員可以 7 折加購修改服務（見常見問題）。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 05 學員錄取 ===== -->
+<section id="schools">
+  <div class="sec dark">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker"><span>我們的學員，錄取了這些學校</span></p>
+      </div>
+      <div class="stats reveal">
+        <div><b>300+</b><span>份動機信、履歷修改</span></div>
+        <div><b>50+</b><span>個錄取 offer<br>2025–26 申請季</span></div>
+        <div><b>3–4<small style="font-size:.4em"> 成</small></b><span>學員跨領域錄取</span></div>
+      </div>
+      <div class="countries reveal">
+        <p class="lbl">錄取遍及<b>8</b>國</p>
+        <ul>
+          <li><span class="flag lg de" role="img" aria-label="德國國旗"></span>德國</li>
+          <li><span class="flag lg nl" role="img" aria-label="荷蘭國旗"></span>荷蘭</li>
+          <li><span class="flag lg fr" role="img" aria-label="法國國旗"></span>法國</li>
+          <li><span class="flag lg ie" role="img" aria-label="愛爾蘭國旗"></span>愛爾蘭</li>
+          <li><span class="flag lg se" role="img" aria-label="瑞典國旗"></span>瑞典</li>
+          <li><span class="flag lg be" role="img" aria-label="比利時國旗"></span>比利時</li>
+          <li><span class="flag lg at" role="img" aria-label="奧地利國旗"></span>奧地利</li>
+          <li><span class="flag lg sg" role="img" aria-label="新加坡國旗"></span>新加坡</li>
+        </ul>
+      </div>
+      <details class="reg-more" id="regMore"><summary><span class="more">看全部 23 所學校 ↓</span><span class="less">收起學校名單 ↑</span></summary>
+        <div class="register">
+        <div class="intl"><h3><span class="h">德國以外</span> <b>11</b></h3><ul>
+          <li><span class="flag nl" aria-hidden="true"></span>Wageningen University<small>荷蘭</small></li>
+          <li><span class="flag sg" aria-hidden="true"></span>National University of Singapore<small>新加坡</small></li>
+          <li><span class="flag nl" aria-hidden="true"></span>Utrecht University<small>荷蘭</small></li>
+          <li><span class="flag fr" aria-hidden="true"></span>ESSEC Business School<small>法國</small></li>
+          <li><span class="flag nl" aria-hidden="true"></span>Tilburg University<small>荷蘭</small></li>
+          <li><span class="flag se" aria-hidden="true"></span>Chalmers University of Technology<small>瑞典</small></li>
+          <li><span class="flag ie" aria-hidden="true"></span>University College Cork<small>愛爾蘭</small></li>
+          <li><span class="flag be" aria-hidden="true"></span>University of Antwerp<small>比利時</small></li>
+          <li><span class="flag ie" aria-hidden="true"></span>Maynooth University<small>愛爾蘭</small></li>
+          <li><span class="flag ie" aria-hidden="true"></span>University of Galway<small>愛爾蘭</small></li>
+          <li><span class="flag at" aria-hidden="true"></span>University of Graz<small>奧地利</small></li>
+        </ul></div>
+        <div class="tu"><h3><span class="h"><span class="flag de" aria-hidden="true"></span>TU9 理工大學聯盟</span> <b>4</b></h3><ul><li>TU München</li><li>TU Berlin</li><li>TU Dresden</li><li>RWTH Aachen</li></ul></div>
+        <div><h3><span class="h"><span class="flag de" aria-hidden="true"></span>U15 研究型大學聯盟</span> <b>4</b></h3><ul><li>University of Cologne</li><li>Humboldt-Universität zu Berlin</li><li>Goethe University Frankfurt</li><li>University of Würzburg</li></ul></div>
+        <div><h3><span class="h"><span class="flag de" aria-hidden="true"></span>德國商學院與其他</span> <b>4</b></h3><ul><li>University of Mannheim</li><li>WHU</li><li>ESMT Berlin</li><li>Frankfurt School</li></ul></div>
+      </div>
+      </details>
+      <p class="fine">數字來自留德青山一對一服務與先前的動機信線上課程；50+ 是錄取 offer 數，不是人數。錄取學校為 2025–26 申請季部分結果，依學員提供的資料整理。</p>
+      <blockquote class="review"><p>「相比以往大海撈針般自行查資料，這門課幫我節省了大量摸索時間。課程提供的實用工具與實際範例，讓我順利寫出高品質的文件，最後申請上理想學校。」</p><cite>— H 同學｜英文系、輔系資工，先前動機信與履歷線上課程學員。錄取 4 個歐洲碩士，就讀 University of Antwerp</cite></blockquote>
+      <figure class="review-shot"><img src="8steps/assets/review_h.jpg" alt="H 同學的課程心得截圖：相比以往大海撈針般自行查資料，這門課幫我節省了大量摸索時間，最後順利申請上理想學校。" loading="lazy" width="1464" height="240"><figcaption>H 同學的原始留言（截圖）</figcaption></figure>
+      <div class="teachers">
+        <div class="teacher"><b>April Chen</b><span>TUM 碩士・國際金融集團首席科技轉型顧問</span></div>
+        <div class="teacher"><b>Migo Wei</b><span>CBS 碩士・美商科技公司歐洲區活動行銷負責人</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 06 價格 ===== -->
+<section class="sec" id="price-sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="no">06</span><span id="priceKicker">早鳥價</span></p>
+      <h2 id="priceH2">現在買，今天就能開始用。</h2>
+    </div>
+    <blockquote class="review review-light reveal" style="margin:0 0 8px"><p>「讓我了解到撰寫履歷上的眉角，還有怎麼寫出抓人眼球的動機信。」</p><cite>— C 同學｜一對一服務學員，錄取 University of Graz 永續發展聯合碩士</cite></blockquote>
+    <div id="bonusCard" class="bonus reveal">
+      <b>開課前申請截止，也用得上</b>
+      <div class="bonus-cols">
+        <div class="now"><p class="bh">今天就能用（註冊大禮包）</p><ul><li>動機信範本</li><li>送出前 AI 健檢指令包</li></ul></div>
+        <div><p class="bh">2027/01/25 開課後</p><ul><li>8 章 17 單元影片（動機信、履歷、面試）</li><li>其餘資源包</li></ul></div>
+      </div>
+      <p>購買後到 Hahow 課程公告下載，不用等開課。</p>
+    </div>
+    <div class="ticket reveal">
+      <div class="main">
+        <span class="tier" id="tierLabel">12/10 前早鳥</span>
+        <span class="price"><small>NT$</small><span id="price">1,880</span></span>
+        <span class="tier-note" id="tierNote"></span>
+        <ul class="incl"><li id="inclStart">2027/01/25 開課・終身觀看</li><li>8 章 17 單元＋6 份資源</li><li>課程提問區，講師回覆</li></ul>
+        <span class="tier-note">對照：一對一動機信兩週精修 NT$5,880</span>
+      </div>
+      <div class="side">
+        <a class="btn btn-ink buy" data-pos="ticket" href="#">馬上註冊 <span class="arrow">→</span></a>
+        <a id="previewLink" class="btn btn-ghost" href="#" hidden>先看 2 分鐘介紹影片</a>
+        <p class="tiny" id="ticketTiny">前往 Hahow 課程頁完成註冊，立即領取註冊大禮包</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 07 FAQ ===== -->
+<section class="sec" style="background:var(--paper-2);padding-top:72px">
+  <div class="wrap split">
+    <div class="sec-head reveal">
+      <p class="kicker"><span class="no">07</span><span>常見問題</span></p>
+      <h2>還在猶豫的話。</h2>
+    </div>
+    <div>
+    <div class="faq reveal">
+      <details open><summary>什麼樣的科系適合？</summary><p>不限科系。課程教的是動機信的結構，以及怎麼把你的背景接到想申請的學程，本科升學或跨領域都適用。上面的案例有設計轉商、文科跨資工、社會科學跨領域、心理跨資訊和商管跨資訊。</p></details>
+      <details id="faqBonus"><summary>我的申請截止在開課前，來得及嗎？</summary><p>可以。購買後到 Hahow 課程公告下載註冊大禮包（動機信範本＋送出前 AI 健檢指令包），先拿來改初稿。影片和其餘資源 2027/01/25 開課後開放，再接著準備履歷與面試。</p></details>
+      <details><summary>我申請的學程不一定有面試，還有必要嗎？</summary><p>不是每個學程都會面試。課程會整理哪些學校、哪些學程通常有面試、會問什麼題型，以及怎麼準備。</p></details>
+      <details><summary>還沒開始寫，適合嗎？</summary><p>適合。上課前不需要任何準備，從零開始也可以；手上已經有草稿的話，可以邊上課邊改。</p></details>
+      <details><summary>自學怕寫不好怎麼辦？</summary><p>課程有提問區：開課第一個月講師每週回覆，之後約每月回覆一次。需要一對一把關，學員可以 7 折加購：動機信兩週精修 NT$5,880 → NT$4,116；文件單次修改 NT$3,600 → NT$2,520。</p></details>
+    </div>
+      <p class="line-row">還有其他問題？<a id="lineLink" href="#">加 LINE 問我們 →</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><span class="latin">DER SHINE</span><span class="ft-r">留德青山<a class="ig" id="igLink" href="https://www.instagram.com/der.shine/" target="_blank" rel="noopener" aria-label="留德青山 Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></span></div></footer>
+
+<div class="sticky" id="sticky" aria-hidden="true"><div class="wrap">
+  <span class="t"><span class="gift" id="stickyGift">立即領取註冊大禮包</span><span class="p" id="stickyText">12/10 前早鳥<b>NT$1,880</b><s>NT$3,680</s></span></span>
+  <a class="btn btn-primary buy" data-pos="sticky" href="#">馬上註冊</a>
+</div></div>
+<script>
+document.documentElement.className += ' js';
+(function () {
+  'use strict';
+  // 官網長期版：沒有 A/B、沒有提示詞。價格與開課前後的文字依日期自動切換。
+  var CONFIG = {
+    buyUrl: 'https://hahow.in/cr/dershine-8steps',
+    tier1End: '2026-12-10T23:59:59+08:00',
+    tier2End: '2026-12-31T23:59:59+08:00',
+    courseStart: '2027-01-25T00:00:00+08:00',
+    lineUrl: 'https://lin.ee/Ssnpuv8',   // 官方 LINE @505fyorn
+    previewUrl: 'https://hahow.in/cr/dershine-8steps',
+    gaId: 'G-CP8PQGNBGD',
+    buyers: null,          // Hahow 實際購買人數，手動更新（Hahow 無公開 API 可直接抓）
+    buyersMinShow: 30      // 低於這個數字不顯示，避免人數少反而扣分
+  };
+  var VARIANT = 'official';
+
+  if (CONFIG.gaId) {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(CONFIG.gaId);
+    document.head.appendChild(gs);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date()); window.gtag('config', CONFIG.gaId);
+  }
+  function track(name, params) { params = params || {}; params.variant = VARIANT; try { if (window.gtag) window.gtag('event', name, params); } catch (e) {} }
+
+  var CASES = [
+    { kind: 'case', label: '設計轉商',
+      headline: '產品設計背景、7 年行銷工作 → 德國、荷蘭、愛爾蘭、瑞典 10 所學校、11 個學程錄取',
+      who: '馬同學，轉領域申請數位商業，包括錄取率約 5% 的 FH Münster。',
+      beforeLabel: '場景 → 細節 → 感想 → 重點？',
+      before: ['開頭先鋪場景，讀到第三句還不知道重點', '看不出跟申請的學程有什麼關係'],
+      beforeEn: 'I was tasked with leading a major digital transformation. Expecting a structured database to guide my decisions, I was instead handed a spreadsheet personally maintained by the CEO…',
+      afterLabel: '我做到了 → 但我還缺 → 所以來讀',
+      after: ['第一句就交代成果，還有數字', '用「這次成功，也讓我看見缺口」帶出 knowledge gap'],
+      afterEn: 'By using behavioral analytics…, <mark>I achieved an 11.5% conversion lift and a 33% improvement in checkout completion.</mark> This success, however, <mark>exposed what I was missing</mark>…',
+      explain: '經歷沒變，改的是說話的順序：先講成果，再講還缺什麼。' },
+    { kind: 'case', label: '文科跨資工',
+      headline: '自己申請屢戰屢敗 → 拿下 4 份碩士 offer，選擇就讀 Antwerp',
+      who: 'H 同學｜英文系、輔系資工，金融業 System Analyst。錄取 Tilburg、Antwerp、VU Amsterdam、Trier。',
+      beforeLabel: '動機和選校，各講各的',
+      before: ['動機：想用科技解決「更大的社會問題」', '選 Tilburg：喜歡小城市、靠近森林'],
+      beforeEn: '…a change to a smaller, quieter city such as Tilburg, in particular the proximity to forests appealing to the nature lover in me.',
+      afterLabel: '每一題，都回到同一條主線',
+      after: ['在保險業看見金融詐騙的受害者', '目標：用資料科學做金融防詐'],
+      afterEn: '<mark>Having witnessed the devastation of financial scams when working in the insurance industry, I was inspired to develop solutions to protect people from such threats.</mark>',
+      explain: '經歷都是原本就有的。改的是每一題都綁回同一個目標。' },
+    { kind: 'case', label: '社會科學跨領域',
+      headline: '外交系 → 錄取歐洲聯合碩士 JIMiSD 永續發展（University of Graz）',
+      who: 'C 同學｜政大外交系大四，曾到德國交換一年。Graz 入學、Utrecht 專攻。',
+      beforeLabel: '先講大道理，外交背景像在道歉',
+      before: ['開頭花一整段定義「環境治理」，讀不到你是誰', '外交背景寫成「跟環境不直接相關」'],
+      beforeEn: 'While my academic background in diplomacy isn’t directly aligned with environmental studies, I’ve come to realize that no single major can comprehensively serve this area.',
+      afterLabel: '外交背景變成解題的工具',
+      after: ['開頭就交代目標：進國際組織推動永續議程', '環境問題要靠各國談判，外交訓練正好用得上'],
+      afterEn: '<mark>Dealing with cross-boundary and multi-faceted environmental issues requires international cooperation, and this is where my robust understanding of diplomacy … becomes instrumental.</mark>',
+      explain: '經歷完全一樣。舊版把外交背景當缺點解釋，新版把它當解決問題的工具。',
+      quote: '「每次都從讀者視角給我精闢和富有建設性的建議……申請文件從第一版到第三版漸趨完美！！超有效率」', quoteBy: '— C 同學寫給顧問的訊息（2023 年 12 月）' },
+    { kind: 'case', label: '心理跨資訊',
+      headline: '心理系 → 錄取新加坡國立大學 NUS Master of Computing',
+      who: '倪同學｜心理系，兩年科技業經驗，跨領域申請 26 Fall NUS Master of Computing。',
+      beforeLabel: '心理和科技，各講各的',
+      before: ['最早用 AI 和模板寫：詞彙很專業，寫完連自己都不信服', '改過幾輪後（下方原句），心理仍只是「主修過的科目」，沒接到技術'],
+      beforeEn: 'Motivated by this realization, I chose to major in psychology, where I studied attention, decision-making, and emotion through experimental design, data analysis, and statistical inference.',
+      afterLabel: '心理變成串起每段經歷的那條線',
+      after: ['開頭就定位自己：連接「人」與「技術系統」的橋', '每段經歷都回到這條線：把疲勞、注意力等心理指標放進電腦視覺系統'],
+      afterEn: 'I majored in psychology and trained in experimental design, data analysis, and statistical inference. <mark>This foundation also shaped my identity as a bridge between human insights and technical systems, a role I have carried forward in every subsequent project.</mark>',
+      explain: '經歷沒有變。改的是第一段就把心理定位成連接人與技術的橋，之後每段經歷都回到這條線。' },
+    { kind: 'case', label: '商管跨資訊',
+      headline: '國企系、半導體業 2 年 → 錄取 3 間，選擇就讀 FAU 國際資訊系統碩士',
+      who: '培同學｜國企系，半導體業供應鏈 2 年，想跨進資訊領域。M.Sc. International Information Systems，Friedrich-Alexander-Universität（FAU）。',
+      beforeLabel: '經歷寫成職務說明',
+      before: ['寫負責什麼、熟悉什麼系統，像職務說明', '沒有一個數字證明做出什麼成果'],
+      beforeEn: 'Besides being familiar with the SAP ERP system and Excel for integrated data analysis, I conducted weekly cross-departmental meetings to ensure smooth production flows.',
+      afterLabel: '用一個專案證明他已經在做',
+      after: ['主動提案做自動化，手動作業少 60%', '指名課程和產業論文，接上製造業的實際問題'],
+      afterEn: '<mark>I proposed and led a data automation project, using Excel VBA and structured logic rules, in collaboration with the IT department.</mark> As a result, … <mark>reduced the manual effort by 60%</mark>…',
+      explain: '同一段半導體業經歷。舊版是職務說明，新版挑出一個自己發起的專案，證明他已經在做資訊的事。' }
+  ];
+
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $all(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+  // ===== 影片（點擊才載入 YouTube）=====
+  var vb = $('#videoBtn');
+  if (vb) vb.addEventListener('click', function () {
+    track('video_play');
+    $('#videoBox').innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/kna3M3Vphbs?autoplay=1&rel=0" title="學員分享留德青山改求學動機信" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+  });
+
+  // ===== LINE =====
+  var ll = $('#lineLink');
+  if (ll && CONFIG.lineUrl) { ll.href = CONFIG.lineUrl; ll.target = '_blank'; ll.rel = 'noopener'; ll.addEventListener('click', function () { track('line_click', { position: 'faq' }); }); }
+
+  // ===== 案例 =====
+  var caseIdx = 0, tabsEl = $('#tabs'), panelEl = $('#casePanel');
+  function head(c) { return '<h3 class="headline">' + esc(c.headline) + '</h3><p class="who">' + esc(c.who) + '</p>'; }
+  function lbl(word, text) { return '<p class="lbl"><span class="latin">' + word + '</span><span>' + esc(text.replace(/^(BEFORE|AFTER)｜/, '')) + '</span></p>'; }
+  function renderCase(c) {
+    if (c.kind === 'case') {
+      var pts = function (list, cls) { return '<' + (cls === 'chain' ? 'ol' : 'ul') + ' class="' + cls + '">' + list.slice(0, 2).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</' + (cls === 'chain' ? 'ol' : 'ul') + '>'; };
+      return '<div class="case">' + head(c) + '<div class="ba">' +
+        '<div class="doc before">' + lbl('Before', c.beforeLabel) + pts(c.before, 'bullets') + (c.beforeEn ? '<p class="q" lang="en">“' + esc(c.beforeEn) + '”</p>' : '') + '</div>' +
+        '<div class="doc after">' + lbl('After', c.afterLabel) + pts(c.after, 'chain') + (c.afterEn ? '<p class="q" lang="en">“' + c.afterEn + '”</p>' : '') + '</div></div>' +
+        '<p class="explain">' + esc(c.explain) + '</p>' +
+        (c.quote ? '<p class="quote">' + esc(c.quote) + '<small>' + esc(c.quoteBy || '') + '</small></p>' : '') +
+        (c.link ? '<p><a href="' + esc(c.link[0]) + '" target="_blank" rel="noopener" class="linkish">' + esc(c.link[1]) + ' →</a></p>' : '') + '</div>';
+    }
+    return '<div class="case"><div class="simple"><p class="who">' + esc(c.who) + '</p><p class="from">' + esc(c.from) + '</p><p class="to">→ ' + esc(c.to) + '</p></div></div>';
+  }
+  function renderCases() {
+    tabsEl.innerHTML = '';
+    CASES.forEach(function (c, i) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'tab'; b.setAttribute('role', 'tab');
+      b.setAttribute('aria-selected', i === caseIdx ? 'true' : 'false');
+      b.textContent = c.label;
+      b.addEventListener('click', function () { if (i === caseIdx) return; caseIdx = i; track('case_tab', { tab: c.label }); renderCases(); });
+      tabsEl.appendChild(b);
+    });
+    panelEl.innerHTML = renderCase(CASES[caseIdx]);
+  }
+  renderCases();
+
+
+  // ===== 價格與開課前後（靜態，不倒數）=====
+  var now = Date.now(), t1 = new Date(CONFIG.tier1End).getTime(), t2 = new Date(CONFIG.tier2End).getTime(), cs = new Date(CONFIG.courseStart).getTime();
+  var inT1 = now <= t1, inT2 = !inT1 && now <= t2, early = inT1 || inT2, started = now >= cs;
+  var price = inT1 ? '1,880' : inT2 ? '1,980' : '3,680';
+  $('#price').textContent = price;
+  $('#tierLabel').textContent = inT1 ? '12/10 前早鳥' : inT2 ? '12/31 前最後一波早鳥' : '課程定價';
+  $('#tierNote').textContent = inT1 ? '12/11–12/31 NT$1,980・之後恢復原價 NT$3,680' : inT2 ? '1/1 起恢復原價 NT$3,680' : '';
+  $('#priceKicker').textContent = early ? '早鳥價' : '課程價格';
+  $('#heroBuy').textContent = early ? '早鳥 NT$' + price + '｜馬上註冊' : '馬上註冊｜NT$' + price;
+  $('#stickyText').innerHTML = (inT1 ? '12/10 前早鳥' : inT2 ? '12/31 前早鳥' : '線上課程') + '<b>NT$' + price + '</b>' + (early ? '<s>NT$3,680</s>' : '');
+  if (started) {
+    $('#bonusCard').hidden = true; $('#faqBonus').hidden = true;
+    $('#priceH2').textContent = '買完就能上課。';
+    $('#inclStart').textContent = '購買後立即觀看・終身觀看';
+    $('#ticketTiny').textContent = '前往 Hahow 課程頁完成註冊';
+    $('#stickyGift').textContent = '8 章 17 單元＋6 份資源';
+  }
+  var rm = document.getElementById('regMore'); if (rm) rm.addEventListener('toggle', function () { if (rm.open) track('schools_expand'); });
+  if (CONFIG.buyers && CONFIG.buyers >= CONFIG.buyersMinShow) { $('#buyersN').textContent = CONFIG.buyers; $('#buyersChip').hidden = false; }
+  var ig = $('#igLink'); if (ig) ig.addEventListener('click', function () { track('ig_click'); });
+  if (CONFIG.previewUrl) { var pv = $('#previewLink'); pv.href = CONFIG.previewUrl; pv.hidden = false; pv.addEventListener('click', function () { track('preview_click'); }); }
+
+  // 進站帶 UTM 就沿用（Newsletter、Dcard、官網按鈕），沒有就標成官網自然流量
+  var inUtm = location.search.replace(/^\?/, '').split('&').filter(function (kv) { return /^utm_/.test(kv); }).join('&');
+  var utm = inUtm || 'utm_source=website&utm_medium=landing&utm_campaign=course_official';
+  var buyHref = CONFIG.buyUrl + (CONFIG.buyUrl.indexOf('?') >= 0 ? '&' : '?') + utm;
+  $all('a.buy').forEach(function (a) { a.href = buyHref; a.addEventListener('click', function () { track('buy_click', { position: a.getAttribute('data-pos') }); }); });
+
+  // ===== 常駐列：滑過主視覺後出現；票卡在畫面上時收起 =====
+  var sticky = $('#sticky'), hero = $('.kv-hero'), ticket = $('.ticket');
+  function updateSticky() {
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    var past = hero.getBoundingClientRect().bottom < 0;
+    var tr = ticket.getBoundingClientRect();
+    var ticketInView = tr.top < vh - 80 && tr.bottom > 80;
+    var show = past && !ticketInView;
+    sticky.classList.toggle('show', show);
+    sticky.setAttribute('aria-hidden', show ? 'false' : 'true');
+  }
+  window.addEventListener('scroll', updateSticky, { passive: true });
+  window.addEventListener('resize', updateSticky);
+  window.addEventListener('pageshow', updateSticky);
+  updateSticky();
+
+  if ('IntersectionObserver' in window) {
+    var seen = {};
+    var so = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && !seen[e.target.id]) { seen[e.target.id] = 1; track('scroll_section', { section: e.target.id }); } }); }, { threshold: 0.2 });
+    ['video', 'cases', 'interview', 'course', 'schools', 'price-sec'].forEach(function (id) { var el = document.getElementById(id); if (el) so.observe(el); });
+    var ro = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } }); }, { threshold: 0.12 });
+    $all('.reveal').forEach(function (el) { ro.observe(el); });
+  } else {
+    $all('.reveal').forEach(function (el) { el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
 </html>
