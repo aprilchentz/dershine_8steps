@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>留德青山｜動機信提示詞</title>
+<style>body{margin:0;background:#F8F4EA;color:#24392A;font-family:system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}a{color:#2F4A34;font-weight:700}</style>
+<script>
+(function () {
+  // 三版隨機分流 C／D／E 各 1/3，給 newsletter、Dcard 連結用。
+  // 原本的 /8steps/ 分流（C／E 各 50%）不動。
+  var KEY = 'ds_lp_variant_cde';
+  var v = null;
+  var m = /[?&]v=([cde])(?:&|$)/.exec(location.search);
+  if (m) v = m[1];
+  try {
+    if (v) {
+      localStorage.setItem(KEY, v);
+    } else {
+      var saved = localStorage.getItem(KEY);
+      if (saved === 'c' || saved === 'd' || saved === 'e') v = saved;
+    }
+  } catch (e) {}
+  if (!v) v = ['c', 'd', 'e'][Math.floor(Math.random() * 3)];
+  try { localStorage.setItem(KEY, v); } catch (e) {}
+  // 保留 UTM 等參數，拿掉測試用的 v 參數
+  var qs = location.search.replace(/([?&])v=[cde](&|$)/, function (_, a, b) { return b ? a : ''; }).replace(/[?&]$/, '');
+  location.replace('/8steps/' + v + '/' + qs + location.hash);
+})();
+</script>
+</head>
+<body>
+<noscript><p>請開啟 JavaScript，或選擇：<a href="/8steps/c/">版本 C</a>｜<a href="/8steps/d/">版本 D</a>｜<a href="/8steps/e/">版本 E</a></p></noscript>
+</body>
+</html>

@@ -430,6 +430,15 @@ footer .ig:hover{color:var(--lime);border-color:var(--lime)}
   .course-band::before{background:linear-gradient(90deg,transparent 22%,var(--ink) 33%),linear-gradient(180deg,transparent 50%,var(--ink) 100%)}
   .course-band .wrap{padding-left:40%}
 }
+
+/* 錄取學校名冊預設收合（2026/12/04）*/
+.reg-more{margin-top:8px}
+.reg-more>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-size:14.5px;letter-spacing:.06em;color:var(--paper);border-bottom:1px solid var(--lime)}
+.reg-more>summary::-webkit-details-marker{display:none}
+.reg-more>summary .less{display:none}
+.reg-more[open]>summary .more{display:none}
+.reg-more[open]>summary .less{display:inline}
+.reg-more[open]>summary{margin-bottom:24px}
 </style>
 </head>
 <body>
@@ -678,7 +687,8 @@ footer .ig:hover{color:var(--lime);border-color:var(--lime)}
           <li><span class="flag lg sg" role="img" aria-label="新加坡國旗"></span>新加坡</li>
         </ul>
       </div>
-      <div class="register reveal">
+      <details class="reg-more" id="regMore"><summary><span class="more">看全部 23 所學校 ↓</span><span class="less">收起學校名單 ↑</span></summary>
+        <div class="register">
         <div class="intl"><h3><span class="h">德國以外</span> <b>11</b></h3><ul>
           <li><span class="flag nl" aria-hidden="true"></span>Wageningen University<small>荷蘭</small></li>
           <li><span class="flag sg" aria-hidden="true"></span>National University of Singapore<small>新加坡</small></li>
@@ -696,6 +706,7 @@ footer .ig:hover{color:var(--lime);border-color:var(--lime)}
         <div><h3><span class="h"><span class="flag de" aria-hidden="true"></span>U15 研究型大學聯盟</span> <b>4</b></h3><ul><li>University of Cologne</li><li>Humboldt-Universität zu Berlin</li><li>Goethe University Frankfurt</li><li>University of Würzburg</li></ul></div>
         <div><h3><span class="h"><span class="flag de" aria-hidden="true"></span>德國商學院與其他</span> <b>4</b></h3><ul><li>University of Mannheim</li><li>WHU</li><li>ESMT Berlin</li><li>Frankfurt School</li></ul></div>
       </div>
+      </details>
       <p class="fine">數字來自留德青山一對一服務與先前的動機信線上課程；50+ 是錄取 offer 數，不是人數。錄取學校為 2025–26 申請季部分結果，依學員提供的資料整理。</p>
       <blockquote class="review"><p>「相比以往大海撈針般自行查資料，這門課幫我節省了大量摸索時間。課程提供的實用工具與實際範例，讓我順利寫出高品質的文件，最後申請上理想學校。」</p><cite>— H 同學｜英文系、輔系資工，先前動機信與履歷線上課程學員。錄取 4 個歐洲碩士，就讀 University of Antwerp</cite></blockquote>
       <figure class="review-shot"><img src="../assets/review_h.jpg" alt="H 同學的課程心得截圖：相比以往大海撈針般自行查資料，這門課幫我節省了大量摸索時間，最後順利申請上理想學校。" loading="lazy" width="1464" height="240"><figcaption>H 同學的原始留言（截圖）</figcaption></figure>
@@ -986,6 +997,7 @@ document.documentElement.className += ' js';
 
   $('#bonusCard').hidden = !CONFIG.instantBonus;
   $('#faqBonus').hidden = !CONFIG.instantBonus;
+  var rm = document.getElementById('regMore'); if (rm) rm.addEventListener('toggle', function () { if (rm.open) track('schools_expand'); });
   var ig = $('#igLink'); if (ig) ig.addEventListener('click', function () { track('ig_click'); });
   if (CONFIG.previewUrl) { var pv = $('#previewLink'); pv.href = CONFIG.previewUrl; pv.hidden = false; }
 
